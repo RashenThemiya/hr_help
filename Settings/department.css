@@ -1,0 +1,557 @@
+/* ============================= */
+/* Department Module */
+/* ============================= */
+
+
+/* Module Introduction */
+.module-intro {
+    margin-top: 25px;
+    padding: 20px;
+
+    background-color: #f5f8ff;
+
+    border-left: 4px solid #0757d5;
+    border-radius: 8px;
+}
+
+.module-intro h3 {
+    margin-bottom: 12px;
+    color: #10234d;
+}
+
+.module-intro p {
+    color: #52617c;
+
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+
+/* Department Actions */
+.module-actions {
+    margin-top: 25px;
+    padding: 20px;
+
+    background-color: #ffffff;
+
+    border: 1px solid #a8bee4;
+    border-radius: 10px;
+}
+
+.module-actions h3 {
+    margin-bottom: 18px;
+
+    color: #10234d;
+    font-size: 18px;
+}
+
+.module-actions ul {
+    list-style: none;
+
+    padding: 0;
+    margin: 0;
+}
+
+.module-actions li {
+    margin-bottom: 10px;
+
+    background-color: #d3dbec;
+
+    border-radius: 8px;
+
+    color: #0c2349;
+
+    font-size: 15px;
+
+    transition: 0.2s;
+}
+
+.module-actions li:last-child {
+    margin-bottom: 0;
+}
+
+.module-actions li:hover {
+    background-color: #e5edff;
+    color: #0757d5;
+
+    transform: translateX(5px);
+}
+
+
+/* Guide Action Buttons */
+.guide-link {
+    width: 100%;
+
+    padding: 14px 16px;
+
+    border: none;
+    border-radius: 8px;
+
+    background-color: #f5f8ff;
+    color: #263858;
+
+    font-size: 15px;
+    text-align: left;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.guide-link:hover {
+    background-color: #e5edff;
+    color: #0757d5;
+
+    transform: translateX(5px);
+}
+
+
+/* ============================= */
+/* Guide Header */
+/* ============================= */
+
+.guide-header {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 15px;
+
+    margin-bottom: 10px;
+}
+
+
+/* Main Back Button */
+.back-button {
+    padding: 9px 16px;
+
+    background-color: #f0f4ff;
+    color: #0757d5;
+
+    border: 1px solid #dce4f2;
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-size: 14px;
+
+    transition: 0.2s;
+
+    white-space: nowrap;
+}
+
+.back-button:hover {
+    background-color: #0757d5;
+    color: white;
+}
+
+
+/* ============================= */
+/* Expandable Guide */
+/* ============================= */
+
+.guide-content {
+    margin-top: 25px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 12px;
+}
+
+
+/* Individual Guide Step */
+.guide-step {
+    background-color: #ffffff;
+
+    border: 1px solid #dce4f2;
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    transition: 0.2s;
+}
+
+
+/* Step Header */
+.guide-step summary {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 16px 18px;
+
+    cursor: pointer;
+
+    color: #10234d;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    list-style: none;
+}
+
+
+/* Remove Default Details Arrow */
+.guide-step summary::-webkit-details-marker {
+    display: none;
+}
+
+
+/* Step Number */
+.step-number {
+    min-width: 38px;
+    height: 38px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background-color: #6ea2f5;
+    color: white;
+
+    border-radius: 50%;
+
+    font-weight: bold;
+}
+
+
+/* Custom Arrow */
+.guide-step summary::after {
+    content: "⌄";
+
+    margin-left: auto;
+
+    font-size: 24px;
+
+    color: #263858;
+
+    transition: transform 0.2s;
+}
+
+
+/* Rotate Arrow When Step Opens */
+.guide-step[open] summary::after {
+    transform: rotate(180deg);
+}
+
+
+/* Open Step */
+.guide-step[open] {
+    border-color: #4d8cff;
+
+    box-shadow: 0 2px 8px rgba(7, 87, 213, 0.08);
+}
+
+.guide-step[open] summary {
+    background-color: #eaf1ff;
+}
+
+
+/* Step Details */
+.step-details {
+    padding: 20px;
+
+    color: #263858;
+
+    line-height: 1.7;
+}
+
+.step-details p {
+    margin-bottom: 15px;
+}
+
+
+/* Step Screenshot */
+.step-details img {
+    display: block;
+
+    width: auto;
+    max-width: 100%;
+    max-height: 400px;
+    height: auto;
+
+    object-fit: contain;
+
+    margin: 15px auto;
+
+    border: 1px solid #dce4f2;
+    border-radius: 10px;
+}
+
+
+/* ============================= */
+/* Rename Department Step */
+/* ============================= */
+
+.rename-step[open] {
+    border-color: #9460ff;
+}
+
+
+.rename-step[open] summary {
+    background-color: #f1eaff;
+}
+
+
+/* Rename Instructions */
+.step-details ol {
+    padding-left: 25px;
+}
+
+.step-details ol li {
+    margin-bottom: 10px;
+}
+
+
+/* ============================= */
+/* Create Teams Layout */
+/* ============================= */
+
+.team-guide-layout {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 24px;
+
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+
+/* Global / Department Team Cards */
+.team-guide-section {
+    padding: 16px;
+
+    background-color: #ffffff;
+
+    border: 1px solid #cbdaf8;
+    border-radius: 12px;
+}
+
+
+/* Team Section Header */
+.team-section-title {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-bottom: 15px;
+}
+
+
+/* Large Section Number */
+.team-section-number {
+    width: 46px;
+    height: 46px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    background-color: #0757d5;
+    color: white;
+
+    border-radius: 50%;
+
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+/* Team Section Heading */
+.team-section-title h3 {
+    margin: 0;
+
+    color: #102c5c;
+
+    font-size: 19px;
+}
+
+
+/* Team Section Description */
+.team-section-title p {
+    margin-top: 4px;
+
+    color: #52627c;
+
+    font-size: 14px;
+}
+
+
+/* Common Steps */
+.common-team-section {
+    margin-top: 20px;
+
+    padding: 18px;
+
+    background-color: #f8faff;
+
+    border: 1px solid #cbdaf8;
+    border-radius: 12px;
+}
+
+
+/* Space Between Team Steps */
+.team-guide-section .guide-step,
+.common-team-section .guide-step {
+    margin-bottom: 10px;
+}
+
+
+/* ============================= */
+/* Step Back / Next Buttons */
+/* ============================= */
+
+.step-navigation {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    margin-top: 20px;
+    padding-top: 15px;
+}
+
+
+/* Back and Next Button */
+.step-nav-button {
+    padding: 9px 18px;
+
+    background-color: #f3f7ff;
+    color: #0757d5;
+
+    border: 1px solid #0757d5;
+    border-radius: 7px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+
+/* Button Hover */
+.step-nav-button:hover {
+    background-color: #0757d5;
+    color: white;
+}
+
+
+/* First Step - Next Button Only */
+.first-step-nav {
+    display: flex;
+
+    justify-content: flex-end !important;
+
+    width: 100%;
+}
+
+.first-step-nav .next-step {
+    margin-left: auto;
+}
+
+
+/* ============================= */
+/* Video Tutorial */
+/* ============================= */
+
+.video-tutorial {
+    margin-top: 40px;
+
+    padding: 25px;
+
+    background: linear-gradient(135deg, #f0f5ff, #f7f2ff);
+
+    border: 1px solid #dce5ff;
+    border-radius: 15px;
+
+    text-align: center;
+}
+
+.video-tutorial h3 {
+    margin-bottom: 10px;
+
+    color: #102d65;
+
+    font-size: 22px;
+}
+
+.video-tutorial p {
+    margin-bottom: 20px;
+
+    color: #52627d;
+
+    font-size: 15px;
+}
+
+.video-tutorial video {
+    display: block;
+
+    width: 100%;
+    max-width: 750px;
+    max-height: 420px;
+
+    margin: 0 auto;
+
+    background-color: #000;
+
+    border-radius: 12px;
+
+    box-shadow: 0 5px 18px rgba(20, 45, 90, 0.15);
+}
+
+
+/* ============================= */
+/* Responsive Design */
+/* ============================= */
+
+@media (max-width: 800px) {
+
+    .team-guide-layout {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .guide-step summary {
+        padding: 13px;
+
+        font-size: 14px;
+
+        gap: 10px;
+    }
+
+    .step-number {
+        min-width: 32px;
+        height: 32px;
+    }
+
+    .step-details {
+        padding: 14px;
+    }
+
+    .video-tutorial {
+        padding: 15px;
+    }
+
+    .video-tutorial h3 {
+        font-size: 19px;
+    }
+
+}
