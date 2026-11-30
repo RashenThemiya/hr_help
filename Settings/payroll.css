@@ -1,4 +1,6 @@
-/* Payroll Actions Section */
+/* ==============================
+   Payroll Actions Section
+============================== */
 
 .payroll-actions {
     margin-top: 25px;
@@ -6,20 +8,22 @@
 
     background-color: #ffffff;
 
-    border: 1px solid #a8bee4;
+    border: 1px solid var(--vaura-border);
     border-radius: 12px;
 }
 
 .payroll-actions h3 {
     margin-bottom: 20px;
 
-    color: #10234d;
+    color: var(--vaura-dark);
 
     font-size: 20px;
 }
 
 
-/* 2 x 2 Payroll Button Layout */
+/* ==============================
+   2 x 2 Payroll Button Layout
+============================== */
 
 .payroll-action-grid {
     display: grid;
@@ -49,10 +53,10 @@
 
     padding: 16px 20px;
 
-    background-color: #f5f8ff;
-    color: #10234d;
+    background-color: var(--vaura-light);
+    color: var(--vaura-dark);
 
-    border: 1px solid #b9cdf5;
+    border: 1px solid var(--vaura-border);
     border-radius: 10px;
 
     font-size: 16px;
@@ -76,8 +80,10 @@
 /* Button Hover */
 
 .payroll-action-item:hover .payroll-guide-button {
-    background-color: #0757d5;
+    background: var(--vaura-gradient);
     color: white;
+
+    border-color: transparent;
 }
 
 
@@ -90,7 +96,7 @@
 
     padding: 0 18px;
 
-    background-color: #edf4ff;
+    background-color: #f3f0ff;
     color: #52617c;
 
     border-radius: 0 0 10px 10px;
@@ -115,22 +121,18 @@
 }
 
 
-/* Mobile View */
+/* ==============================
+   Payroll Configuration List
+============================== */
 
-@media (max-width: 750px) {
-
-    .payroll-action-grid {
-        grid-template-columns: 1fr;
-    }
-
-}
 .payroll-config-list {
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 5px;
 
-    margin-top: 20px;
+    margin-top: 28px;
 }
+
 
 .payroll-config-item {
     width: 100%;
@@ -143,9 +145,9 @@
     padding: 15px 18px;
 
     background-color: #ffffff;
-    color: #10234d;
+    color: var(--vaura-dark);
 
-    border: 1px solid #dce4f2;
+    border: 1px solid var(--vaura-border);
     border-radius: 10px;
 
     font-size: 15px;
@@ -158,12 +160,17 @@
     transition: 0.2s;
 }
 
+
 .payroll-config-item:hover {
-    background-color: #eaf1ff;
-    border-color: #4d8cff;
+    background-color: var(--vaura-light);
+
+    border-color: var(--vaura-purple);
 
     transform: translateX(4px);
 }
+
+
+/* Configuration Dot */
 
 .config-dot {
     width: 10px;
@@ -171,13 +178,13 @@
 
     flex-shrink: 0;
 
-    background-color: #6ea2f5;
+    background: var(--vaura-gradient);
 
     border-radius: 50%;
 }
-.guide-header {
-    margin-bottom: 38px;
-}
+
+
+/* Configuration Arrow */
 
 .config-arrow {
     margin-left: auto;
@@ -185,23 +192,29 @@
     font-size: 26px;
     font-weight: 600;
 
-    color: #0757d5;
+    color: var(--vaura-purple);
 
     transition: 0.2s;
 }
+
 
 .payroll-config-item:hover .config-arrow {
     transform: translateX(4px);
 }
 
-.payroll-config-list {
-    display: flex;
-    flex-direction: column;
-    gap: 5px;
 
-    margin-top: 28px;
+/* ==============================
+   Guide Header
+============================== */
+
+.guide-header {
+    margin-bottom: 38px;
 }
 
+
+/* ==============================
+   Statutory Choice Buttons
+============================== */
 
 .statutory-choice-buttons {
     margin-top: 18px;
@@ -220,10 +233,10 @@
 
     padding: 12px 18px;
 
-    background-color: #f5f8ff;
-    color: #10234d;
+    background-color: var(--vaura-light);
+    color: var(--vaura-dark);
 
-    border: 1px solid #b9cdf5;
+    border: 1px solid var(--vaura-border);
     border-radius: 9px;
 
     font-size: 15px;
@@ -234,26 +247,37 @@
     transition: 0.2s;
 }
 
+
 .statutory-choice-button span {
     margin-left: 20px;
 
     font-size: 22px;
 }
 
+
 .statutory-choice-button:hover {
-    background-color: #0757d5;
+    background: var(--vaura-gradient);
     color: white;
+
+    border-color: transparent;
 }
+
+
+/* ==============================
+   Overtime Method Buttons
+============================== */
 
 .overtime-method-buttons {
     display: flex;
     flex-direction: row;
     justify-content: center;
+
     gap: 12px;
 
     margin-top: 65px;
     margin-right: 20px;
 }
+
 
 .overtime-method-button {
     display: flex;
@@ -264,10 +288,10 @@
 
     padding: 12px 18px;
 
-    background-color: #f5f8ff;
-    color: #10234d;
+    background-color: var(--vaura-light);
+    color: var(--vaura-dark);
 
-    border: 1px solid #b9cdf5;
+    border: 1px solid var(--vaura-border);
     border-radius: 9px;
 
     font-size: 15px;
@@ -278,13 +302,191 @@
     transition: 0.2s;
 }
 
+
 .overtime-method-button span {
     margin-left: 20px;
 
     font-size: 22px;
 }
 
+
 .overtime-method-button:hover {
-    background-color: #0757d5;
+    background: var(--vaura-gradient);
     color: white;
+
+    border-color: transparent;
+}
+
+
+/* ==============================
+   Overview Order Information Box
+============================== */
+
+.overview-info-box {
+    margin: 25px 0;
+    padding: 18px 20px;
+
+    background-color: var(--vaura-light);
+
+    border: 1px solid var(--vaura-border);
+    border-radius: 12px;
+}
+
+
+.overview-info-title {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    margin-bottom: 10px;
+}
+
+
+.overview-info-title h3 {
+    margin: 0;
+
+    color: var(--vaura-dark);
+
+    font-size: 17px;
+}
+
+
+.overview-info-icon {
+    width: 24px;
+    height: 24px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 2px solid var(--vaura-purple);
+    border-radius: 50%;
+
+    color: var(--vaura-purple);
+
+    font-size: 15px;
+    font-weight: bold;
+}
+
+
+.overview-info-box p {
+    margin: 7px 0;
+
+    color: #52617c;
+
+    line-height: 1.6;
+}
+
+
+.overview-payroll-run-button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    min-width: 220px;
+
+    margin-top: 15px;
+
+    padding: 12px 18px;
+
+    background-color: #ffffff;
+    color: var(--vaura-dark);
+
+    border: 1px solid var(--vaura-border);
+    border-radius: 9px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+
+.overview-payroll-run-button:hover {
+    background: var(--vaura-gradient);
+    color: white;
+
+    border-color: transparent;
+}
+
+
+/* ==============================
+   Payslip Information Box
+============================== */
+
+.payslip-info-box {
+    margin: 25px 0;
+    padding: 18px 20px;
+
+    background-color: var(--vaura-light);
+
+    border: 1px solid var(--vaura-border);
+    border-radius: 12px;
+}
+
+
+.payslip-info-title {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    margin-bottom: 10px;
+}
+
+
+.payslip-info-title h3 {
+    margin: 0;
+
+    color: var(--vaura-dark);
+
+    font-size: 17px;
+}
+
+
+.payslip-info-icon {
+    width: 24px;
+    height: 24px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 2px solid var(--vaura-purple);
+    border-radius: 50%;
+
+    color: var(--vaura-purple);
+
+    font-size: 15px;
+    font-weight: bold;
+}
+
+
+.payslip-info-box p {
+    margin: 7px 0;
+
+    color: #52617c;
+
+    line-height: 1.6;
+}
+
+
+/* ==============================
+   Mobile View
+============================== */
+
+@media (max-width: 750px) {
+
+    .payroll-action-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .overtime-method-buttons {
+        flex-direction: column;
+
+        margin-right: 0;
+    }
 }

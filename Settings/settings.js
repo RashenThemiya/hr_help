@@ -230,7 +230,220 @@ function showContent(moduleName, title) {
             </section>
         `;
 
-    } else {
+    } else if (moduleName === "expenses") {
+
+        contentArea.innerHTML = `
+            <h2>Expenses</h2>
+
+            <section class="module-intro">
+
+                <h3>About the Expense Module</h3>
+
+                <p>
+                    The company organizes its expenses into different categories
+                    based on their types.
+                </p>
+
+            </section>
+
+
+            <section class="module-actions">
+
+                <h3>What can you do here?</h3>
+
+                <ul>
+
+                    <li>
+                        <button
+                            class="guide-link"
+                            data-guide="add-expense-category"
+                        >
+                            How to Add an Expense Category
+                        </button>
+                    </li>
+
+                    <li>
+                        <button
+                            class="guide-link"
+                            data-guide="add-expense-assignment-category"
+                        >
+                            How to Add an Expense Assignment Category
+                        </button>
+                    </li>
+
+                    <li>
+                        <button
+                            class="guide-link"
+                            data-guide="add-expense-type"
+                        >
+                            How to Add an Expense Type
+                        </button>
+                    </li>
+
+                    <li>
+                        <button
+                            class="guide-link"
+                            data-guide="add-expense-currency"
+                        >
+                            How to Add an Expense Currency
+                        </button>
+                    </li>
+
+                    <li>
+                        <button
+                            class="guide-link"
+                            data-guide="manage-expense-overview-columns"
+                        >
+                            How to Manage Overview Columns
+                        </button>
+                    </li>
+
+                    <li>
+                        <button
+                            class="guide-link"
+                            data-guide="create-expense-excel-template"
+                        >
+                            How to Create an Excel Template
+                        </button>
+                    </li>
+
+                </ul>
+
+            </section>
+        `;
+
+    } else if (moduleName === "performance") {
+
+        contentArea.innerHTML = `
+            <h2>Performance</h2>
+
+            <section class="module-intro">
+
+                <h3>About the Performance Module</h3>
+
+                <p>
+                    The Performance module allows users to configure
+                    settings used to evaluate and manage employee performance.
+                </p>
+
+            </section>
+
+
+            <section class="module-actions">
+
+                <h3>What can you do here?</h3>
+
+                <ul>
+
+                    <li>
+                        <button
+                            class="guide-link"
+                            data-guide="performance-score-levels"
+                        >
+                            How to Manage Score Levels
+                        </button>
+                    </li>
+
+                    <li>
+                        <button
+                            class="guide-link"
+                            data-guide="create-performance-template"
+                        >
+                            How to Create a Template
+                        </button>
+                    </li>
+
+                    <li>
+                        <button
+                            class="guide-link"
+                            data-guide="performance-letter-templates"
+                        >
+                            How to Create a Letter Template
+                        </button>
+                    </li>
+
+                </ul>
+
+            </section>
+        `;
+
+    }  else if (moduleName === "employment-types") {
+
+            contentArea.innerHTML = `
+                <h2>Employment Types</h2>
+
+                <section class="module-intro">
+
+                    <h3>About the Employment Types Module</h3>
+
+                    <p>
+                        Employment Types help organize employees based on their
+                        work arrangement.
+                    </p>
+
+                
+                </section>
+
+
+                <section class="module-actions">
+
+                    <h3>What can you do here?</h3>
+
+                    <ul>
+
+                        <li>
+                            <button
+                                class="guide-link"
+                                data-guide="add-employment-type"
+                            >
+                                How to Add a New Employment Type
+                            </button>
+                        </li>
+
+                    </ul>
+
+                </section>
+            `;
+
+    } else if (moduleName === "holiday-calendar") {
+
+        contentArea.innerHTML = `
+            <h2>Holiday Calendar</h2>
+
+            <section class="module-intro">
+
+                <h3>About the Holiday Calendar Module</h3>
+
+                <p>
+                    The Holiday Calendar module allows users
+                    to assign and manage holidays in the calendar.
+                </p>
+
+            </section>
+
+
+            <section class="module-actions">
+
+                <h3>What can you do here?</h3>
+
+                <ul>
+
+                    <li>
+                        <button
+                            class="guide-link"
+                            data-guide="assign-holiday"
+                        >
+                            How to Assign a Holiday
+                        </button>
+                    </li>
+
+                </ul>
+
+            </section>
+        `;
+    
+    
+    }else {
 
         contentArea.innerHTML = `
             <h2>${title}</h2>
@@ -323,9 +536,21 @@ contentArea.addEventListener("click", function(event) {
 
 
         // Approval Levels
-        } else if (guideName === "add-approval-level") {
+        }  else if (guideName === "add-approval-level") {
 
             showAddApprovalLevelGuide();
+
+            menuLinks.forEach(function(link) {
+                link.classList.remove("active");
+            });
+
+            const approvalLevelLink = document.querySelector(
+                '[data-module="approval-levels"]'
+            );
+
+            if (approvalLevelLink) {
+                approvalLevelLink.classList.add("active");
+            }
 
         } else if (guideName === "back-to-approval-levels") {
 
@@ -422,10 +647,68 @@ contentArea.addEventListener("click", function(event) {
         } else if (guideName === "back-to-payroll-configuration") {
 
             showPayrollConfigurationGuide();
+
+
+        // Expense
+        } else if (guideName === "add-expense-category") {
+
+            showAddExpenseCategoryGuide();
+
+        } else if (guideName === "back-to-expenses") {
+
+            showContent("expenses", "Expenses");
+
+        } else if (guideName === "add-expense-assignment-category") {
+
+            showAddExpenseAssignmentCategoryGuide();
+
+        } else if (guideName === "add-expense-type") {
+
+            showAddExpenseTypeGuide();
+
+        } else if (guideName === "add-expense-currency") {
+
+            showAddExpenseCurrencyGuide();  
+        
+        } else if (guideName === "manage-expense-overview-columns") {
+
+            showManageExpenseOverviewColumnsGuide();
+        
+        } else if (guideName === "create-expense-excel-template") {
+
+            showCreateExpenseExcelTemplateGuide();
+
+        
+        //Performance
+        } else if (guideName === "performance-score-levels") {
+
+            showPerformanceScoreLevelsGuide();
+
+        } else if (guideName === "back-to-performance") {
+
+            showContent("performance", "Performance");
+        } else if (guideName === "create-performance-template") {
+
+            showCreatePerformanceTemplateGuide(); 
+        } else if (guideName === "performance-letter-templates") {
+
+             showPerformanceLetterTemplatesGuide();      
+        
+        
+
+        //Employement Types
+        } else if (guideName === "add-employment-type") {
+
+            showAddEmploymentTypeGuide();
+
+        } else if (guideName === "back-to-employment-types") {
+
+            showContent("employment-types", "Employment Types");
+        
         }
 
 
-        // Show the new page
+        // Show new page
         contentArea.classList.remove("page-change");
 
     }, 200);
@@ -462,7 +745,7 @@ contentArea.addEventListener("click", function(event) {
 
             allSteps[currentIndex + 1].scrollIntoView({
                 behavior: "smooth",
-                block: "center"
+                block: "start"
             });
         }
     }
@@ -479,7 +762,7 @@ contentArea.addEventListener("click", function(event) {
 
             allSteps[currentIndex - 1].scrollIntoView({
                 behavior: "smooth",
-                block: "center"
+                block: "start"
             });
         }
     }

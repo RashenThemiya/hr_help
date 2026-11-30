@@ -108,10 +108,10 @@ function showPayrollCurrenciesGuide() {
         <div class="guide-header">
 
             <div>
-                <h2>Payroll Currencies</h2>
+                <h2>How to Add and Manage Payroll Currencies</h2>
 
                 <p>
-                    Follow these steps to manage payroll currencies in VAura.
+                    Follow these steps to add and manage payroll currencies in VAura.
                 </p>
             </div>
 
@@ -120,6 +120,423 @@ function showPayrollCurrenciesGuide() {
             </button>
 
         </div>
+
+
+        <section class="guide-content">
+
+
+            <!-- Step 1 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">1</span>
+                    <span>Open Payroll Currencies</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        Go to Settings, select Payroll, and click Payroll Currencies.
+                        Find the currency form.
+                    </p>
+
+                    <p>
+                        You can also see one currency already added next to the form.
+                        This is the system default currency.
+                    </p>
+
+                    <img
+                        src="/image2/payroll-currency-01.png"
+                        alt="Open Payroll Currencies"
+                    >
+
+                    <div class="step-navigation first-step-nav">
+
+                        <button class="step-nav-button next-step">
+                            Next →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 2 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">2</span>
+                    <span>Enter the Currency Code</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        Enter the currency code for the new currency.
+                    </p>
+
+                    <img
+                        src="/image2/payroll-currency-02.png"
+                        alt="Enter currency code"
+                    >
+
+                    <div class="step-navigation">
+
+                        <button class="step-nav-button prev-step">
+                            ← Back
+                        </button>
+
+                        <button class="step-nav-button next-step">
+                            Next →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 3 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">3</span>
+                    <span>Enter the Currency Symbol</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        Enter the symbol used for this currency.
+                    </p>
+
+                    <img
+                        src="/image2/payroll-currency-03.png"
+                        alt="Enter currency symbol"
+                    >
+
+                    <div class="step-navigation">
+
+                        <button class="step-nav-button prev-step">
+                            ← Back
+                        </button>
+
+                        <button class="step-nav-button next-step">
+                            Next →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 4 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">4</span>
+                    <span>Enter the Currency Name</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        Enter the full name of the currency.
+                    </p>
+
+                    <img
+                        src="/image2/payroll-currency-04.png"
+                        alt="Enter currency name"
+                    >
+
+                    <div class="step-navigation">
+
+                        <button class="step-nav-button prev-step">
+                            ← Back
+                        </button>
+
+                        <button class="step-nav-button next-step">
+                            Next →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 5 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">5</span>
+                    <span>Set the Decimal Places</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        Enter the number of decimal places used for this currency.
+                        The system provides a default value of 2.
+                    </p>
+
+                    <img
+                        src="/image2/payroll-currency-05.png"
+                        alt="Set currency decimal places"
+                    >
+
+                    <div class="step-navigation">
+
+                        <button class="step-nav-button prev-step">
+                            ← Back
+                        </button>
+
+                        <button class="step-nav-button next-step">
+                            Next →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 6 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">6</span>
+                    <span>Keep the Currency Active</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        Keep the Active option enabled.
+                        An active currency is available for employee
+                        and payroll run assignments.
+                    </p>
+
+                    <img
+                        src="/image2/payroll-currency-06.png"
+                        alt="Keep the currency active"
+                    >
+
+                    <div class="step-navigation">
+
+                        <button class="step-nav-button prev-step">
+                            ← Back
+                        </button>
+
+                        <button class="step-nav-button next-step">
+                            Next →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 7 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">7</span>
+                    <span>Add the Currency</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        After completing the required fields,
+                        click the Add Currency button.
+                    </p>
+
+                    <img
+                        src="/image2/payroll-currency-07.png"
+                        alt="Add the new payroll currency"
+                    >
+
+                    <div class="step-navigation">
+
+                        <button class="step-nav-button prev-step">
+                            ← Back
+                        </button>
+
+                        <button class="step-nav-button next-step">
+                            Next →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 8 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">8</span>
+                    <span>Confirm the Currency</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        A confirmation message will appear.
+                        Click Yes, Create to confirm.
+                    </p>
+
+                    <img
+                        src="/image2/payroll-currency-08.png"
+                        alt="Confirm payroll currency creation"
+                    >
+
+                    <div class="step-navigation">
+
+                        <button class="step-nav-button prev-step">
+                            ← Back
+                        </button>
+
+                        <button class="step-nav-button next-step">
+                            Next →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 9 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">9</span>
+                    <span>Confirm the New Currency</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        If the currency is created successfully,
+                        it will appear below the default currency.
+                    </p>
+
+                    <img
+                        src="/image2/payroll-currency-09.png"
+                        alt="New payroll currency displayed"
+                    >
+
+                    <div class="step-navigation">
+
+                        <button class="step-nav-button prev-step">
+                            ← Back
+                        </button>
+
+                        <button class="step-nav-button next-step">
+                            Next →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 10 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">10</span>
+                    <span>View, Edit, or Remove a Currency</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        Click the dropdown icon to view more information
+                        about the currency.
+                    </p>
+
+                    <p>
+                        You can also use the available action icons
+                        to edit or remove the currency.
+                    </p>
+
+                    <img
+                        src="/image2/payroll-currency-10.png"
+                        alt="View edit or remove a payroll currency"
+                    >
+
+                    <div class="step-navigation">
+
+                        <button class="step-nav-button prev-step">
+                            ← Back
+                        </button>
+
+                        <button class="step-nav-button next-step">
+                            Next →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 11 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">11</span>
+                    <span>Manage the Default Currency</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        The default currency can also be viewed and edited
+                        in the same way.
+                    </p>
+
+                    <p>
+                        However, the system default currency cannot be removed.
+                    </p>
+
+                    <img
+                        src="/image2/payroll-currency-11.png"
+                        alt="Manage the default payroll currency"
+                    >
+
+                    <div class="step-navigation">
+
+                        <button class="step-nav-button prev-step">
+                            ← Back
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+        </section>
     `;
 }
 
@@ -130,10 +547,10 @@ function showPayrollOverviewOrderGuide() {
         <div class="guide-header">
 
             <div>
-                <h2>Overview Order</h2>
+                <h2>Payroll Overview Order</h2>
 
                 <p>
-                    Follow these steps to manage the payroll overview order.
+                    Follow these steps to manage the order of payroll overview groups and columns.
                 </p>
             </div>
 
@@ -142,6 +559,161 @@ function showPayrollOverviewOrderGuide() {
             </button>
 
         </div>
+
+
+        <!-- Important Information -->
+        <section class="overview-info-box">
+
+            <div class="overview-info-title">
+                <span class="overview-info-icon">i</span>
+                <h3>Important Information</h3>
+            </div>
+
+            <p>
+                Any changes you make here will appear in the final Payroll Run table.
+                To see the updated layout, you need to complete a Payroll Run.
+            </p>
+
+            <p>
+                Click the button below to view the Payroll Run guide
+                and find an example of the final table in the guide steps.
+            </p>
+
+            <button
+                class="overview-payroll-run-button"
+                data-guide="payroll-run-guide"
+            >
+                View Payroll Run Steps
+                <span>›</span>
+            </button>
+
+        </section>
+
+
+        <section class="guide-content">
+
+
+            <!-- Step 1 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">1</span>
+                    <span>Open Overview Order</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        Go to Settings, select Payroll,
+                        and click Overview Order.
+                        Find the Payroll Overview Layout.
+                    </p>
+
+                    <img
+                        src="/image2/payroll-overview-order-01.png"
+                        alt="Open Payroll Overview Order"
+                    >
+
+                    <div class="step-navigation first-step-nav">
+
+                        <button class="step-nav-button next-step">
+                            Next →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 2 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">2</span>
+                    <span>Understand the Payroll Overview Layout</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        The Payroll Overview Layout allows you to change
+                        the order of the groups and the columns inside each group.
+                    </p>
+
+                    <p>
+                        The layout groups are added by the system by default.
+                        Columns are added automatically when related payroll
+                        configurations are created.
+                    </p>
+
+                    <img
+                        src="/image2/payroll-overview-order-02.png"
+                        alt="Payroll Overview Layout groups and columns"
+                    >
+
+                    <div class="step-navigation">
+
+                        <button class="step-nav-button prev-step">
+                            ← Back
+                        </button>
+
+                        <button class="step-nav-button next-step">
+                            Next →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 3 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">3</span>
+                    <span>Rearrange Groups and Columns</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        Rearrange groups and columns by dragging them
+                        or by using the available arrow buttons.
+                    </p>
+
+                    <p>
+                        The total column for each group always remains
+                        fixed at the end of that group.
+                    </p>
+
+                    <p>
+                        The order you set here will appear in the final
+                        Payroll Run table.
+                    </p>
+
+                    <img
+                        src="/image2/payroll-overview-order-03.png"
+                        alt="Rearrange payroll overview groups and columns"
+                    >
+
+                    <div class="step-navigation">
+
+                        <button class="step-nav-button prev-step">
+                            ← Back
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+        </section>
     `;
 }
 
@@ -155,7 +727,7 @@ function showPayslipStructureGuide() {
                 <h2>Payslip Structure</h2>
 
                 <p>
-                    Follow these steps to configure the payslip structure.
+                    Follow these steps to create and manage the payslip structure in VAura.
                 </p>
             </div>
 
@@ -164,9 +736,605 @@ function showPayslipStructureGuide() {
             </button>
 
         </div>
+
+
+        <!-- Important Information -->
+        <section class="payslip-info-box">
+
+            <div class="payslip-info-title">
+                <span class="payslip-info-icon">i</span>
+                <h3>Important Information</h3>
+            </div>
+
+            <p>
+                The payslip structure you create here will appear in the Payroll Run.
+            </p>
+
+        </section>
+
+
+        <section class="guide-content">
+
+
+            <!-- Step 1 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">1</span>
+                    <span>Open Payslip Structure</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        Go to Settings, select Payroll,
+                        and click the Payslip Structure tab.
+                        Find the Payslip Structure section.
+                    </p>
+
+                    <img
+                        src="/image2/payslip-structure-01.png"
+                        alt="Open Payslip Structure"
+                    >
+
+                    <div class="step-navigation first-step-nav">
+
+                        <button class="step-nav-button next-step">
+                            Next →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 2 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">2</span>
+                    <span>Create a New Structure</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        Click the Create Structure button.
+                    </p>
+
+                    <img
+                        src="/image2/payslip-structure-02.png"
+                        alt="Click Create Structure"
+                    >
+
+                    <div class="step-navigation">
+
+                        <button class="step-nav-button prev-step">
+                            ← Back
+                        </button>
+
+                        <button class="step-nav-button next-step">
+                            Next →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 3 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">3</span>
+                    <span>Open the Payslip Builder</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        After clicking Create Structure,
+                        the Payslip Structure builder will open.
+                    </p>
+
+                    <img
+                        src="/image2/payslip-structure-03.png"
+                        alt="Open the Payslip Structure builder"
+                    >
+
+                    <div class="step-navigation">
+
+                        <button class="step-nav-button prev-step">
+                            ← Back
+                        </button>
+
+                        <button class="step-nav-button next-step">
+                            Next →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 4 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">4</span>
+                    <span>Build Your Payslip</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        Use the available functions and options
+                        to create your own payslip structure.
+                    </p>
+
+                    <img
+                        src="/image2/payslip-structure-04.png"
+                        alt="Build the payslip structure"
+                    >
+
+                    <div class="step-navigation">
+
+                        <button class="step-nav-button prev-step">
+                            ← Back
+                        </button>
+
+                    </div>
+
+                    <div class="step-navigation first-step-nav">
+
+                        <button class="step-nav-button next-step">
+                            Next →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+                        <!-- Step 5 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">5</span>
+                    <span>Create the Payslip Template</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        After creating your payslip structure,
+                        click the <strong>Create Template</strong> button.
+                    </p>
+
+                    <img
+                        src="/image2/payslip-structure-05.png"
+                        alt="Create the payslip template"
+                    >
+
+                    <div class="step-navigation">
+
+                        <button class="step-nav-button prev-step">
+                            ← Back
+                        </button>
+
+                        <button class="step-nav-button next-step">
+                            Next →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 6 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">6</span>
+                    <span>Confirm the Created Payslip</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        If the template is created successfully,
+                        the payslip will appear on the screen.
+                    </p>
+
+                    <img
+                        src="/image2/payslip-structure-06.png"
+                        alt="Created payslip displayed"
+                    >
+
+                    <div class="step-navigation">
+
+                        <button class="step-nav-button prev-step">
+                            ← Back
+                        </button>
+
+                        <button class="step-nav-button next-step">
+                            Next →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 7 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">7</span>
+                    <span>Manage the Payslip Template</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        Use the available action buttons to activate,
+                        deactivate, edit, or delete the payslip template.
+                    </p>
+
+                    <img
+                        src="/image2/payslip-structure-07.png"
+                        alt="Manage the payslip template"
+                    >
+
+                    <div class="step-navigation">
+
+                        <button class="step-nav-button prev-step">
+                            ← Back
+                        </button>
+
+                        <button class="step-nav-button next-step">
+                            Next →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 8 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">8</span>
+                    <span>Edit an Existing Payslip</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        This is an important part of the Payslip Structure section.
+                        Click the Edit button to open the existing payslip in the editor.
+                    </p>
+
+                    <p>
+                        You can then make changes to the existing payslip structure.
+                    </p>
+
+                    <img
+                        src="/image2/payslip-structure-08.png"
+                        alt="Edit an existing payslip"
+                    >
+
+                    <div class="step-navigation">
+
+                        <button class="step-nav-button prev-step">
+                            ← Back
+                        </button>
+
+                        <button class="step-nav-button next-step">
+                            Next →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 9 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">9</span>
+                    <span>Save a New Payslip Version</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        After editing the payslip, you can save the updated design
+                        as a new version, such as Version 2.
+                    </p>
+
+                    <p>
+                        Think of this as a new version of your existing payslip.
+                        You can continue creating new versions whenever the payslip
+                        is updated in the future.
+                    </p>
+
+                    <img
+                        src="/image2/payslip-structure-09.png"
+                        alt="Save the payslip as a new version"
+                    >
+
+                    <div class="step-navigation">
+
+                        <button class="step-nav-button prev-step">
+                            ← Back
+                        </button>
+
+                        <button class="step-nav-button next-step">
+                            Next →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 10 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">10</span>
+                    <span>View Payslip Versions</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        Click the middle section of the payslip to open the version details.
+                    </p>
+
+                    <p>
+                        You can see all saved versions of the payslip in this section.
+                    </p>
+
+                    <img
+                        src="/image2/payslip-structure-10.png"
+                        alt="View saved payslip versions"
+                    >
+
+                    <div class="step-navigation">
+
+                        <button class="step-nav-button prev-step">
+                            ← Back
+                        </button>
+
+                        <button class="step-nav-button next-step">
+                            Next →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 11 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">11</span>
+                    <span>Open or View a Payslip Version</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        Use the available action buttons to view each payslip version
+                        or open it in the editor.
+                    </p>
+
+                    <img
+                        src="/image2/payslip-structure-11.png"
+                        alt="View or edit a payslip version"
+                    >
+
+                    <div class="step-navigation">
+
+                        <button class="step-nav-button prev-step">
+                            ← Back
+                        </button>
+
+                        <button class="step-nav-button next-step">
+                            Next →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 12 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">12</span>
+                    <span>Open Employee Assignment</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        Click the Employees button to open the employee assignment section.
+                    </p>
+
+                    <p>
+                        From here, you can assign employees to the payslip
+                        and to its available versions.
+                    </p>
+
+                    <p>
+                        Click the Assign button to continue.
+                    </p>
+
+                    <img
+                        src="/image2/payslip-structure-12.png"
+                        alt="Open employee assignment for the payslip"
+                    >
+
+                    <div class="step-navigation">
+
+                        <button class="step-nav-button prev-step">
+                            ← Back
+                        </button>
+
+                        <button class="step-nav-button next-step">
+                            Next →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 13 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">13</span>
+                    <span>Select Employees to Assign</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        Select the employees you want to assign
+                        by ticking their checkboxes.
+                    </p>
+
+                    <p>
+                        After selecting the required employees,
+                        click the Assign button.
+                    </p>
+
+                    <img
+                        src="/image2/payslip-structure-13.png"
+                        alt="Select employees for the payslip"
+                    >
+
+                    <div class="step-navigation">
+
+                        <button class="step-nav-button prev-step">
+                            ← Back
+                        </button>
+
+                        <button class="step-nav-button next-step">
+                            Next →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 14 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">14</span>
+                    <span>Confirm Employee Assignment</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        Click the Assign button again to confirm
+                        the employee assignment.
+                    </p>
+
+                    <img
+                        src="/image2/payslip-structure-14.png"
+                        alt="Confirm employee assignment"
+                    >
+
+                    <div class="step-navigation">
+
+                        <button class="step-nav-button prev-step">
+                            ← Back
+                        </button>
+
+                        <button class="step-nav-button next-step">
+                            Next →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 15 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">15</span>
+                    <span>Confirm Assigned Employees</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        If the assignment is completed successfully,
+                        the selected employees will be assigned to the payslip.
+                    </p>
+
+                    <img
+                        src="/image2/payslip-structure-15.png"
+                        alt="Employees successfully assigned to the payslip"
+                    >
+
+                    <div class="step-navigation">
+
+                        <button class="step-nav-button prev-step">
+                            ← Back
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+        </section>
     `;
 }
-
 
 
 //----------------------------------------------------------------------------------.
@@ -3715,6 +4883,14 @@ function showOvertimeConfigurationGuide() {
                              you want to learn about and click its button 
                              to view the step-by-step guide .
                         </p>
+
+                        <p>
+                            You can add only one policy in the Overtime
+                             Configuration section. You cannot delete the
+                              existing policy or add another one. However, 
+                              you can modify the existing policy and update it.
+
+                        </P>      
 
                         <img
                             src="/image2/overtime-configuration-05.png"
