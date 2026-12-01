@@ -443,7 +443,237 @@ function showContent(moduleName, title) {
         `;
     
     
-    }else {
+    } else if (moduleName === "shifts") {
+
+        contentArea.innerHTML = `
+            <h2>Shifts</h2>
+
+            <section class="module-intro">
+
+                <h3>About the Shifts Module</h3>
+
+                <p>
+                    Shifts define the scheduled working hours
+                    of employees in the company.
+                </p>
+
+            </section>
+
+
+            <section class="module-actions">
+
+                <h3>What can you do here?</h3>
+
+                <ul>
+
+                    <li>
+                        <button
+                            class="guide-link"
+                            data-guide="add-shift"
+                        >
+                            How to Add a Shift
+                        </button>
+                    </li>
+
+                </ul>
+
+            </section>
+        `;
+    
+    } else if (moduleName === "branch-assets") {
+
+        contentArea.innerHTML = `
+            <h2>Branch Assets</h2>
+
+            <section class="module-intro">
+
+                <h3>About the Branch Assets Module</h3>
+
+                <p>
+                    Assets are company-owned items that have value
+                    and are used for work.
+                </p>
+
+            </section>
+
+
+            <section class="module-actions">
+
+                <h3>What can you do here?</h3>
+
+                <ul>
+
+                    <li>
+                        <button
+                            class="guide-link"
+                            data-guide="add-branch-asset"
+                        >
+                            How to Create a New Asset
+                        </button>
+                    </li>
+
+                </ul>
+
+            </section>
+        `;    
+
+    } else if (moduleName === "bank-details") {
+
+        contentArea.innerHTML = `
+            <h2>Bank Details</h2>
+
+            <section class="module-intro">
+
+                <h3>About the Bank Details Module</h3>
+
+                <p>
+                    Bank Details allows users to create banks,
+                    add branches under each bank,
+                    manage existing bank and branch details,
+                    and import bank information in bulk
+                    using an Excel template.
+                </p>
+
+            </section>
+
+
+            <section class="module-actions">
+
+                <h3>What can you do here?</h3>
+
+                <ul>
+
+                    <li>
+                        <button
+                            class="guide-link"
+                            data-guide="manage-bank-details"
+                        >
+                            How to Add and Manage Bank Details
+                        </button>
+                    </li>
+
+                </ul>
+
+            </section>
+        `;
+
+    } else if (moduleName === "biometric-integration") {
+
+        contentArea.innerHTML = `
+            <h2>Biometric Integration</h2>
+
+            <section class="module-intro">
+
+                <h3>About the Biometric Integration Module</h3>
+
+                <p>
+                    Biometric Integration is used to connect biometric devices
+                    with VAura for employee attendance and related records.
+                </p>
+
+            </section>
+
+
+            <section class="module-info">
+
+                <h3>Current Status</h3>
+
+                <p>
+                    No biometric devices are currently configured in the system.
+                </p>
+
+                <p>
+                    Once a device is configured,
+                    setup and management guides can be added here.
+                </p>
+
+            </section>
+        `;
+    
+    } else if (moduleName === "onboarding-import") {
+
+        contentArea.innerHTML = `
+            <h2>Onboarding Import</h2>
+
+            <section class="module-intro">
+
+                <h3>About the Onboarding Import Module</h3>
+
+                <p>
+                    Onboarding Import allows users to download Excel workbooks
+                    for employee onboarding data, choose which employee information
+                    to include, and upload the completed workbook
+                    for validation and import.
+                </p>
+
+            </section>
+
+
+            <section class="module-actions">
+
+                <h3>What can you do here?</h3>
+
+                <ul>
+
+                    <li>
+                        <button
+                            class="guide-link"
+                            data-guide="onboarding-import-guide"
+                        >
+                            How to Import Employee Onboarding Data
+                        </button>
+                    </li>
+
+                </ul>
+
+            </section>
+        `;    
+
+    } else if (moduleName === "change-password") {
+
+        contentArea.innerHTML = `
+            <h2>Change Password</h2>
+
+            <section class="module-intro">
+
+                <h3>About the Change Password Module</h3>
+
+                <p>
+                    Users can update their account password
+                    from this section.
+                </p>
+
+            </section>
+
+
+            <section class="module-actions">
+
+                
+                    <div class="simple-guide-info">
+
+                        <h4>How to Update Your Password</h4>
+
+                        <p>
+                            Complete the required password fields,
+                            then click the Update Password button.
+                        </p>
+
+                        <p>
+                            When creating a new password,
+                            use a strong password that is difficult to guess.
+                        </p>
+
+                        <img
+                            src="/image2/change-password-01.png"
+                            alt="Change Password section"
+                        >
+
+                    </div>
+
+            </section>
+        `;
+
+    } else {
 
         contentArea.innerHTML = `
             <h2>${title}</h2>
@@ -705,9 +935,56 @@ contentArea.addEventListener("click", function(event) {
 
             showContent("employment-types", "Employment Types");
         
-        }
 
+        //Holiday Calendar
+        } else if (guideName === "assign-holiday") {
 
+            showAssignHolidayGuide();
+
+        } else if (guideName === "back-to-holiday-calendar") {
+
+            showContent("holiday-calendar", "Holiday Calendar");
+        
+        
+        //Shifts
+        } else if (guideName === "add-shift") {
+
+            showAddShiftGuide();
+
+        } else if (guideName === "back-to-shifts") {
+
+            showContent("shifts", "Shifts");    
+
+        //Branch assets
+        } else if (guideName === "add-branch-asset") {
+
+            showAddBranchAssetGuide();
+
+        } else if (guideName === "back-to-branch-assets") {
+
+            showContent("branch-assets", "Branch Assets");
+             
+        //Bank assets
+        } else if (guideName === "manage-bank-details") {
+
+            showManageBankDetailsGuide();
+
+        } else if (guideName === "back-to-bank-details") {
+
+            showContent("bank-details", "Bank Details");
+        
+        //importing onboarding
+        } else if (guideName === "onboarding-import-guide") {
+
+            showOnboardingImportGuide();
+
+        } else if (guideName === "back-to-onboarding-import") {
+
+            showContent("onboarding-import", "Onboarding Import");
+
+        }        
+            
+        
         // Show new page
         contentArea.classList.remove("page-change");
 
