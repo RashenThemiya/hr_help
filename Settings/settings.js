@@ -1047,6 +1047,62 @@ contentArea.addEventListener("click", function(event) {
 });
 
 
-// Show Departments when the page first loads
-showContent("departments", "Departments");
+// ==============================
+// Open Settings Module From URL
+// ==============================
+const urlParams = new URLSearchParams(window.location.search);
+
+const requestedModule = urlParams.get("module");
+const requestedGuide = urlParams.get("guide");
+
+
+if (requestedModule) {
+
+    const targetLink = document.querySelector(
+        `.settings-menu a[data-module="${requestedModule}"]`
+    );
+
+    if (targetLink) {
+
+        menuLinks.forEach(function(link) {
+            link.classList.remove("active");
+        });
+
+        targetLink.classList.add("active");
+
+        showContent(
+            requestedModule,
+            targetLink.textContent.trim()
+        );
+
+    }
+
+} else {
+
+    // Normal default page
+    showContent("departments", "Departments");
+
+}
+
+
+// ==============================
+// Open Exact Guide From URL
+// ==============================
+if (requestedGuide) {
+
+    setTimeout(function() {
+
+        if (requestedGuide === "create-teams") {
+
+            showCreateTeamsGuide();
+
+        } else if (requestedGuide === "add-designation") {
+
+            showAddDesignationGuide();
+
+        }
+
+    }, 100);
+
+}
 

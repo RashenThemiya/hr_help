@@ -1,41 +1,4 @@
 /* ==============================
-   VAura Brand Colors
-============================== */
-:root {
-    --vaura-blue: #0350F9;
-    --vaura-purple: #7618F9;
-
-    --vaura-dark: #10234D;
-
-    --vaura-light: #F3F6FF;
-    --vaura-border: #C8D4F5;
-
-    --vaura-gradient: linear-gradient(
-        135deg,
-        #0350F9,
-        #7618F9
-    );
-}
-
-
-/* ==============================
-   Basic Settings
-============================== */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: Arial, sans-serif;
-
-    background-color: #f8faff;
-    color: var(--vaura-dark);
-}
-
-
-/* ==============================
    Employee Management Header
 ============================== */
 .employee-header {
@@ -49,14 +12,12 @@ body {
     );
 }
 
-
 .employee-header h1 {
     font-size: 32px;
     margin-bottom: 8px;
 
     color: var(--vaura-dark);
 }
-
 
 .employee-header p {
     color: #52617c;
@@ -103,7 +64,6 @@ body {
     overflow: hidden;
 }
 
-
 .employee-sidebar h2 {
     font-size: 20px;
 
@@ -123,6 +83,7 @@ body {
 .employee-menu {
     display: flex;
     flex-direction: column;
+
     gap: 5px;
 
     flex: 1;
@@ -133,8 +94,6 @@ body {
     padding-right: 4px;
 }
 
-
-/* Sidebar Links */
 .employee-menu a {
     display: block;
 
@@ -150,15 +109,11 @@ body {
     transition: 0.2s;
 }
 
-
-/* Sidebar Link Hover */
 .employee-menu a:hover {
     background-color: var(--vaura-light);
     color: var(--vaura-purple);
 }
 
-
-/* Selected Option */
 .employee-menu a.active {
     background: var(--vaura-gradient);
     color: white;
@@ -184,14 +139,13 @@ body {
     overflow-y: auto;
     overflow-x: hidden;
 
+    scroll-padding-top: 20px;
+    scroll-padding-bottom: 30px;
+
     transition:
         opacity 0.2s ease,
         transform 0.2s ease;
-
-    scroll-padding-top: 20px;
-    scroll-padding-bottom: 30px;
 }
-
 
 .employee-content h2 {
     font-size: 28px;
@@ -202,46 +156,6 @@ body {
 
 
 /* ==============================
-   About Section
-============================== */
-.module-intro {
-    margin-top: 20px;
-}
-
-
-.module-intro h3 {
-    display: flex;
-    align-items: center;
-    gap: 9px;
-
-    color: var(--vaura-dark);
-}
-
-
-/* Info Icon */
-.module-intro h3::before {
-    content: "i";
-
-    width: 24px;
-    height: 24px;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    border: 2px solid var(--vaura-purple);
-    border-radius: 50%;
-
-    color: var(--vaura-purple);
-
-    font-size: 15px;
-    font-weight: bold;
-
-    flex-shrink: 0;
-}
-
-
-/* ==============================
    Page Change Animation
 ============================== */
 .employee-content.page-change {
@@ -251,88 +165,95 @@ body {
 
 
 /* ==============================
-   Guide Content
+   Employee Overview Sections
 ============================== */
-.guide-content {
-    padding-top: 10px;
-    padding-bottom: 30px;
-}
-
-
-.guide-step {
-    scroll-margin-top: 20px;
-    scroll-margin-bottom: 20px;
-}
-
-/* ==============================
-   About Module Box
-============================== */
-.module-intro {
-    margin-top: 20px;
-    margin-bottom: 25px;
-
+.employee-overview-section {
+    margin-top: 25px;
     padding: 20px;
 
-    background-color: var(--vaura-light);
+    background-color: white;
 
-    border-left: 3px solid var(--vaura-blue);
-    border-radius: 8px;
+    border: 1px solid var(--vaura-border);
+    border-radius: 12px;
 }
 
-
-.module-intro h3 {
-    display: flex;
-    align-items: center;
-    gap: 9px;
-
-    margin-bottom: 10px;
+.employee-overview-section h3 {
+    margin-bottom: 12px;
 
     color: var(--vaura-dark);
-    font-size: 18px;
+    font-size: 19px;
 }
 
+.employee-overview-section p {
+    margin-bottom: 8px;
 
-/* Info Icon */
-.module-intro h3::before {
-    content: "i";
-
-    width: 24px;
-    height: 24px;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    border: 2px solid var(--vaura-purple);
-    border-radius: 50%;
-
-    color: var(--vaura-purple);
-
-    font-size: 15px;
-    font-weight: bold;
-
-    flex-shrink: 0;
-}
-
-
-.module-intro p {
     color: #52617c;
 
-    font-size: 15px;
     line-height: 1.6;
 }
 
-/* ==============================
-   Page Change Animation
-============================== */
-.employee-content {
-    transition:
-        opacity 0.2s ease,
-        transform 0.2s ease;
+.employee-overview-section img {
+    display: block;
+
+    width: 100%;
+    max-width: 1000px;
+
+    margin-top: 18px;
+
+    border: 1px solid var(--vaura-border);
+    border-radius: 10px;
 }
 
 
-.employee-content.page-change {
+/* ==============================
+   After Employee Creation
+============================== */
+.after-employee-section {
+    margin-top: 35px;
+    padding: 20px;
+
+    background-color: #ffffff;
+
+    border: 1px solid var(--vaura-border);
+    border-radius: 12px;
+}
+
+.after-employee-section h3 {
+    margin-bottom: 10px;
+
+    color: var(--vaura-dark);
+}
+
+.after-employee-section p {
+    margin-bottom: 10px;
+
+    color: #52617c;
+
+    line-height: 1.6;
+}
+
+.after-employee-section .guide-link {
+    margin-top: 15px;
+}
+
+
+/* ==============================
+   Manage Existing Employee Link
+============================== */
+.employee-manage-link {
+    display: block;
+
+    text-decoration: none;
+}
+
+/* ==============================
+   Page Load / Exit Animation
+============================== */
+body {
+    opacity: 1;
+    transition: opacity 0.125s ease;
+}
+
+body.page-exit {
     opacity: 0;
-    transform: translateY(6px);
 }

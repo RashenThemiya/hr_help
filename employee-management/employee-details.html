@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VAura Employee Details Help Center</title>
+
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/module-guide.css">
+    <link rel="stylesheet" href="employee-details.css">
+</head>
+
+<body>
+
+
+    <!-- Navigation Bar -->
+    <header class="navbar scrolled">
+
+        <div class="logo-area">
+
+            <img
+                src="/images/vaura-logo-clean-transparent.png"
+                alt="VAura Logo"
+            >
+
+            <span>Help Center</span>
+
+        </div>
+
+
+        <nav>
+
+            <a href="/index.html">
+                Home
+            </a>
+
+            <a href="/index.html#modules">
+                Modules
+            </a>
+
+            <a href="/settings/settings.html">
+                Settings
+            </a>
+
+            <a href="#">
+                FAQs
+            </a>
+
+            <a href="#">
+                Contact
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Page Header -->
+    <header class="employee-details-header">
+
+        <h1>Manage an Existing Employee</h1>
+
+        <p>
+            View, update, and manage information
+            related to an existing employee.
+        </p>
+
+    </header>
+
+
+    <!-- Main Layout -->
+    <div class="employee-details-container">
+
+
+        <!-- Employee Details Sidebar -->
+        <aside class="employee-details-sidebar">
+
+            <h2>Employee Details</h2>
+
+            <nav class="employee-details-menu">
+
+                <button
+                    class="employee-detail-link active"
+                    data-employee-tab="personal-details"
+                >
+                    Personal Details
+                </button>
+
+                <button
+                    class="employee-detail-link"
+                    data-employee-tab="employment-details"
+                >
+                    Employment Details
+                </button>
+
+                <button
+                    class="employee-detail-link"
+                    data-employee-tab="job-assignment"
+                >
+                    Job Assignment
+                </button>
+
+                <button
+                    class="employee-detail-link"
+                    data-employee-tab="leave-policies"
+                >
+                    Leave Policies
+                </button>
+
+                <button
+                    class="employee-detail-link"
+                    data-employee-tab="work-from-home"
+                >
+                    Work From Home
+                </button>
+
+                <button
+                    class="employee-detail-link"
+                    data-employee-tab="payroll-assignment"
+                >
+                    Payroll Assignment
+                </button>
+
+                <button
+                    class="employee-detail-link"
+                    data-employee-tab="performance-history"
+                >
+                    Performance History
+                </button>
+
+                <button
+                    class="employee-detail-link"
+                    data-employee-tab="promotion-history"
+                >
+                    Promotion History
+                </button>
+
+                <button
+                    class="employee-detail-link"
+                    data-employee-tab="bank-details"
+                >
+                    Bank Details
+                </button>
+
+                <button
+                    class="employee-detail-link"
+                    data-employee-tab="asset-assignment"
+                >
+                    Asset Assignment
+                </button>
+
+                <button
+                    class="employee-detail-link"
+                    data-employee-tab="social-presence"
+                >
+                    Social Presence
+                </button>
+
+            </nav>
+
+        </aside>
+
+
+        <!-- Main Content -->
+        <main class="employee-details-content">
+
+            <div class="employee-details-top">
+
+                <div></div>
+
+                <a
+                    href="employee-management.html"
+                    class="back-button employee-details-back"
+                >
+                    ← Back
+                </a>
+
+            </div>
+
+
+            <div id="employee-details-content-area"></div>
+
+        </main>
+
+
+    </div>
+
+
+    <script src="employee-details.js"></script>
+
+</body>
+
+</html>
