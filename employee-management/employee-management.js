@@ -865,7 +865,7 @@ function showAddEmployeeGuide() {
                 </p>
 
                 <a
-                    href="employee-details.html"
+                    href="employee-details.html?from=add-employee"
                     class="guide-link employee-manage-link"
                 >
                     Manage an Existing Employee
@@ -1026,9 +1026,57 @@ contentArea.addEventListener("click", function(event) {
 
 
 // ==============================
-// Default Page
+// Default Page / Return Navigation
 // ==============================
-showContent("employees");
+const employeePageParams = new URLSearchParams(
+    window.location.search
+);
+
+const requestedGuide = employeePageParams.get(
+    "guide"
+);
+
+const returnLocation = employeePageParams.get(
+    "returnTo"
+);
+
+
+if (requestedGuide === "add-employee") {
+
+    // Open the Add Employee guide
+    showAddEmployeeGuide();
+
+
+    // Return to the After Adding an Employee section
+    if (returnLocation === "after-employee") {
+
+        requestAnimationFrame(function() {
+
+            const afterEmployeeSection =
+                contentArea.querySelector(
+                    ".after-employee-section"
+                );
+
+            if (afterEmployeeSection) {
+
+                afterEmployeeSection.scrollIntoView({
+                    behavior: "auto",
+                    block: "center"
+                });
+
+            }
+
+        });
+
+    }
+
+} else {
+
+    // Normal Employee Management page
+    showContent("employees");
+
+}
+
 
 // ==============================
 // Open Employee Details Page

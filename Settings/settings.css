@@ -1,40 +1,4 @@
 /* ==============================
-   VAura Brand Colors
-============================== */
-:root {
-    --vaura-blue: #0350F9;
-    --vaura-purple: #7618F9;
-
-    --vaura-dark: #10234D;
-
-    --vaura-light: #F3F6FF;
-    --vaura-border: #C8D4F5;
-
-    --vaura-gradient: linear-gradient(
-        135deg,
-        #0350F9,
-        #7618F9
-    );
-}
-
-
-/* ==============================
-   Basic Settings
-============================== */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: Arial, sans-serif;
-    background-color: #f8faff;
-    color: var(--vaura-dark);
-}
-
-
-/* ==============================
    Settings Header
 ============================== */
 .settings-header {
@@ -49,14 +13,16 @@ body {
 }
 
 .settings-header h1 {
-    font-size: 32px;
     margin-bottom: 8px;
 
     color: var(--vaura-dark);
+
+    font-size: 32px;
 }
 
 .settings-header p {
     color: #52617c;
+
     font-size: 16px;
 }
 
@@ -66,16 +32,17 @@ body {
 ============================== */
 .settings-container {
     display: flex;
-    gap: 25px;
-
-    padding: 30px 4%;
-
     align-items: stretch;
+
+    gap: 25px;
 
     height: calc(100vh - 135px);
 
+    padding: 30px 4%;
+
     overflow: hidden;
 }
+
 
 /* ==============================
    Settings Sidebar
@@ -89,69 +56,65 @@ body {
     display: flex;
     flex-direction: column;
 
+    padding: 20px 12px;
+
     background-color: white;
 
     border: 1px solid var(--vaura-border);
     border-radius: 12px;
 
-    padding: 20px 12px;
-
     overflow: hidden;
 }
 
 .settings-sidebar h2 {
-    font-size: 20px;
+    flex-shrink: 0;
 
     padding: 0 10px 18px;
 
+    background-color: white;
     color: var(--vaura-dark);
 
-    flex-shrink: 0;
-
-    background-color: white;
+    font-size: 20px;
 }
+
 
 /* ==============================
    Sidebar Menu
 ============================== */
 .settings-menu {
     display: flex;
+    flex: 1;
     flex-direction: column;
+
     gap: 5px;
 
-    flex: 1;
-
-    overflow-y: auto;
-    overflow-x: hidden;
-
     padding-right: 4px;
+
+    overflow-x: hidden;
+    overflow-y: auto;
 }
 
-/* Sidebar Links */
 .settings-menu a {
     display: block;
 
     padding: 13px 12px;
 
-    border-radius: 8px;
-
     color: #263858;
 
+    border-radius: 8px;
+
     text-decoration: none;
+
     font-size: 15px;
 
     transition: 0.2s;
 }
 
-
-/* Sidebar Link Hover */
 .settings-menu a:hover {
     background-color: var(--vaura-light);
     color: var(--vaura-purple);
 }
 
-
-/* Selected Settings Module */
 .settings-menu a.active {
     background: var(--vaura-gradient);
     color: white;
@@ -163,19 +126,22 @@ body {
 ============================== */
 .settings-content {
     flex: 1;
-    height: 100%;
 
     min-width: 0;
+    height: 100%;
+
+    padding: 30px;
 
     background-color: white;
 
     border: 1px solid var(--vaura-border);
     border-radius: 12px;
 
-    padding: 30px;
-
-    overflow-y: auto;
     overflow-x: hidden;
+    overflow-y: auto;
+
+    scroll-padding-top: 20px;
+    scroll-padding-bottom: 30px;
 
     transition:
         opacity 0.2s ease,
@@ -183,45 +149,11 @@ body {
 }
 
 .settings-content h2 {
-    font-size: 28px;
     margin-bottom: 12px;
 
     color: var(--vaura-dark);
-}
 
-
-/* ==============================
-   About Section Info Icon
-============================== */
-.module-intro h3 {
-    display: flex;
-    align-items: center;
-    gap: 9px;
-
-    color: var(--vaura-dark);
-}
-
-
-/* Info Icon */
-.module-intro h3::before {
-    content: "i";
-
-    width: 24px;
-    height: 24px;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    border: 2px solid var(--vaura-purple);
-    border-radius: 50%;
-
-    color: var(--vaura-purple);
-
-    font-size: 15px;
-    font-weight: bold;
-
-    flex-shrink: 0;
+    font-size: 28px;
 }
 
 
@@ -233,32 +165,17 @@ body {
     transform: translateY(6px);
 }
 
+
 /* ==============================
-   Guide Scroll Spacing
+   Expense Type Link
 ============================== */
-
-.settings-content {
-    scroll-padding-top: 20px;
-    scroll-padding-bottom: 30px;
-}
-
-.guide-content {
-    padding-top: 10px;
-    padding-bottom: 30px;
-}
-
-.guide-step {
-    scroll-margin-top: 20px;
-    scroll-margin-bottom: 20px;
-}
-
 .expense-type-link {
     display: inline-flex;
     align-items: center;
+
     gap: 28px;
 
     margin-top: 10px;
-
     padding: 12px 16px;
 
     background-color: var(--vaura-light);
@@ -271,6 +188,7 @@ body {
     font-weight: 600;
 
     cursor: pointer;
+
     transition: 0.2s;
 }
 
@@ -282,30 +200,43 @@ body {
 .expense-type-link:hover {
     background: var(--vaura-gradient);
     color: white;
+
     border-color: transparent;
 }
 
+
+/* ==============================
+   Criterion Type List
+============================== */
 .criterion-type-list {
     margin-top: 18px;
     margin-bottom: 18px;
+
     padding-left: 22px;
 }
 
 .criterion-type-list li {
     margin-bottom: 10px;
+
     line-height: 1.6;
 }
 
-/* Approval Level Guide Button Position */
+
+/* ==============================
+   Approval Guide Button Area
+============================== */
 .approval-guide-button-area {
     display: flex;
-    justify-content: flex-left;
+    justify-content: flex-start;
 
-    margin-top: 0px;
+    margin-top: 0;
     margin-bottom: 18px;
-    
 }
 
+
+/* ==============================
+   Module Information
+============================== */
 .module-info {
     margin-top: 25px;
     padding: 20px;
@@ -320,6 +251,7 @@ body {
     margin-bottom: 10px;
 
     color: var(--vaura-dark);
+
     font-size: 18px;
 }
 
@@ -327,9 +259,14 @@ body {
     margin-bottom: 8px;
 
     color: #bb540f;
+
     line-height: 1.6;
 }
 
+
+/* ==============================
+   Simple Guide Information
+============================== */
 .simple-guide-info {
     margin-top: 15px;
     padding: 20px;
@@ -344,6 +281,7 @@ body {
     margin-bottom: 10px;
 
     color: var(--vaura-dark);
+
     font-size: 17px;
 }
 
@@ -351,17 +289,18 @@ body {
     margin-bottom: 8px;
 
     color: #52617c;
+
     line-height: 1.6;
 }
 
 .simple-guide-info img {
+    display: block;
+
     width: 100%;
     max-width: 900px;
 
     margin-top: 18px;
 
-    border-radius: 10px;
     border: 1px solid var(--vaura-border);
-
-    display: block;
+    border-radius: 10px;
 }

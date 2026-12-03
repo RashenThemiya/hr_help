@@ -1092,7 +1092,11 @@ if (requestedGuide) {
 
     setTimeout(function() {
 
-        if (requestedGuide === "create-teams") {
+        if (requestedGuide === "add-department") {
+
+            showAddDepartmentGuide();
+
+        } else if (requestedGuide === "create-teams") {
 
             showCreateTeamsGuide();
 
@@ -1106,3 +1110,68 @@ if (requestedGuide) {
 
 }
 
+// ==============================
+// Temporary Reference Back Button
+// ==============================
+function showReferenceBackButton() {
+
+    const referenceMode =
+        urlParams.get("reference");
+
+    const savedReturnUrl =
+        sessionStorage.getItem(
+            "vauraGuideReturn"
+        );
+
+
+    // Normal Settings navigation
+    if (
+        referenceMode !== "true" ||
+        !savedReturnUrl
+    ) {
+        return;
+    }
+
+
+    const backButton =
+        document.createElement("button");
+
+
+    backButton.className =
+        "reference-back-button";
+
+    backButton.textContent =
+        "← Back to Previous Guide";
+
+
+    document.body.appendChild(
+        backButton
+    );
+
+
+    backButton.addEventListener(
+        "click",
+        function() {
+
+            document.body.classList.add(
+                "page-exit"
+            );
+
+            setTimeout(function() {
+
+                sessionStorage.removeItem(
+                    "vauraGuideReturn"
+                );
+
+                window.location.href =
+                    savedReturnUrl;
+
+            }, 250);
+
+        }
+    );
+
+}
+
+
+showReferenceBackButton();

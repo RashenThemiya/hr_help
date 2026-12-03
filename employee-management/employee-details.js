@@ -606,7 +606,10 @@ function showEmployeeDetailTab(tabName) {
 
 
                 <!-- Step 2 -->
-                <details class="guide-step">
+                <details
+                    class="guide-step"
+                    id="job-assignment-step-2"
+                >
 
                     <summary>
                         <span class="step-number">2</span>
@@ -615,10 +618,7 @@ function showEmployeeDetailTab(tabName) {
 
                     <div class="step-details">
 
-                        <p>
-                            To edit the department assignment,
-                            click the edit button.
-                        </p>
+                        
 
                         <p>
                             Select the required Department
@@ -630,33 +630,71 @@ function showEmployeeDetailTab(tabName) {
                             in Settings before they appear here.
                         </p>
 
-                        <p>
-                            If they have not been created yet,
-                            use the guides below.
+
+                       <p class="inline-guide-text">
+
+                            <strong>
+                                If you need help creating a department,
+                                use this guide:
+                            </strong>
+
+                            <a
+                                href="/settings/settings.html?module=departments&guide=add-department"
+                                class="inline-guide-link reference-guide-link"
+                            >
+                                Department Guide
+
+                                <span class="external-link-icon">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true">
+
+                                        <path d="M14 3h7v7"></path>
+
+                                        <path d="M10 14L21 3"></path>
+
+                                        <path
+                                            d="M21 14v5a2 2 0 0 1-2 2H5
+                                            a2 2 0 0 1-2-2V5
+                                            a2 2 0 0 1 2-2h5"
+                                        ></path>
+
+                                    </svg>
+                                </span>
+                            </a>
+
                         </p>
 
-                        <p>
-                            After making the changes,
-                            click the Save button.
-                        </p>
 
-                        <div class="job-guide-links">
+                        <p class="inline-guide-text">
 
-                             <a
-                                    href="/settings/settings.html?module=departments"
-                                    class="guide-link"
-                                >
-                                    Department Guide
-                             </a>
+                            <strong>
+                                If you need help creating a working shift,
+                                use this guide:
+                            </strong>
 
                             <a
                                 href="/settings/settings.html?module=shifts"
-                                class="guide-link"
+                                class="inline-guide-link reference-guide-link"
                             >
                                 Shifts Guide
+
+                                <span class="external-link-icon">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true">
+
+                                        <path d="M14 3h7v7"></path>
+
+                                        <path d="M10 14L21 3"></path>
+
+                                        <path
+                                            d="M21 14v5a2 2 0 0 1-2 2H5
+                                            a2 2 0 0 1-2-2V5
+                                            a2 2 0 0 1 2-2h5"
+                                        ></path>
+
+                                    </svg>
+                                </span>
                             </a>
 
-                        </div>
+                        </p>
 
                         
                         <img
@@ -730,7 +768,10 @@ function showEmployeeDetailTab(tabName) {
 
 
                 <!-- Step 4 -->
-                <details class="guide-step">
+               <details
+                    class="guide-step"
+                    id="job-assignment-step-4"
+                >
 
                     <summary>
                         <span class="step-number">4</span>
@@ -750,29 +791,39 @@ function showEmployeeDetailTab(tabName) {
                             no team options will appear here.
                         </p>
 
-                        <p>
-                            If you need help creating a team,
-                            use the Team Guide below.
-                        </p>
 
                         
-                        <p>
-                            Select the required team,
-                            enter the Start Date,
-                            and click the Assign button.
+                      <p class="inline-guide-text">
+
+                            <strong>
+                                If you need help creating a team,
+                                use this guide:
+                            </strong>
+
+                            <a
+                                href="/settings/settings.html?module=departments&guide=create-teams"
+                                class="inline-guide-link reference-guide-link"
+                            >
+                                Team Guide
+
+                                <span class="external-link-icon">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true">
+
+                                        <path d="M14 3h7v7"></path>
+
+                                        <path d="M10 14L21 3"></path>
+
+                                        <path
+                                            d="M21 14v5a2 2 0 0 1-2 2H5
+                                            a2 2 0 0 1-2-2V5
+                                            a2 2 0 0 1 2-2h5"
+                                        ></path>
+
+                                    </svg>
+                                </span>
+                            </a>
+
                         </p>
-
-                        <div class="job-guide-links">
-
-                               <a
-                                    href="/settings/settings.html?module=departments&guide=create-teams"
-                                    class="guide-link"
-                                >
-                                    Team Guide
-                                </a>
-
-
-                        </div>
 
                       
 
@@ -836,7 +887,10 @@ function showEmployeeDetailTab(tabName) {
 
 
                 <!-- Step 6 -->
-                <details class="guide-step">
+                <details
+                    class="guide-step"
+                    id="job-assignment-step-6"
+                >
 
                     <summary>
                         <span class="step-number">6</span>
@@ -865,10 +919,7 @@ function showEmployeeDetailTab(tabName) {
                             no designation options will appear here.
                         </p>
 
-                        <p>
-                            If you need help creating a designation,
-                            use the Designation Guide below.
-                        </p>
+                       
 
                         <p>
                             Enter the required Start Date.
@@ -878,17 +929,37 @@ function showEmployeeDetailTab(tabName) {
                             click the Save button.
                         </p>
 
+                        <p class="inline-guide-text">
 
-                        <div class="job-guide-links">
+                            <strong>
+                                If you need help creating a designation,
+                                use this guide:
+                            </strong>
 
-                             <a
-                                    href="/settings/settings.html?module=designations&guide=add-designation"
-                                    class="guide-link"
-                                >
-                                    Designation Guide
-                             </a>
+                            <a
+                                href="/settings/settings.html?module=designations&guide=add-designation"
+                                class="inline-guide-link reference-guide-link"
+                            >
+                                Designation Guide
 
-                        </div>
+                                <span class="external-link-icon">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true">
+
+                                        <path d="M14 3h7v7"></path>
+
+                                        <path d="M10 14L21 3"></path>
+
+                                        <path
+                                            d="M21 14v5a2 2 0 0 1-2 2H5
+                                            a2 2 0 0 1-2-2V5
+                                            a2 2 0 0 1 2-2h5"
+                                        ></path>
+
+                                    </svg>
+                                </span>
+                            </a>
+
+                        </p>
 
                        
                         <img
@@ -1044,7 +1115,10 @@ function showEmployeeDetailTab(tabName) {
 
 
                 <!-- Step 3 -->
-                <details class="guide-step">
+                <details
+                    class="guide-step"
+                    id="leave-policy-step-3"
+                >
 
                     <summary>
                         <span class="step-number">3</span>
@@ -1064,21 +1138,37 @@ function showEmployeeDetailTab(tabName) {
                             no policy options will appear here.
                         </p>
 
-                        <p>
-                            If you need help creating a leave policy,
-                            use the Leave Policy Guide below.
-                        </p>
+                       <p class="inline-guide-text">
 
-                        <div class="job-guide-links">
+                            <strong>
+                                If you need help creating a leave policy,
+                                use this guide:
+                            </strong>
 
-                            <a
+                           <a
                                 href="/settings/settings.html?module=leave-policies"
-                                class="guide-link"
+                                class="inline-guide-link reference-guide-link"
                             >
                                 Leave Policy Guide
+
+                                <span class="external-link-icon">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true">
+
+                                        <path d="M14 3h7v7"></path>
+
+                                        <path d="M10 14L21 3"></path>
+
+                                        <path
+                                            d="M21 14v5a2 2 0 0 1-2 2H5
+                                            a2 2 0 0 1-2-2V5
+                                            a2 2 0 0 1 2-2h5"
+                                        ></path>
+
+                                    </svg>
+                                </span>
                             </a>
 
-                        </div>
+                        </p>
 
                         <p>
                             When you select a leave policy,
@@ -1194,15 +1284,273 @@ function showEmployeeDetailTab(tabName) {
                 <h3>About Work From Home</h3>
 
                 <p>
-                    This section contains Work From Home
-                    information related to the employee.
+                    The Work From Home section allows users to assign
+                    Work From Home periods or specific WFH dates
+                    to an employee.
                 </p>
 
             </section>
 
-            <p class="guide-placeholder">
-                Work From Home guide steps will be added here.
-            </p>
+
+            <section class="guide-content">
+
+
+                <!-- Step 1 -->
+                <details class="guide-step">
+
+                    <summary>
+                        <span class="step-number">1</span>
+                        <span>Open Work From Home</span>
+                    </summary>
+
+                    <div class="step-details">
+
+                        <p>
+                            Click an employee and select
+                            the Work From Home tab.
+                        </p>
+
+                        <p>
+                            Here, you can assign Work From Home
+                            dates to the employee.
+                        </p>
+
+                        <img
+                            src="/image3/wfh-01.png"
+                            alt="Open employee Work From Home tab"
+                        >
+
+                        <div class="step-navigation first-step-nav">
+
+                            <button class="step-nav-button next-step">
+                                Next →
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </details>
+
+
+                <!-- Step 2 -->
+                <details class="guide-step">
+
+                    <summary>
+                        <span class="step-number">2</span>
+                        <span>Start a Work From Home Assignment</span>
+                    </summary>
+
+                    <div class="step-details">
+
+                        <p>
+                            Click the Assign WFH button
+                            to open the Work From Home assignment form.
+                        </p>
+
+                        <img
+                            src="/image3/wfh-02.png"
+                            alt="Open Work From Home assignment form"
+                        >
+
+                        <div class="step-navigation">
+
+                            <button class="step-nav-button prev-step">
+                                ← Back
+                            </button>
+
+                            <button class="step-nav-button next-step">
+                                Next →
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </details>
+
+
+                <!-- Step 3 -->
+                <details class="guide-step">
+
+                    <summary>
+                        <span class="step-number">3</span>
+                        <span>Assign a Work From Home Period</span>
+                    </summary>
+
+                    <div class="step-details">
+
+                        <p>
+                            Enter the Start Date and End Date
+                            for the Work From Home period.
+                        </p>
+
+                        <p>
+                            You can also select the date range
+                            directly from the calendar.
+                        </p>
+
+                        <p>
+                            Click the Start Date first,
+                            then select the End Date.
+                        </p>
+
+                        <p>
+                            If you want to assign Work From Home permanently,
+                            leave the End Date field blank.
+                        </p>
+
+                        <p>
+                            After selecting the dates,
+                            click the Assign button.
+                        </p>
+
+                        <img
+                            src="/image3/wfh-03.png"
+                            alt="Assign Work From Home date range"
+                        >
+
+                        <div class="step-navigation">
+
+                            <button class="step-nav-button prev-step">
+                                ← Back
+                            </button>
+
+                            <button class="step-nav-button next-step">
+                                Next →
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </details>
+
+
+                <!-- Step 4 -->
+                <details class="guide-step">
+
+                    <summary>
+                        <span class="step-number">4</span>
+                        <span>Confirm the Work From Home Period</span>
+                    </summary>
+
+                    <div class="step-details">
+
+                        <p>
+                            After assigning the dates,
+                            the Work From Home days will appear
+                            successfully on the calendar.
+                        </p>
+
+                        <img
+                            src="/image3/wfh-04.png"
+                            alt="Work From Home days shown on calendar"
+                        >
+
+                        <div class="step-navigation">
+
+                            <button class="step-nav-button prev-step">
+                                ← Back
+                            </button>
+
+                            <button class="step-nav-button next-step">
+                                Next →
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </details>
+
+
+                <!-- Step 5 -->
+                <details class="guide-step">
+
+                    <summary>
+                        <span class="step-number">5</span>
+                        <span>Assign Specific Work From Home Dates</span>
+                    </summary>
+
+                    <div class="step-details">
+
+                        <p>
+                            You can also assign individual
+                            Work From Home dates from the calendar.
+                        </p>
+
+                        <p>
+                            Click individual dates on the calendar
+                            to select or deselect them.
+                        </p>
+
+                        <p>
+                            Holidays are excluded automatically.
+                        </p>
+
+                        <p>
+                            After selecting the required dates,
+                            click the Assign button.
+                        </p>
+
+                        <img
+                            src="/image3/wfh-05.png"
+                            alt="Assign specific Work From Home dates"
+                        >
+
+                        <div class="step-navigation">
+
+                            <button class="step-nav-button prev-step">
+                                ← Back
+                            </button>
+
+                            <button class="step-nav-button next-step">
+                                Next →
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </details>
+
+
+                <!-- Step 6 -->
+                <details class="guide-step">
+
+                    <summary>
+                        <span class="step-number">6</span>
+                        <span>Confirm the Specific WFH Dates</span>
+                    </summary>
+
+                    <div class="step-details">
+
+                        <p>
+                            After assigning the selected dates,
+                            the specific Work From Home dates
+                            will appear successfully on the calendar.
+                        </p>
+
+                        <img
+                            src="/image3/wfh-06.png"
+                            alt="Specific Work From Home dates added successfully"
+                        >
+
+                        <div class="step-navigation">
+
+                            <button class="step-nav-button prev-step">
+                                ← Back
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </details>
+
+
+            </section>
         `;
 
 
@@ -1369,57 +1717,99 @@ function showPayrollAssignment() {
 
             <h3>What can you manage here?</h3>
 
+
             <div class="employee-payroll-grid">
 
-                <button class="employee-payroll-option">
+
+                <button
+                    class="employee-payroll-option"
+                    data-payroll-tab="earnings"
+                >
                     Earnings
                     <span>›</span>
                 </button>
 
-                <button class="employee-payroll-option">
+
+                <button
+                    class="employee-payroll-option"
+                    data-payroll-tab="deductions"
+                >
                     Deductions
                     <span>›</span>
                 </button>
 
-                <button class="employee-payroll-option">
+
+                <button
+                    class="employee-payroll-option"
+                    data-payroll-tab="currency"
+                >
                     Currency
                     <span>›</span>
                 </button>
 
-                <button class="employee-payroll-option">
+
+                <button
+                    class="employee-payroll-option"
+                    data-payroll-tab="monthly-tax"
+                >
                     Monthly Tax
                     <span>›</span>
                 </button>
 
-                <button class="employee-payroll-option">
+
+                <button
+                    class="employee-payroll-option"
+                    data-payroll-tab="special-earning-tax"
+                >
                     Special Earning Tax
                     <span>›</span>
                 </button>
 
-                <button class="employee-payroll-option">
+
+                <button
+                    class="employee-payroll-option"
+                    data-payroll-tab="statutory-contribution"
+                >
                     Statutory Contribution
                     <span>›</span>
                 </button>
 
-                <button class="employee-payroll-option">
+
+                <button
+                    class="employee-payroll-option"
+                    data-payroll-tab="no-pay"
+                >
                     No-Pay
                     <span>›</span>
                 </button>
 
-                <button class="employee-payroll-option">
+
+                <button
+                    class="employee-payroll-option"
+                    data-payroll-tab="overtime"
+                >
                     Overtime
                     <span>›</span>
                 </button>
 
-                <button class="employee-payroll-option">
+
+                <button
+                    class="employee-payroll-option"
+                    data-payroll-tab="delay-late-penalties"
+                >
                     Delay & Late Penalties
                     <span>›</span>
                 </button>
 
-                <button class="employee-payroll-option">
+
+                <button
+                    class="employee-payroll-option"
+                    data-payroll-tab="early-leave-penalties"
+                >
                     Early Leave Penalties
                     <span>›</span>
                 </button>
+
 
             </div>
 
@@ -1430,75 +1820,861 @@ function showPayrollAssignment() {
 
 
 // ==============================
-// Guide Step Navigation
+// Payroll - Earnings Guide
 // ==============================
-detailContent.addEventListener("click", function(event) {
+function showPayrollEarningsGuide() {
 
-    // ------------------------------
-    // Next Step
-    // ------------------------------
-    const nextButton = event.target.closest(".next-step");
+    detailContent.innerHTML = `
+        <h2>Payroll Assignment - Earnings</h2>
 
-    if (nextButton) {
+        <section class="module-intro">
 
-        const currentStep = nextButton.closest(".guide-step");
+            <h3>About Earnings</h3>
 
-        const allSteps = Array.from(
-            detailContent.querySelectorAll(".guide-step")
-        );
+            <p>
+                The Earnings section allows users to assign
+                earning types and default amounts to an employee.
+            </p>
 
-        const currentIndex = allSteps.indexOf(currentStep);
-
-
-        if (currentIndex < allSteps.length - 1) {
-
-            currentStep.removeAttribute("open");
-
-            allSteps[currentIndex + 1].setAttribute("open", "");
-
-            allSteps[currentIndex + 1].scrollIntoView({
-                behavior: "smooth",
-                block: "start"
-            });
-
-        }
-
-        return;
-    }
+        </section>
 
 
-    // ------------------------------
-    // Previous Step
-    // ------------------------------
-    const prevButton = event.target.closest(".prev-step");
-
-    if (prevButton) {
-
-        const currentStep = prevButton.closest(".guide-step");
-
-        const allSteps = Array.from(
-            detailContent.querySelectorAll(".guide-step")
-        );
-
-        const currentIndex = allSteps.indexOf(currentStep);
+        <section
+            class="guide-content payroll-subguide"
+            data-payroll-subtab="earnings"
+        >
 
 
-        if (currentIndex > 0) {
+            <!-- Step 1 -->
+            <details class="guide-step">
 
-            currentStep.removeAttribute("open");
+                <summary>
+                    <span class="step-number">1</span>
+                    <span>Open Earnings</span>
+                </summary>
 
-            allSteps[currentIndex - 1].setAttribute("open", "");
+                <div class="step-details">
 
-            allSteps[currentIndex - 1].scrollIntoView({
-                behavior: "smooth",
-                block: "start"
-            });
+                    <p>
+                        Click an employee and select
+                        the Payroll Assignment tab.
+                    </p>
 
-        }
+                    <p>
+                        Then select Earnings
+                        to view the employee's earning assignments.
+                    </p>
 
-    }
+                    <img
+                        src="/image3/payroll-earnings-01.png"
+                        alt="Open employee Payroll Earnings"
+                    >
 
-});
+                    <div class="step-navigation first-step-nav">
+
+                        <button class="step-nav-button next-step">
+                            Next →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 2 -->
+            <details
+                class="guide-step"
+                id="payroll-earnings-step-2"
+            >
+
+                <summary>
+                    <span class="step-number">2</span>
+                    <span>Select an Earning Type</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        Click the Assign button
+                        to open the earning assignment form.
+                    </p>
+
+                    <p>
+                        Select the required Earning Type
+                        from the available options.
+                    </p>
+
+                    <p>
+                        Earning Types must first be created in Settings.
+                        If no earning types have been created,
+                        no options will appear here.
+                    </p>
+
+
+                    <p class="inline-guide-text">
+
+                        <strong>
+                            If you need help creating an earning type,
+                            use this guide:
+                        </strong>
+
+                        <a
+                            href="/settings/settings.html?module=payroll&guide=earning-types"
+                            class="inline-guide-link reference-guide-link"
+                        >
+                            Earning Types Guide
+
+                            <span class="external-link-icon">
+
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    aria-hidden="true"
+                                >
+
+                                    <path d="M14 3h7v7"></path>
+
+                                    <path d="M10 14L21 3"></path>
+
+                                    <path
+                                        d="M21 14v5a2 2 0 0 1-2 2H5
+                                        a2 2 0 0 1-2-2V5
+                                        a2 2 0 0 1 2-2h5"
+                                    ></path>
+
+                                </svg>
+
+                            </span>
+
+                        </a>
+
+                    </p>
+
+
+                    <img
+                        src="/image3/payroll-earnings-02.png"
+                        alt="Select employee earning type"
+                    >
+
+                    <div class="step-navigation">
+
+                        <button class="step-nav-button prev-step">
+                            ← Back
+                        </button>
+
+                        <button class="step-nav-button next-step">
+                            Next →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 3 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">3</span>
+                    <span>Enter the Default Amount</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        Enter the required amount
+                        in the Default Amount field.
+                    </p>
+
+                    <img
+                        src="/image3/payroll-earnings-03.png"
+                        alt="Enter employee earning default amount"
+                    >
+
+                    <div class="step-navigation">
+
+                        <button class="step-nav-button prev-step">
+                            ← Back
+                        </button>
+
+                        <button class="step-nav-button next-step">
+                            Next →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 4 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">4</span>
+                    <span>Assign the Earning</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        Keep the Active option enabled
+                        if the earning should be included
+                        in payroll calculations.
+                    </p>
+
+                    <p>
+                        Then click the Assign Earning button.
+                    </p>
+
+                    <img
+                        src="/image3/payroll-earnings-04.png"
+                        alt="Assign earning to employee"
+                    >
+
+                    <div class="step-navigation">
+
+                        <button class="step-nav-button prev-step">
+                            ← Back
+                        </button>
+
+                        <button class="step-nav-button next-step">
+                            Next →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 5 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">5</span>
+                    <span>Confirm the Earning Assignment</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        After assigning the earning,
+                        the earning type will appear
+                        successfully for the employee.
+                    </p>
+
+                    <img
+                        src="/image3/payroll-earnings-05.png"
+                        alt="Employee earning assigned successfully"
+                    >
+
+                    <div class="step-navigation">
+
+                        <button class="step-nav-button prev-step">
+                            ← Back
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+        </section>
+    `;
+
+}
+
+
+
+ // ==============================
+ // Payroll - Deductions Guide
+ // ==============================
+ function showPayrollDeductionsGuide() {
+
+     detailContent.innerHTML = `
+         <h2>Payroll Assignment - Deductions</h2>
+
+         <section class="module-intro">
+
+             <h3>About Deductions</h3>
+
+             <p>
+                 The Deductions section allows users to assign
+                 deduction types, monthly deduction amounts,
+                 and deduction periods to an employee.
+             </p>
+
+         </section>
+
+
+         <section
+             class="guide-content payroll-subguide"
+             data-payroll-subtab="deductions"
+         >
+
+             <!-- Step 1 -->
+             <details class="guide-step">
+
+                 <summary>
+                     <span class="step-number">1</span>
+                     <span>Open Deductions</span>
+                 </summary>
+
+                 <div class="step-details">
+
+                     <p>
+                         Click an employee and select
+                         the Payroll Assignment tab.
+                     </p>
+
+                     <p>
+                         Then click Deductions to view
+                         the employee's deduction assignments.
+                     </p>
+
+                     <p>
+                         Click the Assign button to assign
+                         a new deduction to the employee.
+                     </p>
+
+                     <img
+                         src="/image3/payroll-deductions-01.png"
+                         alt="Open employee Payroll Deductions"
+                     >
+
+                     <div class="step-navigation first-step-nav">
+
+                         <button class="step-nav-button next-step">
+                             Next →
+                         </button>
+
+                     </div>
+
+                 </div>
+
+             </details>
+
+
+             <!-- Step 2 -->
+             <details
+                 class="guide-step"
+                 id="payroll-deductions-step-2"
+             >
+
+                 <summary>
+                     <span class="step-number">2</span>
+                     <span>Select a Deduction Type</span>
+                 </summary>
+
+                 <div class="step-details">
+
+                     <p>
+                         After clicking Assign,
+                         the Assign Deduction Type form appears.
+                     </p>
+
+                     <p>
+                         Select the required Deduction Type
+                         from the available options.
+                     </p>
+
+                     <p>
+                         Deduction types must first be created
+                         in Settings. If no deduction types have
+                         been created, no deduction type options
+                         will appear here.
+                     </p>
+
+                     <p class="inline-guide-text">
+
+                         <strong>
+                             If you need help creating a deduction type,
+                             use this guide:
+                         </strong>
+
+                         <a
+                             href="/settings/settings.html?module=payroll&guide=deduction-types"
+                             class="inline-guide-link reference-guide-link"
+                         >
+                             Deduction Types Guide
+
+                             <span class="external-link-icon">
+
+                                 <svg
+                                     viewBox="0 0 24 24"
+                                     aria-hidden="true"
+                                 >
+
+                                     <path d="M14 3h7v7"></path>
+
+                                     <path d="M10 14L21 3"></path>
+
+                                     <path
+                                         d="M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"
+                                     ></path>
+
+                                 </svg>
+
+                             </span>
+
+                         </a>
+
+                     </p>
+
+                     <img
+                         src="/image3/payroll-deductions-02.png"
+                         alt="Select a deduction type"
+                     >
+
+                     <div class="step-navigation">
+
+                         <button class="step-nav-button prev-step">
+                             ← Back
+                         </button>
+
+                         <button class="step-nav-button next-step">
+                             Next →
+                         </button>
+
+                     </div>
+
+                 </div>
+
+             </details>
+
+
+             <!-- Step 3 -->
+             <details class="guide-step">
+
+                 <summary>
+                     <span class="step-number">3</span>
+                     <span>Enter the Deduction Amount</span>
+                 </summary>
+
+                 <div class="step-details">
+
+                     <p>
+                         Enter the required amount
+                         in the Amount field.
+                     </p>
+
+                     <p>
+                         This amount will be deducted
+                         from the employee's salary every month
+                         during the selected deduction period.
+                     </p>
+
+                     <img
+                         src="/image3/payroll-deductions-03.png"
+                         alt="Enter the monthly deduction amount"
+                     >
+
+                     <div class="step-navigation">
+
+                         <button class="step-nav-button prev-step">
+                             ← Back
+                         </button>
+
+                         <button class="step-nav-button next-step">
+                             Next →
+                         </button>
+
+                     </div>
+
+                 </div>
+
+             </details>
+
+
+             <!-- Step 4 -->
+             <details class="guide-step">
+
+                 <summary>
+                     <span class="step-number">4</span>
+                     <span>Select the Deduction Period</span>
+                 </summary>
+
+                 <div class="step-details">
+
+                     <p>
+                         Select the Start Month and End Month
+                         to set the deduction period.
+                     </p>
+
+                     <p>
+                         The deduction will be applied
+                         every month during this period.
+                     </p>
+
+                     <p>
+                         If the deduction should continue
+                         without a specified end date,
+                         leave the End Month field blank.
+                     </p>
+
+                     <img
+                         src="/image3/payroll-deductions-04.png"
+                         alt="Select deduction start and end months"
+                     >
+
+                     <div class="step-navigation">
+
+                         <button class="step-nav-button prev-step">
+                             ← Back
+                         </button>
+
+                         <button class="step-nav-button next-step">
+                             Next →
+                         </button>
+
+                     </div>
+
+                 </div>
+
+             </details>
+
+
+             <!-- Step 5 -->
+             <details class="guide-step">
+
+                 <summary>
+                     <span class="step-number">5</span>
+                     <span>Assign the Deduction</span>
+                 </summary>
+
+                 <div class="step-details">
+
+                     <p>
+                         Keep the Active option enabled
+                         if the deduction should be applied
+                         to the employee's payroll.
+                     </p>
+
+                     <p>
+                         Then click the Assign Deduction button
+                         to complete the assignment.
+                     </p>
+
+                     <img
+                         src="/image3/payroll-deductions-05.png"
+                         alt="Activate and assign the deduction"
+                     >
+
+                     <div class="step-navigation">
+
+                         <button class="step-nav-button prev-step">
+                             ← Back
+                         </button>
+
+                         <button class="step-nav-button next-step">
+                             Next →
+                         </button>
+
+                     </div>
+
+                 </div>
+
+             </details>
+
+
+             <!-- Step 6 -->
+             <details class="guide-step">
+
+                 <summary>
+                     <span class="step-number">6</span>
+                     <span>Confirm the Deduction Assignment</span>
+                 </summary>
+
+                 <div class="step-details">
+
+                     <p>
+                         After successfully assigning
+                         the deduction, the assigned deduction
+                         type will appear in the employee's
+                         deduction list.
+                     </p>
+
+                     <img
+                         src="/image3/payroll-deductions-06.png"
+                         alt="Deduction assigned successfully"
+                     >
+
+                     <div class="step-navigation">
+
+                         <button class="step-nav-button prev-step">
+                             ← Back
+                         </button>
+
+                     </div>
+
+                 </div>
+
+             </details>
+
+         </section>
+     `;
+
+ }
+
+
+
+
+ // ==============================
+ // Content Navigation
+ // ==============================
+ detailContent.addEventListener("click", function(event) {
+
+     // ------------------------------
+     // Open a Payroll Sub-Guide
+     // ------------------------------
+     const payrollTab = event.target.closest(
+         "[data-payroll-tab]"
+     );
+
+     if (payrollTab) {
+
+         const payrollTabName =
+             payrollTab.dataset.payrollTab;
+
+
+         // Only open completed guides
+         if (
+             payrollTabName !== "earnings" &&
+             payrollTabName !== "deductions"
+         ) {
+             return;
+         }
+
+
+         // Start animation
+         detailContent.classList.add("page-change");
+
+         setTimeout(function() {
+
+             if (payrollTabName === "earnings") {
+
+                 showPayrollEarningsGuide();
+
+             } else if (payrollTabName === "deductions") {
+
+                 showPayrollDeductionsGuide();
+
+             }
+
+
+             // Finish animation
+             requestAnimationFrame(function() {
+
+                 requestAnimationFrame(function() {
+
+                     detailContent.classList.remove(
+                         "page-change"
+                     );
+
+                 });
+
+             });
+
+         }, 200);
+
+         return;
+     }
+
+
+     // ------------------------------
+     // Reference Guide Navigation
+     // ------------------------------
+     const referenceLink = event.target.closest(
+         ".reference-guide-link"
+     );
+
+     if (referenceLink) {
+
+         event.preventDefault();
+
+         const currentStep = referenceLink.closest(
+             ".guide-step"
+         );
+
+         const activeTab = document.querySelector(
+             ".employee-detail-link.active"
+         );
+
+         const returnUrl = new URL(
+             window.location.href
+         );
+
+
+         // Remember the current Employee Details tab
+         if (activeTab) {
+
+             returnUrl.searchParams.set(
+                 "tab",
+                 activeTab.dataset.employeeTab
+             );
+
+         }
+
+
+         // Remember the current guide step
+         if (currentStep && currentStep.id) {
+
+             returnUrl.searchParams.set(
+                 "step",
+                 currentStep.id
+             );
+
+         } else {
+
+             returnUrl.searchParams.delete("step");
+
+         }
+
+
+         // Remember Earnings or Deductions
+         const payrollGuide = detailContent.querySelector(
+             ".payroll-subguide"
+         );
+
+         if (payrollGuide && payrollGuide.dataset.payrollSubtab) {
+
+             returnUrl.searchParams.set(
+                 "subtab",
+                 payrollGuide.dataset.payrollSubtab
+             );
+
+         } else {
+
+             returnUrl.searchParams.delete("subtab");
+
+         }
+
+
+         // Save previous guide location
+         returnUrl.searchParams.delete("reference");
+
+         sessionStorage.setItem(
+             "vauraGuideReturn",
+             returnUrl.href
+         );
+
+
+         // Open the reference guide
+         const destinationUrl = new URL(
+             referenceLink.href
+         );
+
+         destinationUrl.searchParams.set(
+             "reference",
+             "true"
+         );
+
+
+         // Start page exit animation
+         document.body.classList.add("page-exit");
+
+         setTimeout(function() {
+
+             window.location.href = destinationUrl.href;
+
+         }, 250);
+
+         return;
+     }
+
+
+     // ------------------------------
+     // Next Step
+     // ------------------------------
+     const nextButton = event.target.closest(
+         ".next-step"
+     );
+
+     if (nextButton) {
+
+         const currentStep = nextButton.closest(
+             ".guide-step"
+         );
+
+         const allSteps = Array.from(
+             detailContent.querySelectorAll(
+                 ".guide-step"
+             )
+         );
+
+         const currentIndex =
+             allSteps.indexOf(currentStep);
+
+
+         if (currentIndex < allSteps.length - 1) {
+
+             currentStep.removeAttribute("open");
+
+             allSteps[currentIndex + 1]
+                 .setAttribute("open", "");
+
+             allSteps[currentIndex + 1]
+                 .scrollIntoView({
+                     behavior: "smooth",
+                     block: "start"
+                 });
+
+         }
+
+         return;
+     }
+
+
+     // ------------------------------
+     // Previous Step
+     // ------------------------------
+     const prevButton = event.target.closest(
+         ".prev-step"
+     );
+
+     if (prevButton) {
+
+         const currentStep = prevButton.closest(
+             ".guide-step"
+         );
+
+         const allSteps = Array.from(
+             detailContent.querySelectorAll(
+                 ".guide-step"
+             )
+         );
+
+         const currentIndex =
+             allSteps.indexOf(currentStep);
+
+
+         if (currentIndex > 0) {
+
+             currentStep.removeAttribute("open");
+
+             allSteps[currentIndex - 1]
+                 .setAttribute("open", "");
+
+             allSteps[currentIndex - 1]
+                 .scrollIntoView({
+                     behavior: "smooth",
+                     block: "start"
+                 });
+
+         }
+
+         return;
+     }
+
+ });
 
 
 // ==============================
@@ -1508,7 +2684,7 @@ detailLinks.forEach(function(link) {
 
     link.addEventListener("click", function() {
 
-        // Do not reload current tab
+        // Do not reload the current tab
         if (link.classList.contains("active")) {
             return;
         }
@@ -1520,28 +2696,33 @@ detailLinks.forEach(function(link) {
         // Start animation
         detailContent.classList.add("page-change");
 
-
         setTimeout(function() {
 
-            // Remove active state
+            // Remove previous active state
             detailLinks.forEach(function(item) {
+
                 item.classList.remove("active");
+
             });
 
 
-            // Select clicked tab
+            // Activate the selected tab
             link.classList.add("active");
 
 
-            // Load tab content
+            // Load selected tab content
             showEmployeeDetailTab(tabName);
 
 
-            // Fade new content in
+            // Finish animation
             requestAnimationFrame(function() {
 
                 requestAnimationFrame(function() {
-                    detailContent.classList.remove("page-change");
+
+                    detailContent.classList.remove(
+                        "page-change"
+                    );
+
                 });
 
             });
@@ -1554,7 +2735,7 @@ detailLinks.forEach(function(link) {
 
 
 // ==============================
-// Back Page Animation
+// Back Navigation
 // ==============================
 document.addEventListener("click", function(event) {
 
@@ -1564,19 +2745,80 @@ document.addEventListener("click", function(event) {
 
     if (!backButton) return;
 
-
     event.preventDefault();
 
 
-    const previousPage = backButton.href;
+    // ------------------------------
+    // Back From a Payroll Sub-Guide
+    // ------------------------------
+    const payrollGuide = detailContent.querySelector(
+        ".payroll-subguide"
+    );
+
+    if (payrollGuide) {
+
+        // Start animation
+        detailContent.classList.add("page-change");
+
+        setTimeout(function() {
+
+            // Return to Payroll Assignment options
+            showPayrollAssignment();
 
 
+            // Finish animation
+            requestAnimationFrame(function() {
+
+                requestAnimationFrame(function() {
+
+                    detailContent.classList.remove(
+                        "page-change"
+                    );
+
+                });
+
+            });
+
+        }, 200);
+
+        return;
+    }
+
+
+    // ------------------------------
+    // Back To Employee Management
+    // ------------------------------
+    const previousPage = new URL(
+        backButton.href
+    );
+
+    const urlParams = new URLSearchParams(
+        window.location.search
+    );
+
+
+    // Return to the Add Employee guide if needed
+    if (urlParams.get("from") === "add-employee") {
+
+        previousPage.searchParams.set(
+            "guide",
+            "add-employee"
+        );
+
+        previousPage.searchParams.set(
+            "returnTo",
+            "after-employee"
+        );
+
+    }
+
+
+    // Start page exit animation
     document.body.classList.add("page-exit");
-
 
     setTimeout(function() {
 
-        window.location.href = previousPage;
+        window.location.href = previousPage.href;
 
     }, 250);
 
@@ -1584,6 +2826,106 @@ document.addEventListener("click", function(event) {
 
 
 // ==============================
-// Default Tab
+// Load Default or Return Location
 // ==============================
-showEmployeeDetailTab("personal-details");
+const employeeUrlParams = new URLSearchParams(
+    window.location.search
+);
+
+const requestedTab = employeeUrlParams.get(
+    "tab"
+);
+
+const requestedSubtab = employeeUrlParams.get(
+    "subtab"
+);
+
+const requestedStep = employeeUrlParams.get(
+    "step"
+);
+
+
+// ------------------------------
+// Restore Employee Details Tab
+// ------------------------------
+if (requestedTab) {
+
+    const requestedTabLink = document.querySelector(
+        `.employee-detail-link[data-employee-tab="${requestedTab}"]`
+    );
+
+    if (requestedTabLink) {
+
+        // Remove previous active tab
+        detailLinks.forEach(function(link) {
+
+            link.classList.remove("active");
+
+        });
+
+
+        // Activate requested tab
+        requestedTabLink.classList.add("active");
+
+
+        // Restore Payroll sub-guide if needed
+        if (
+            requestedTab === "payroll-assignment" &&
+            requestedSubtab === "earnings"
+        ) {
+
+            showPayrollEarningsGuide();
+
+        } else if (
+            requestedTab === "payroll-assignment" &&
+            requestedSubtab === "deductions"
+        ) {
+
+            showPayrollDeductionsGuide();
+
+        } else {
+
+            showEmployeeDetailTab(requestedTab);
+
+        }
+
+
+        // ------------------------------
+        // Restore Exact Previous Step
+        // ------------------------------
+        if (requestedStep) {
+
+            setTimeout(function() {
+
+                const step = document.getElementById(
+                    requestedStep
+                );
+
+                if (step) {
+
+                    step.setAttribute("open", "");
+
+                    step.scrollIntoView({
+                        behavior: "smooth",
+                        block: "start"
+                    });
+
+                }
+
+            }, 150);
+
+        }
+
+    } else {
+
+        // Default tab if requested tab is not found
+        showEmployeeDetailTab("personal-details");
+
+    }
+
+} else {
+
+    // Normal page load
+    showEmployeeDetailTab("personal-details");
+
+}
