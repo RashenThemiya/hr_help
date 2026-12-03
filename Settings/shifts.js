@@ -39,7 +39,7 @@ function showAddShiftGuide() {
                     </p>
 
                     <img
-                        src="/image2/shift-01.png"
+                        src="../image2/shift-01.png"
                         alt="Open Shifts"
                     >
 
@@ -71,7 +71,7 @@ function showAddShiftGuide() {
                     </p>
 
                     <img
-                        src="/image2/shift-02.png"
+                        src="../image2/shift-02.png"
                         alt="Enter shift name"
                     >
 
@@ -112,7 +112,7 @@ function showAddShiftGuide() {
                     </p>
 
                     <img
-                        src="/image2/shift-03.png"
+                        src="../image2/shift-03.png"
                         alt="Set shift start and end time"
                     >
 
@@ -159,7 +159,7 @@ function showAddShiftGuide() {
                     </p>
 
                     <img
-                        src="/image2/shift-04.png"
+                        src="../image2/shift-04.png"
                         alt="Set shift start grace times"
                     >
 
@@ -206,7 +206,7 @@ function showAddShiftGuide() {
                     </p>
 
                     <img
-                        src="/image2/shift-05.png"
+                        src="../image2/shift-05.png"
                         alt="Set shift end grace times"
                     >
 
@@ -243,7 +243,7 @@ function showAddShiftGuide() {
                     </p>
 
                     <img
-                        src="/image2/shift-06.png"
+                        src="../image2/shift-06.png"
                         alt="Enter full day minutes"
                     >
 
@@ -280,7 +280,7 @@ function showAddShiftGuide() {
                     </p>
 
                     <img
-                        src="/image2/shift-07.png"
+                        src="../image2/shift-07.png"
                         alt="Select overnight shift"
                     >
 
@@ -317,7 +317,7 @@ function showAddShiftGuide() {
                     </p>
 
                     <img
-                        src="/image2/shift-08.png"
+                        src="../image2/shift-08.png"
                         alt="Create shift"
                     >
 
@@ -359,7 +359,7 @@ function showAddShiftGuide() {
                     </p>
 
                     <img
-                        src="/image2/shift-09.png"
+                        src="../image2/shift-09.png"
                         alt="New shift successfully created"
                     >
 
@@ -396,7 +396,7 @@ function showAddShiftGuide() {
                     </p>
 
                     <img
-                        src="/image2/shift-10.png"
+                        src="../image2/shift-10.png"
                         alt="Edit or remove shift"
                     >
 

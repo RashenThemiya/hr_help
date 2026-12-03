@@ -146,7 +146,7 @@ function showPayrollCurrenciesGuide() {
                     </p>
 
                     <img
-                        src="/image2/payroll-currency-01.png"
+                        src="../image2/payroll-currency-01.png"
                         alt="Open Payroll Currencies"
                     >
 
@@ -178,7 +178,7 @@ function showPayrollCurrenciesGuide() {
                     </p>
 
                     <img
-                        src="/image2/payroll-currency-02.png"
+                        src="../image2/payroll-currency-02.png"
                         alt="Enter currency code"
                     >
 
@@ -214,7 +214,7 @@ function showPayrollCurrenciesGuide() {
                     </p>
 
                     <img
-                        src="/image2/payroll-currency-03.png"
+                        src="../image2/payroll-currency-03.png"
                         alt="Enter currency symbol"
                     >
 
@@ -250,7 +250,7 @@ function showPayrollCurrenciesGuide() {
                     </p>
 
                     <img
-                        src="/image2/payroll-currency-04.png"
+                        src="../image2/payroll-currency-04.png"
                         alt="Enter currency name"
                     >
 
@@ -287,7 +287,7 @@ function showPayrollCurrenciesGuide() {
                     </p>
 
                     <img
-                        src="/image2/payroll-currency-05.png"
+                        src="../image2/payroll-currency-05.png"
                         alt="Set currency decimal places"
                     >
 
@@ -325,7 +325,7 @@ function showPayrollCurrenciesGuide() {
                     </p>
 
                     <img
-                        src="/image2/payroll-currency-06.png"
+                        src="../image2/payroll-currency-06.png"
                         alt="Keep the currency active"
                     >
 
@@ -362,7 +362,7 @@ function showPayrollCurrenciesGuide() {
                     </p>
 
                     <img
-                        src="/image2/payroll-currency-07.png"
+                        src="../image2/payroll-currency-07.png"
                         alt="Add the new payroll currency"
                     >
 
@@ -399,7 +399,7 @@ function showPayrollCurrenciesGuide() {
                     </p>
 
                     <img
-                        src="/image2/payroll-currency-08.png"
+                        src="../image2/payroll-currency-08.png"
                         alt="Confirm payroll currency creation"
                     >
 
@@ -436,7 +436,7 @@ function showPayrollCurrenciesGuide() {
                     </p>
 
                     <img
-                        src="/image2/payroll-currency-09.png"
+                        src="../image2/payroll-currency-09.png"
                         alt="New payroll currency displayed"
                     >
 
@@ -478,7 +478,7 @@ function showPayrollCurrenciesGuide() {
                     </p>
 
                     <img
-                        src="/image2/payroll-currency-10.png"
+                        src="../image2/payroll-currency-10.png"
                         alt="View edit or remove a payroll currency"
                     >
 
@@ -519,7 +519,7 @@ function showPayrollCurrenciesGuide() {
                     </p>
 
                     <img
-                        src="/image2/payroll-currency-11.png"
+                        src="../image2/payroll-currency-11.png"
                         alt="Manage the default payroll currency"
                     >
 
@@ -610,7 +610,7 @@ function showPayrollOverviewOrderGuide() {
                     </p>
 
                     <img
-                        src="/image2/payroll-overview-order-01.png"
+                        src="../image2/payroll-overview-order-01.png"
                         alt="Open Payroll Overview Order"
                     >
 
@@ -649,7 +649,7 @@ function showPayrollOverviewOrderGuide() {
                     </p>
 
                     <img
-                        src="/image2/payroll-overview-order-02.png"
+                        src="../image2/payroll-overview-order-02.png"
                         alt="Payroll Overview Layout groups and columns"
                     >
 
@@ -696,7 +696,7 @@ function showPayrollOverviewOrderGuide() {
                     </p>
 
                     <img
-                        src="/image2/payroll-overview-order-03.png"
+                        src="../image2/payroll-overview-order-03.png"
                         alt="Rearrange payroll overview groups and columns"
                     >
 
@@ -773,7 +773,7 @@ function showPayslipStructureGuide() {
                     </p>
 
                     <img
-                        src="/image2/payslip-structure-01.png"
+                        src="../image2/payslip-structure-01.png"
                         alt="Open Payslip Structure"
                     >
 
@@ -805,7 +805,7 @@ function showPayslipStructureGuide() {
                     </p>
 
                     <img
-                        src="/image2/payslip-structure-02.png"
+                        src="../image2/payslip-structure-02.png"
                         alt="Click Create Structure"
                     >
 
@@ -842,7 +842,7 @@ function showPayslipStructureGuide() {
                     </p>
 
                     <img
-                        src="/image2/payslip-structure-03.png"
+                        src="../image2/payslip-structure-03.png"
                         alt="Open the Payslip Structure builder"
                     >
 
@@ -879,7 +879,7 @@ function showPayslipStructureGuide() {
                     </p>
 
                     <img
-                        src="/image2/payslip-structure-04.png"
+                        src="../image2/payslip-structure-04.png"
                         alt="Build the payslip structure"
                     >
 
@@ -919,7 +919,7 @@ function showPayslipStructureGuide() {
                     </p>
 
                     <img
-                        src="/image2/payslip-structure-05.png"
+                        src="../image2/payslip-structure-05.png"
                         alt="Create the payslip template"
                     >
 
@@ -956,7 +956,7 @@ function showPayslipStructureGuide() {
                     </p>
 
                     <img
-                        src="/image2/payslip-structure-06.png"
+                        src="../image2/payslip-structure-06.png"
                         alt="Created payslip displayed"
                     >
 
@@ -993,7 +993,7 @@ function showPayslipStructureGuide() {
                     </p>
 
                     <img
-                        src="/image2/payslip-structure-07.png"
+                        src="../image2/payslip-structure-07.png"
                         alt="Manage the payslip template"
                     >
 
@@ -1034,7 +1034,7 @@ function showPayslipStructureGuide() {
                     </p>
 
                     <img
-                        src="/image2/payslip-structure-08.png"
+                        src="../image2/payslip-structure-08.png"
                         alt="Edit an existing payslip"
                     >
 
@@ -1077,7 +1077,7 @@ function showPayslipStructureGuide() {
                     </p>
 
                     <img
-                        src="/image2/payslip-structure-09.png"
+                        src="../image2/payslip-structure-09.png"
                         alt="Save the payslip as a new version"
                     >
 
@@ -1117,7 +1117,7 @@ function showPayslipStructureGuide() {
                     </p>
 
                     <img
-                        src="/image2/payslip-structure-10.png"
+                        src="../image2/payslip-structure-10.png"
                         alt="View saved payslip versions"
                     >
 
@@ -1154,7 +1154,7 @@ function showPayslipStructureGuide() {
                     </p>
 
                     <img
-                        src="/image2/payslip-structure-11.png"
+                        src="../image2/payslip-structure-11.png"
                         alt="View or edit a payslip version"
                     >
 
@@ -1199,7 +1199,7 @@ function showPayslipStructureGuide() {
                     </p>
 
                     <img
-                        src="/image2/payslip-structure-12.png"
+                        src="../image2/payslip-structure-12.png"
                         alt="Open employee assignment for the payslip"
                     >
 
@@ -1241,7 +1241,7 @@ function showPayslipStructureGuide() {
                     </p>
 
                     <img
-                        src="/image2/payslip-structure-13.png"
+                        src="../image2/payslip-structure-13.png"
                         alt="Select employees for the payslip"
                     >
 
@@ -1278,7 +1278,7 @@ function showPayslipStructureGuide() {
                     </p>
 
                     <img
-                        src="/image2/payslip-structure-14.png"
+                        src="../image2/payslip-structure-14.png"
                         alt="Confirm employee assignment"
                     >
 
@@ -1315,7 +1315,7 @@ function showPayslipStructureGuide() {
                     </p>
 
                     <img
-                        src="/image2/payslip-structure-15.png"
+                        src="../image2/payslip-structure-15.png"
                         alt="Employees successfully assigned to the payslip"
                     >
 
@@ -1381,7 +1381,7 @@ function showDeductionTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/deduction-type-01.png"
+                        src="../image2/deduction-type-01.png"
                         alt="Open the Deduction Types section"
                     >
 
@@ -1413,7 +1413,7 @@ function showDeductionTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/deduction-type-02.png"
+                        src="../image2/deduction-type-02.png"
                         alt="Enter deduction type name"
                     >
 
@@ -1450,7 +1450,7 @@ function showDeductionTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/deduction-type-03.png"
+                        src="../image2/deduction-type-03.png"
                         alt="Enter deduction type description"
                     >
 
@@ -1487,7 +1487,7 @@ function showDeductionTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/deduction-type-04.png"
+                        src="../image2/deduction-type-04.png"
                         alt="Select deduction type options"
                     >
 
@@ -1524,7 +1524,7 @@ function showDeductionTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/deduction-type-05.png"
+                        src="../image2/deduction-type-05.png"
                         alt="Add Deduction Type button"
                     >
 
@@ -1561,7 +1561,7 @@ function showDeductionTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/deduction-type-06.png"
+                        src="../image2/deduction-type-06.png"
                         alt="Confirm deduction type creation"
                     >
 
@@ -1598,7 +1598,7 @@ function showDeductionTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/deduction-type-07.png"
+                        src="../image2/deduction-type-07.png"
                         alt="New deduction type displayed in the list"
                     >
 
@@ -1635,7 +1635,7 @@ function showDeductionTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/deduction-type-08.png"
+                        src="../image2/deduction-type-08.png"
                         alt="Edit or remove deduction type"
                     >
 
@@ -1674,7 +1674,7 @@ function showDeductionTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/deduction-type-09.png"
+                        src="../image2/deduction-type-09.png"
                         alt="One-Time deduction type"
                     >
 
@@ -1718,7 +1718,7 @@ function showDeductionTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/deduction-type-10.png"
+                        src="../image2/deduction-type-10.png"
                         alt="Enable the Recurring option"
                     >
 
@@ -1780,7 +1780,7 @@ function showDelayConfigurationGuide() {
                     </p>
 
                     <img
-                        src="/image2/delay-configuration-01.png"
+                        src="../image2/delay-configuration-01.png"
                         alt="Open Delay Configuration"
                     >
 
@@ -1812,7 +1812,7 @@ function showDelayConfigurationGuide() {
                     </p>
 
                     <img
-                        src="/image2/delay-configuration-02.png"
+                        src="../image2/delay-configuration-02.png"
                         alt="Enter maximum late minutes"
                     >
 
@@ -1849,7 +1849,7 @@ function showDelayConfigurationGuide() {
                     </p>
 
                     <img
-                        src="/image2/delay-configuration-03.png"
+                        src="../image2/delay-configuration-03.png"
                         alt="Enter penalty minutes per cycle"
                     >
 
@@ -1887,7 +1887,7 @@ function showDelayConfigurationGuide() {
                     </p>
 
                     <img
-                        src="/image2/delay-configuration-04.png"
+                        src="../image2/delay-configuration-04.png"
                         alt="Enter maximum period"
                     >
 
@@ -1923,7 +1923,7 @@ function showDelayConfigurationGuide() {
                     </p>
 
                     <img
-                        src="/image2/delay-configuration-05.png"
+                        src="../image2/delay-configuration-05.png"
                         alt="Enter rate per cycle"
                     >
 
@@ -1960,7 +1960,7 @@ function showDelayConfigurationGuide() {
                     </p>
 
                     <img
-                        src="/image2/delay-configuration-06.png"
+                        src="../image2/delay-configuration-06.png"
                         alt="Save delay configuration"
                     >
 
@@ -1997,7 +1997,7 @@ function showDelayConfigurationGuide() {
                     </p>
 
                     <img
-                        src="/image2/delay-configuration-07.png"
+                        src="../image2/delay-configuration-07.png"
                         alt="Confirm delay configuration"
                     >
 
@@ -2034,7 +2034,7 @@ function showDelayConfigurationGuide() {
                     </p>
 
                     <img
-                        src="/image2/delay-configuration-08.png"
+                        src="../image2/delay-configuration-08.png"
                         alt="Delay policy displayed"
                     >
 
@@ -2071,7 +2071,7 @@ function showDelayConfigurationGuide() {
                     </p>
 
                     <img
-                        src="/image2/delay-configuration-09.png"
+                        src="../image2/delay-configuration-09.png"
                         alt="Edit or remove delay configuration"
                     >
 
@@ -2133,7 +2133,7 @@ function showEarlyLeaveConfigurationGuide() {
                     </p>
 
                     <img
-                        src="/image2/early-leave-configuration-01.png"
+                        src="../image2/early-leave-configuration-01.png"
                         alt="Open Early Leave Configuration"
                     >
 
@@ -2165,7 +2165,7 @@ function showEarlyLeaveConfigurationGuide() {
                     </p>
 
                     <img
-                        src="/image2/early-leave-configuration-02.png"
+                        src="../image2/early-leave-configuration-02.png"
                         alt="Enter maximum daily early leave limit"
                     >
 
@@ -2203,7 +2203,7 @@ function showEarlyLeaveConfigurationGuide() {
                     </p>
 
                     <img
-                        src="/image2/early-leave-configuration-03.png"
+                        src="../image2/early-leave-configuration-03.png"
                         alt="Enter early leave minutes per cycle"
                     >
 
@@ -2241,7 +2241,7 @@ function showEarlyLeaveConfigurationGuide() {
                     </p>
 
                     <img
-                        src="/image2/early-leave-configuration-04.png"
+                        src="../image2/early-leave-configuration-04.png"
                         alt="Enter maximum early leave period"
                     >
 
@@ -2277,7 +2277,7 @@ function showEarlyLeaveConfigurationGuide() {
                     </p>
 
                     <img
-                        src="/image2/early-leave-configuration-05.png"
+                        src="../image2/early-leave-configuration-05.png"
                         alt="Enter early leave rate per cycle"
                     >
 
@@ -2314,7 +2314,7 @@ function showEarlyLeaveConfigurationGuide() {
                     </p>
 
                     <img
-                        src="/image2/early-leave-configuration-06.png"
+                        src="../image2/early-leave-configuration-06.png"
                         alt="Save early leave configuration"
                     >
 
@@ -2351,7 +2351,7 @@ function showEarlyLeaveConfigurationGuide() {
                     </p>
 
                     <img
-                        src="/image2/early-leave-configuration-07.png"
+                        src="../image2/early-leave-configuration-07.png"
                         alt="Confirm early leave configuration"
                     >
 
@@ -2388,7 +2388,7 @@ function showEarlyLeaveConfigurationGuide() {
                     </p>
 
                     <img
-                        src="/image2/early-leave-configuration-08.png"
+                        src="../image2/early-leave-configuration-08.png"
                         alt="Early Leave Policy displayed"
                     >
 
@@ -2425,7 +2425,7 @@ function showEarlyLeaveConfigurationGuide() {
                     </p>
 
                     <img
-                        src="/image2/early-leave-configuration-09.png"
+                        src="../image2/early-leave-configuration-09.png"
                         alt="Edit or remove Early Leave Policy"
                     >
 
@@ -2487,7 +2487,7 @@ function showEarningTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/earning-type-01.png"
+                        src="../image2/earning-type-01.png"
                         alt="Open the Earning Types section"
                     >
 
@@ -2519,7 +2519,7 @@ function showEarningTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/earning-type-02.png"
+                        src="../image2/earning-type-02.png"
                         alt="Enter the earning type name"
                     >
 
@@ -2589,7 +2589,7 @@ function showEarningTypesGuide() {
                     </ul>
 
                     <img
-                        src="/image2/earning-type-03.png"
+                        src="../image2/earning-type-03.png"
                         alt="Select earning type options"
                     >
 
@@ -2626,7 +2626,7 @@ function showEarningTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/earning-type-04.png"
+                        src="../image2/earning-type-04.png"
                         alt="Save the earning type"
                     >
 
@@ -2663,7 +2663,7 @@ function showEarningTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/earning-type-05.png"
+                        src="../image2/earning-type-05.png"
                         alt="Confirm earning type creation"
                     >
 
@@ -2700,7 +2700,7 @@ function showEarningTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/earning-type-06.png"
+                        src="../image2/earning-type-06.png"
                         alt="New earning type displayed in the list"
                     >
 
@@ -2737,7 +2737,7 @@ function showEarningTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/earning-type-07.png"
+                        src="../image2/earning-type-07.png"
                         alt="Edit or remove an earning type"
                     >
 
@@ -2800,7 +2800,7 @@ function showMonthlyTaxGuide() {
                     </p>
 
                     <img
-                        src="/image2/monthly-tax-01.png"
+                        src="../image2/monthly-tax-01.png"
                         alt="Open the Monthly Tax section"
                     >
 
@@ -2832,7 +2832,7 @@ function showMonthlyTaxGuide() {
                     </p>
 
                     <img
-                        src="/image2/monthly-tax-02.png"
+                        src="../image2/monthly-tax-02.png"
                         alt="Enter the tax slab name"
                     >
 
@@ -2868,7 +2868,7 @@ function showMonthlyTaxGuide() {
                     </p>
 
                     <img
-                        src="/image2/monthly-tax-03.png"
+                        src="../image2/monthly-tax-03.png"
                         alt="Enter minimum income amount"
                     >
 
@@ -2904,7 +2904,7 @@ function showMonthlyTaxGuide() {
                     </p>
 
                     <img
-                        src="/image2/monthly-tax-04.png"
+                        src="../image2/monthly-tax-04.png"
                         alt="Enter maximum income amount"
                     >
 
@@ -2940,7 +2940,7 @@ function showMonthlyTaxGuide() {
                     </p>
 
                     <img
-                        src="/image2/monthly-tax-05.png"
+                        src="../image2/monthly-tax-05.png"
                         alt="Enter the tax rate"
                     >
 
@@ -2977,7 +2977,7 @@ function showMonthlyTaxGuide() {
                     </p>
 
                     <img
-                        src="/image2/monthly-tax-06.png"
+                        src="../image2/monthly-tax-06.png"
                         alt="Enter fixed deduction amount"
                     >
 
@@ -3014,7 +3014,7 @@ function showMonthlyTaxGuide() {
                     </p>
 
                     <img
-                        src="/image2/monthly-tax-07.png"
+                        src="../image2/monthly-tax-07.png"
                         alt="Select monthly tax slab options"
                     >
 
@@ -3051,7 +3051,7 @@ function showMonthlyTaxGuide() {
                     </p>
 
                     <img
-                        src="/image2/monthly-tax-08.png"
+                        src="../image2/monthly-tax-08.png"
                         alt="Save the monthly tax slab"
                     >
 
@@ -3088,7 +3088,7 @@ function showMonthlyTaxGuide() {
                     </p>
 
                     <img
-                        src="/image2/monthly-tax-09.png"
+                        src="../image2/monthly-tax-09.png"
                         alt="Confirm monthly tax slab creation"
                     >
 
@@ -3125,7 +3125,7 @@ function showMonthlyTaxGuide() {
                     </p>
 
                     <img
-                        src="/image2/monthly-tax-10.png"
+                        src="../image2/monthly-tax-10.png"
                         alt="New monthly tax slab displayed"
                     >
 
@@ -3162,7 +3162,7 @@ function showMonthlyTaxGuide() {
                     </p>
 
                     <img
-                        src="/image2/monthly-tax-11.png"
+                        src="../image2/monthly-tax-11.png"
                         alt="Add a sub-slab under the main tax slab"
                     >
 
@@ -3201,7 +3201,7 @@ function showMonthlyTaxGuide() {
                     </p>
 
                     <img
-                        src="/image2/monthly-tax-12.png"
+                        src="../image2/monthly-tax-12.png"
                         alt="Locked fields when adding a sub-slab"
                     >
 
@@ -3239,7 +3239,7 @@ function showMonthlyTaxGuide() {
                     </p>
 
                     <img
-                        src="/image2/monthly-tax-13.png"
+                        src="../image2/monthly-tax-13.png"
                         alt="Complete and save sub-slab details"
                     >
 
@@ -3276,7 +3276,7 @@ function showMonthlyTaxGuide() {
                     </p>
 
                     <img
-                        src="/image2/monthly-tax-14.png"
+                        src="../image2/monthly-tax-14.png"
                         alt="Confirm sub-slab creation"
                     >
 
@@ -3313,7 +3313,7 @@ function showMonthlyTaxGuide() {
                     </p>
 
                     <img
-                        src="/image2/monthly-tax-15.png"
+                        src="../image2/monthly-tax-15.png"
                         alt="Sub-slab displayed under main tax slab"
                     >
 
@@ -3350,7 +3350,7 @@ function showMonthlyTaxGuide() {
                     </p>
 
                     <img
-                        src="/image2/monthly-tax-16.png"
+                        src="../image2/monthly-tax-16.png"
                         alt="Edit or remove tax slabs"
                     >
 
@@ -3388,7 +3388,7 @@ function showMonthlyTaxGuide() {
                     </p>
 
                     <img
-                        src="/image2/monthly-tax-17.png"
+                        src="../image2/monthly-tax-17.png"
                         alt="Add another main tax slab"
                     >
 
@@ -3450,7 +3450,7 @@ function showNoPayTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/no-pay-type-01.png"
+                        src="../image2/no-pay-type-01.png"
                         alt="Open the No-Pay Types section"
                     >
 
@@ -3482,7 +3482,7 @@ function showNoPayTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/no-pay-type-02.png"
+                        src="../image2/no-pay-type-02.png"
                         alt="Enter the no-pay type name"
                     >
 
@@ -3522,7 +3522,7 @@ function showNoPayTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/no-pay-type-03.png"
+                        src="../image2/no-pay-type-03.png"
                         alt="Enter divisor days"
                     >
 
@@ -3559,7 +3559,7 @@ function showNoPayTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/no-pay-type-04.png"
+                        src="../image2/no-pay-type-04.png"
                         alt="Select no-pay type options"
                     >
 
@@ -3596,7 +3596,7 @@ function showNoPayTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/no-pay-type-05.png"
+                        src="../image2/no-pay-type-05.png"
                         alt="Save the no-pay type"
                     >
 
@@ -3633,7 +3633,7 @@ function showNoPayTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/no-pay-type-06.png"
+                        src="../image2/no-pay-type-06.png"
                         alt="Confirm no-pay type creation"
                     >
 
@@ -3670,7 +3670,7 @@ function showNoPayTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/no-pay-type-07.png"
+                        src="../image2/no-pay-type-07.png"
                         alt="New no-pay type displayed"
                     >
 
@@ -3707,7 +3707,7 @@ function showNoPayTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/no-pay-type-08.png"
+                        src="../image2/no-pay-type-08.png"
                         alt="Edit an existing no-pay type"
                     >
 
@@ -3769,7 +3769,7 @@ function showAttendanceNoPayPolicyGuide() {
                     </p>
 
                     <img
-                        src="/image2/attendance-no-pay-01.png"
+                        src="../image2/attendance-no-pay-01.png"
                         alt="Open Attendance No-Pay Policy"
                     >
 
@@ -3802,7 +3802,7 @@ function showAttendanceNoPayPolicyGuide() {
                     </p>
 
                     <img
-                        src="/image2/attendance-no-pay-02.png"
+                        src="../image2/attendance-no-pay-02.png"
                         alt="Enable Attendance No-Pay Policy"
                     >
 
@@ -3842,7 +3842,7 @@ function showAttendanceNoPayPolicyGuide() {
                     </p>
 
                     <img
-                        src="/image2/attendance-no-pay-03.png"
+                        src="../image2/attendance-no-pay-03.png"
                         alt="Add worked-percentage ranges"
                     >
 
@@ -3879,7 +3879,7 @@ function showAttendanceNoPayPolicyGuide() {
                     </p>
 
                     <img
-                        src="/image2/attendance-no-pay-04.png"
+                        src="../image2/attendance-no-pay-04.png"
                         alt="Enter Attendance No-Pay range names"
                     >
 
@@ -3918,7 +3918,7 @@ function showAttendanceNoPayPolicyGuide() {
                     </p>
 
                     <img
-                        src="/image2/attendance-no-pay-05.png"
+                        src="../image2/attendance-no-pay-05.png"
                         alt="Enter percentage values and no-pay days"
                     >
 
@@ -3955,7 +3955,7 @@ function showAttendanceNoPayPolicyGuide() {
                     </p>
 
                     <img
-                        src="/image2/attendance-no-pay-06.png"
+                        src="../image2/attendance-no-pay-06.png"
                         alt="Remove an Attendance No-Pay range"
                     >
 
@@ -3992,7 +3992,7 @@ function showAttendanceNoPayPolicyGuide() {
                     </p>
 
                     <img
-                        src="/image2/attendance-no-pay-07.png"
+                        src="../image2/attendance-no-pay-07.png"
                         alt="Save Attendance No-Pay Policy"
                     >
 
@@ -4029,7 +4029,7 @@ function showAttendanceNoPayPolicyGuide() {
                     </p>
 
                     <img
-                        src="/image2/attendance-no-pay-08.png"
+                        src="../image2/attendance-no-pay-08.png"
                         alt="Confirm Attendance No-Pay Policy"
                     >
 
@@ -4066,7 +4066,7 @@ function showAttendanceNoPayPolicyGuide() {
                     </p>
 
                     <img
-                        src="/image2/attendance-no-pay-09.png"
+                        src="../image2/attendance-no-pay-09.png"
                         alt="Attendance No-Pay Policy displayed"
                     >
 
@@ -4103,7 +4103,7 @@ function showAttendanceNoPayPolicyGuide() {
                     </p>
 
                     <img
-                        src="/image2/attendance-no-pay-10.png"
+                        src="../image2/attendance-no-pay-10.png"
                         alt="Edit or remove Attendance No-Pay Policy"
                     >
 
@@ -4171,7 +4171,7 @@ function showSpecialEarningTaxGuide() {
                     </p>
 
                     <img
-                        src="/image2/special-earning-tax-01.png"
+                        src="../image2/special-earning-tax-01.png"
                         alt="Open the Special Earning Tax section"
                     >
 
@@ -4205,7 +4205,7 @@ function showSpecialEarningTaxGuide() {
                     </p>
 
                     <img
-                        src="/image2/special-earning-tax-02.png"
+                        src="../image2/special-earning-tax-02.png"
                         alt="Enter the Special Earning Tax group name"
                     >
 
@@ -4242,7 +4242,7 @@ function showSpecialEarningTaxGuide() {
                     </p>
 
                     <img
-                        src="/image2/special-earning-tax-03.png"
+                        src="../image2/special-earning-tax-03.png"
                         alt="Enter the Special Earning Tax slab name"
                     >
 
@@ -4279,7 +4279,7 @@ function showSpecialEarningTaxGuide() {
                     </p>
 
                     <img
-                        src="/image2/special-earning-tax-04.png"
+                        src="../image2/special-earning-tax-04.png"
                         alt="Enter income minimum and maximum values"
                     >
 
@@ -4317,7 +4317,7 @@ function showSpecialEarningTaxGuide() {
                     </p>
 
                     <img
-                        src="/image2/special-earning-tax-05.png"
+                        src="../image2/special-earning-tax-05.png"
                         alt="Enter tax rate and less amount"
                     >
 
@@ -4360,7 +4360,7 @@ function showSpecialEarningTaxGuide() {
                     </p>
 
                     <img
-                        src="/image2/special-earning-tax-06.png"
+                        src="../image2/special-earning-tax-06.png"
                         alt="Set the fiscal boundary dates"
                     >
 
@@ -4397,7 +4397,7 @@ function showSpecialEarningTaxGuide() {
                     </p>
 
                     <img
-                        src="/image2/special-earning-tax-07.png"
+                        src="../image2/special-earning-tax-07.png"
                         alt="Select Special Earning Tax options"
                     >
 
@@ -4434,7 +4434,7 @@ function showSpecialEarningTaxGuide() {
                     </p>
 
                     <img
-                        src="/image2/special-earning-tax-08.png"
+                        src="../image2/special-earning-tax-08.png"
                         alt="Create Special Earning Tax group"
                     >
 
@@ -4471,7 +4471,7 @@ function showSpecialEarningTaxGuide() {
                     </p>
 
                     <img
-                        src="/image2/special-earning-tax-09.png"
+                        src="../image2/special-earning-tax-09.png"
                         alt="Confirm Special Earning Tax group creation"
                     >
 
@@ -4509,7 +4509,7 @@ function showSpecialEarningTaxGuide() {
                     </p>
 
                     <img
-                        src="/image2/special-earning-tax-10.png"
+                        src="../image2/special-earning-tax-10.png"
                         alt="Special Earning Tax group and slab displayed"
                     >
 
@@ -4546,7 +4546,7 @@ function showSpecialEarningTaxGuide() {
                     </p>
 
                     <img
-                        src="/image2/special-earning-tax-11.png"
+                        src="../image2/special-earning-tax-11.png"
                         alt="Add another slab to the tax group"
                     >
 
@@ -4590,7 +4590,7 @@ function showSpecialEarningTaxGuide() {
                     </p>
 
                     <img
-                        src="/image2/special-earning-tax-12.png"
+                        src="../image2/special-earning-tax-12.png"
                         alt="Complete the new Special Earning Tax slab details"
                     >
 
@@ -4627,7 +4627,7 @@ function showSpecialEarningTaxGuide() {
                     </p>
 
                     <img
-                        src="/image2/special-earning-tax-13.png"
+                        src="../image2/special-earning-tax-13.png"
                         alt="Confirm the new Special Earning Tax slab"
                     >
 
@@ -4664,7 +4664,7 @@ function showSpecialEarningTaxGuide() {
                     </p>
 
                     <img
-                        src="/image2/special-earning-tax-14.png"
+                        src="../image2/special-earning-tax-14.png"
                         alt="New Special Earning Tax slab displayed under the group"
                     >
 
@@ -4727,7 +4727,7 @@ function showOvertimeConfigurationGuide() {
                     </p>
 
                     <img
-                        src="/image2/overtime-configuration-01.png"
+                        src="../image2/overtime-configuration-01.png"
                         alt="Open Overtime Configuration"
                     >
 
@@ -4760,7 +4760,7 @@ function showOvertimeConfigurationGuide() {
                     </p>
 
                     <img
-                        src="/image2/overtime-configuration-02.png"
+                        src="../image2/overtime-configuration-02.png"
                         alt="Enter maximum daily overtime minutes"
                     >
 
@@ -4802,7 +4802,7 @@ function showOvertimeConfigurationGuide() {
                     </p>
 
                     <img
-                        src="/image2/overtime-configuration-03.png"
+                        src="../image2/overtime-configuration-03.png"
                         alt="Enter overtime minutes per cycle"
                     >
 
@@ -4840,7 +4840,7 @@ function showOvertimeConfigurationGuide() {
                     </p>
 
                     <img
-                        src="/image2/overtime-configuration-04.png"
+                        src="../image2/overtime-configuration-04.png"
                         alt="Enter maximum overtime period minutes"
                     >
 
@@ -4893,7 +4893,7 @@ function showOvertimeConfigurationGuide() {
                         </P>      
 
                         <img
-                            src="/image2/overtime-configuration-05.png"
+                            src="../image2/overtime-configuration-05.png"
                             alt="Select the overtime calculation method"
                         >
 
@@ -4975,7 +4975,7 @@ function showReimbursementTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/reimbursement-type-01.png"
+                        src="../image2/reimbursement-type-01.png"
                         alt="Open the Reimbursement Types section"
                     >
 
@@ -5007,7 +5007,7 @@ function showReimbursementTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/reimbursement-type-02.png"
+                        src="../image2/reimbursement-type-02.png"
                         alt="Enter the reimbursement type name"
                     >
 
@@ -5045,7 +5045,7 @@ function showReimbursementTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/reimbursement-type-03.png"
+                        src="../image2/reimbursement-type-03.png"
                         alt="Enter the maximum reimbursement limit"
                     >
 
@@ -5082,7 +5082,7 @@ function showReimbursementTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/reimbursement-type-04.png"
+                        src="../image2/reimbursement-type-04.png"
                         alt="Select the reimbursement tax option"
                     >
 
@@ -5119,7 +5119,7 @@ function showReimbursementTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/reimbursement-type-05.png"
+                        src="../image2/reimbursement-type-05.png"
                         alt="Save the reimbursement type"
                     >
 
@@ -5156,7 +5156,7 @@ function showReimbursementTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/reimbursement-type-06.png"
+                        src="../image2/reimbursement-type-06.png"
                         alt="Confirm reimbursement type creation"
                     >
 
@@ -5193,7 +5193,7 @@ function showReimbursementTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/reimbursement-type-07.png"
+                        src="../image2/reimbursement-type-07.png"
                         alt="New reimbursement type displayed"
                     >
 
@@ -5230,7 +5230,7 @@ function showReimbursementTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/reimbursement-type-08.png"
+                        src="../image2/reimbursement-type-08.png"
                         alt="Edit or remove a reimbursement type"
                     >
 
@@ -5293,7 +5293,7 @@ function showSpecialEarningTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/special-earning-type-01.png"
+                        src="../image2/special-earning-type-01.png"
                         alt="Open the Special Earning Types section"
                     >
 
@@ -5325,7 +5325,7 @@ function showSpecialEarningTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/special-earning-type-02.png"
+                        src="../image2/special-earning-type-02.png"
                         alt="Enter the Special Earning Type name"
                     >
 
@@ -5362,7 +5362,7 @@ function showSpecialEarningTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/special-earning-type-03.png"
+                        src="../image2/special-earning-type-03.png"
                         alt="Add a Special Earning Type description"
                     >
 
@@ -5403,7 +5403,7 @@ function showSpecialEarningTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/special-earning-type-04.png"
+                        src="../image2/special-earning-type-04.png"
                         alt="Select Special Earning Type options"
                     >
 
@@ -5440,7 +5440,7 @@ function showSpecialEarningTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/special-earning-type-05.png"
+                        src="../image2/special-earning-type-05.png"
                         alt="Save the Special Earning Type"
                     >
 
@@ -5477,7 +5477,7 @@ function showSpecialEarningTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/special-earning-type-06.png"
+                        src="../image2/special-earning-type-06.png"
                         alt="Confirm Special Earning Type creation"
                     >
 
@@ -5514,7 +5514,7 @@ function showSpecialEarningTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/special-earning-type-07.png"
+                        src="../image2/special-earning-type-07.png"
                         alt="New Special Earning Type displayed"
                     >
 
@@ -5551,7 +5551,7 @@ function showSpecialEarningTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/special-earning-type-08.png"
+                        src="../image2/special-earning-type-08.png"
                         alt="Edit or remove a Special Earning Type"
                     >
 
@@ -5614,7 +5614,7 @@ function showStatutoryContributionTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/statutory-contribution-01.png"
+                        src="../image2/statutory-contribution-01.png"
                         alt="Open Statutory Contribution Types"
                     >
 
@@ -5648,7 +5648,7 @@ function showStatutoryContributionTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/statutory-contribution-02.png"
+                        src="../image2/statutory-contribution-02.png"
                         alt="Default statutory contribution types"
                     >
 
@@ -5689,7 +5689,7 @@ function showStatutoryContributionTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/statutory-contribution-03.png"
+                        src="../image2/statutory-contribution-03.png"
                         alt="Add a new statutory contribution type"
                     >
 
@@ -5743,7 +5743,7 @@ function showStatutoryContributionTypesGuide() {
                     </p>
 
                     <img
-                        src="/image2/statutory-contribution-04.png"
+                        src="../image2/statutory-contribution-04.png"
                         alt="Add a new statutory contribution type"
                     >
 
@@ -5816,7 +5816,7 @@ function showAddStatutoryContributionGuide() {
                     </p>
 
                     <img
-                        src="/image2/statutory-add-new-01.png"
+                        src="../image2/statutory-add-new-01.png"
                         alt="Enter statutory contribution regulation name or code"
                     >
 
@@ -5848,7 +5848,7 @@ function showAddStatutoryContributionGuide() {
                     </p>
 
                     <img
-                        src="/image2/statutory-add-new-02.png"
+                        src="../image2/statutory-add-new-02.png"
                         alt="Enter statutory contribution rate"
                     >
 
@@ -5885,7 +5885,7 @@ function showAddStatutoryContributionGuide() {
                     </p>
 
                     <img
-                        src="/image2/statutory-add-new-03.png"
+                        src="../image2/statutory-add-new-03.png"
                         alt="Select payer allocation"
                     >
 
@@ -5921,7 +5921,7 @@ function showAddStatutoryContributionGuide() {
                     </p>
 
                     <img
-                        src="/image2/statutory-add-new-04.png"
+                        src="../image2/statutory-add-new-04.png"
                         alt="Enter registration number"
                     >
 
@@ -5957,7 +5957,7 @@ function showAddStatutoryContributionGuide() {
                     </p>
 
                     <img
-                        src="/image2/statutory-add-new-05.png"
+                        src="../image2/statutory-add-new-05.png"
                         alt="Enter zone code"
                     >
 
@@ -5994,7 +5994,7 @@ function showAddStatutoryContributionGuide() {
                     </p>
 
                     <img
-                        src="/image2/statutory-add-new-06.png"
+                        src="../image2/statutory-add-new-06.png"
                         alt="Select statutory contribution options"
                     >
 
@@ -6031,7 +6031,7 @@ function showAddStatutoryContributionGuide() {
                     </p>
 
                     <img
-                        src="/image2/statutory-add-new-07.png"
+                        src="../image2/statutory-add-new-07.png"
                         alt="Save statutory contribution type"
                     >
 
@@ -6068,7 +6068,7 @@ function showAddStatutoryContributionGuide() {
                     </p>
 
                     <img
-                        src="/image2/statutory-add-new-08.png"
+                        src="../image2/statutory-add-new-08.png"
                         alt="Confirm statutory contribution type creation"
                     >
 
@@ -6105,7 +6105,7 @@ function showAddStatutoryContributionGuide() {
                     </p>
 
                     <img
-                        src="/image2/statutory-add-new-09.png"
+                        src="../image2/statutory-add-new-09.png"
                         alt="New statutory contribution type displayed"
                     >
 
@@ -6142,7 +6142,7 @@ function showAddStatutoryContributionGuide() {
                     </p>
 
                     <img
-                        src="/image2/statutory-add-new-10.png"
+                        src="../image2/statutory-add-new-10.png"
                         alt="Manage statutory contribution type"
                     >
 
@@ -6204,7 +6204,7 @@ function showExistingStatutoryContributionGuide() {
                     </p>
 
                     <img
-                        src="/image2/statutory-existing-01.png"
+                        src="../image2/statutory-existing-01.png"
                         alt="Select a statutory contribution type to edit"
                     >
 
@@ -6241,7 +6241,7 @@ function showExistingStatutoryContributionGuide() {
                     </p>
 
                     <img
-                        src="/image2/statutory-existing-02.png"
+                        src="../image2/statutory-existing-02.png"
                         alt="ETF Employer system notice"
                     >
 
@@ -6278,7 +6278,7 @@ function showExistingStatutoryContributionGuide() {
                     </p>
 
                     <img
-                        src="/image2/statutory-existing-03.png"
+                        src="../image2/statutory-existing-03.png"
                         alt="Locked scheme and component fields"
                     >
 
@@ -6315,7 +6315,7 @@ function showExistingStatutoryContributionGuide() {
                     </p>
 
                     <img
-                        src="/image2/statutory-existing-04.png"
+                        src="../image2/statutory-existing-04.png"
                         alt="Update the regulation name"
                     >
 
@@ -6352,7 +6352,7 @@ function showExistingStatutoryContributionGuide() {
                     </p>
 
                     <img
-                        src="/image2/statutory-existing-05.png"
+                        src="../image2/statutory-existing-05.png"
                         alt="Enter the contribution rate"
                     >
 
@@ -6389,7 +6389,7 @@ function showExistingStatutoryContributionGuide() {
                     </p>
 
                     <img
-                        src="/image2/statutory-existing-06.png"
+                        src="../image2/statutory-existing-06.png"
                         alt="Select payer allocation liability type"
                     >
 
@@ -6426,7 +6426,7 @@ function showExistingStatutoryContributionGuide() {
                     </p>
 
                     <img
-                        src="/image2/statutory-existing-07.png"
+                        src="../image2/statutory-existing-07.png"
                         alt="Enter the registration number"
                     >
 
@@ -6462,7 +6462,7 @@ function showExistingStatutoryContributionGuide() {
                     </p>
 
                     <img
-                        src="/image2/statutory-existing-08.png"
+                        src="../image2/statutory-existing-08.png"
                         alt="Enter the zone code"
                     >
 
@@ -6505,7 +6505,7 @@ function showExistingStatutoryContributionGuide() {
                     </p>
 
                     <img
-                        src="/image2/statutory-existing-09.png"
+                        src="../image2/statutory-existing-09.png"
                         alt="Enter ETF detail and header record codes"
                     >
 
@@ -6547,7 +6547,7 @@ function showExistingStatutoryContributionGuide() {
                     </p>
 
                     <img
-                        src="/image2/statutory-existing-10.png"
+                        src="../image2/statutory-existing-10.png"
                         alt="Select statutory contribution options"
                     >
 
@@ -6584,7 +6584,7 @@ function showExistingStatutoryContributionGuide() {
                     </p>
 
                     <img
-                        src="/image2/statutory-existing-11.png"
+                        src="../image2/statutory-existing-11.png"
                         alt="Update the statutory contribution ruleset"
                     >
 
@@ -6621,7 +6621,7 @@ function showExistingStatutoryContributionGuide() {
                     </p>
 
                     <img
-                        src="/image2/statutory-existing-12.png"
+                        src="../image2/statutory-existing-12.png"
                         alt="Confirm statutory contribution update"
                     >
 
@@ -6658,7 +6658,7 @@ function showExistingStatutoryContributionGuide() {
                     </p>
 
                     <img
-                        src="/image2/statutory-existing-13.png"
+                        src="../image2/statutory-existing-13.png"
                         alt="ETF statutory contribution successfully updated"
                     >
 
@@ -6709,7 +6709,7 @@ function showExistingStatutoryContributionGuide() {
                     </p>
 
                     <img
-                        src="/image2/statutory-existing-14.png"
+                        src="../image2/statutory-existing-14.png"
                         alt="Update linked EPF statutory contribution types"
                     >
 
@@ -6747,7 +6747,7 @@ function showExistingStatutoryContributionGuide() {
                     </p>
 
                     <img
-                        src="/image2/statutory-existing-15.png"
+                        src="../image2/statutory-existing-15.png"
                         alt="Statutory contribution types successfully active"
                     >
 
@@ -6808,7 +6808,7 @@ function showOvertimeFixedRateGuide() {
                     </p>
 
                     <img
-                        src="/image2/overtime-fixed-rate-01.png"
+                        src="../image2/overtime-fixed-rate-01.png"
                         alt="Select the Fixed Rate method"
                     >
 
@@ -6841,7 +6841,7 @@ function showOvertimeFixedRateGuide() {
                     </p>
 
                     <img
-                        src="/image2/overtime-fixed-rate-02.png"
+                        src="../image2/overtime-fixed-rate-02.png"
                         alt="Enter the rate per cycle"
                     >
 
@@ -6878,7 +6878,7 @@ function showOvertimeFixedRateGuide() {
                     </p>
 
                     <img
-                        src="/image2/overtime-fixed-rate-03.png"
+                        src="../image2/overtime-fixed-rate-03.png"
                         alt="Select the required options"
                     >
 
@@ -6915,7 +6915,7 @@ function showOvertimeFixedRateGuide() {
                     </p>
 
                     <img
-                        src="/image2/overtime-fixed-rate-04.png"
+                        src="../image2/overtime-fixed-rate-04.png"
                         alt="Save the overtime fixed rate configuration"
                     >
 
@@ -6952,7 +6952,7 @@ function showOvertimeFixedRateGuide() {
                     </p>
 
                     <img
-                        src="/image2/overtime-fixed-rate-05.png"
+                        src="../image2/overtime-fixed-rate-05.png"
                         alt="Confirm the overtime fixed rate configuration"
                     >
 
@@ -6989,7 +6989,7 @@ function showOvertimeFixedRateGuide() {
                     </p>
 
                     <img
-                        src="/image2/overtime-fixed-rate-06.png"
+                        src="../image2/overtime-fixed-rate-06.png"
                         alt="New overtime policy appears in the list"
                     >
 
@@ -7026,7 +7026,7 @@ function showOvertimeFixedRateGuide() {
                     </p>
 
                     <img
-                        src="/image2/overtime-fixed-rate-07.png"
+                        src="../image2/overtime-fixed-rate-07.png"
                         alt="Edit or update the overtime policy"
                     >
 
@@ -7089,7 +7089,7 @@ function showOvertimeFormulaGuide() {
                     </p>
 
                     <img
-                        src="/image2/overtime-formula-01.png"
+                        src="../image2/overtime-formula-01.png"
                         alt="Select the Formula calculation method"
                     >
 
@@ -7127,7 +7127,7 @@ function showOvertimeFormulaGuide() {
                     </p>
 
                     <img
-                        src="/image2/overtime-formula-02.png"
+                        src="../image2/overtime-formula-02.png"
                         alt="Build the overtime rate formula"
                     >
 
@@ -7165,7 +7165,7 @@ function showOvertimeFormulaGuide() {
                     </p>
 
                     <img
-                        src="/image2/overtime-formula-03.png"
+                        src="../image2/overtime-formula-03.png"
                         alt="Complete the overtime formula"
                     >
 
@@ -7202,7 +7202,7 @@ function showOvertimeFormulaGuide() {
                     </p>
 
                     <img
-                        src="/image2/overtime-formula-04.png"
+                        src="../image2/overtime-formula-04.png"
                         alt="Select overtime formula options"
                     >
 
@@ -7245,7 +7245,7 @@ function showOvertimeFormulaGuide() {
                     </p>
 
                     <img
-                        src="/image2/overtime-formula-05.png"
+                        src="../image2/overtime-formula-05.png"
                         alt="Update the overtime formula configuration"
                     >
 
@@ -7282,7 +7282,7 @@ function showOvertimeFormulaGuide() {
                     </p>
 
                     <img
-                        src="/image2/overtime-formula-06.png"
+                        src="../image2/overtime-formula-06.png"
                         alt="Confirm the overtime formula update"
                     >
 
@@ -7319,7 +7319,7 @@ function showOvertimeFormulaGuide() {
                     </p>
 
                     <img
-                        src="/image2/overtime-formula-07.png"
+                        src="../image2/overtime-formula-07.png"
                         alt="Updated overtime policy displayed"
                     >
 

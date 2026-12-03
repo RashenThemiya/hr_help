@@ -43,7 +43,7 @@ function showManageBankDetailsGuide() {
                     </p>
 
                     <img
-                        src="/image2/bank-details-01.png"
+                        src="../image2/bank-details-01.png"
                         alt="Open Bank Details"
                     >
 
@@ -76,7 +76,7 @@ function showManageBankDetailsGuide() {
                     </p>
 
                     <img
-                        src="/image2/bank-details-02.png"
+                        src="../image2/bank-details-02.png"
                         alt="Enter bank name"
                     >
 
@@ -113,7 +113,7 @@ function showManageBankDetailsGuide() {
                     </p>
 
                     <img
-                        src="/image2/bank-details-03.png"
+                        src="../image2/bank-details-03.png"
                         alt="Enter bank code"
                     >
 
@@ -150,7 +150,7 @@ function showManageBankDetailsGuide() {
                     </p>
 
                     <img
-                        src="/image2/bank-details-04.png"
+                        src="../image2/bank-details-04.png"
                         alt="Create bank"
                     >
 
@@ -192,7 +192,7 @@ function showManageBankDetailsGuide() {
                     </p>
 
                     <img
-                        src="/image2/bank-details-05.png"
+                        src="../image2/bank-details-05.png"
                         alt="New bank successfully created"
                     >
 
@@ -234,7 +234,7 @@ function showManageBankDetailsGuide() {
                     </p>
 
                     <img
-                        src="/image2/bank-details-06.png"
+                        src="../image2/bank-details-06.png"
                         alt="Open bank branch section"
                     >
 
@@ -271,7 +271,7 @@ function showManageBankDetailsGuide() {
                     </p>
 
                     <img
-                        src="/image2/bank-details-07.png"
+                        src="../image2/bank-details-07.png"
                         alt="Enter branch name and code"
                     >
 
@@ -313,7 +313,7 @@ function showManageBankDetailsGuide() {
                     </p>
 
                     <img
-                        src="/image2/bank-details-08.png"
+                        src="../image2/bank-details-08.png"
                         alt="Enter branch SWIFT code"
                     >
 
@@ -350,7 +350,7 @@ function showManageBankDetailsGuide() {
                     </p>
 
                     <img
-                        src="/image2/bank-details-09.png"
+                        src="../image2/bank-details-09.png"
                         alt="Create bank branch"
                     >
 
@@ -392,7 +392,7 @@ function showManageBankDetailsGuide() {
                     </p>
 
                     <img
-                        src="/image2/bank-details-10.png"
+                        src="../image2/bank-details-10.png"
                         alt="View created bank branch"
                     >
 
@@ -439,7 +439,7 @@ function showManageBankDetailsGuide() {
                     </p>
 
                     <img
-                        src="/image2/bank-details-11.png"
+                        src="../image2/bank-details-11.png"
                         alt="Edit bank branch"
                     >
 
@@ -480,7 +480,7 @@ function showManageBankDetailsGuide() {
                     </p>
 
                     <img
-                        src="/image2/bank-details-13.png"
+                        src="../image2/bank-details-13.png"
                         alt="Open bank bulk import"
                     >
 
@@ -523,7 +523,7 @@ function showManageBankDetailsGuide() {
                     </p>
 
                     <img
-                        src="/image2/bank-details-14.png"
+                        src="../image2/bank-details-14.png"
                         alt="Download bank import Excel template"
                     >
 
@@ -564,7 +564,7 @@ function showManageBankDetailsGuide() {
                     </p>
 
                     <img
-                        src="/image2/bank-details-15.png"
+                        src="../image2/bank-details-15.png"
                         alt="Upload and validate bank import workbook"
                     >
 

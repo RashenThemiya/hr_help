@@ -39,7 +39,7 @@ function showAssignHolidayGuide() {
                     </p>
 
                     <img
-                        src="/image2/holiday-calendar-01.png"
+                        src="../image2/holiday-calendar-01.png"
                         alt="Open Holiday Calendar"
                     >
 
@@ -77,7 +77,7 @@ function showAssignHolidayGuide() {
                     </p>
 
                     <img
-                        src="/image2/holiday-calendar-02.png"
+                        src="../image2/holiday-calendar-02.png"
                         alt="Select a date in Holiday Calendar"
                     >
 
@@ -114,7 +114,7 @@ function showAssignHolidayGuide() {
                     </p>
 
                     <img
-                        src="/image2/holiday-calendar-03.png"
+                        src="../image2/holiday-calendar-03.png"
                         alt="Select Holiday Type"
                     >
 
@@ -156,7 +156,7 @@ function showAssignHolidayGuide() {
                     </p>
 
                     <img
-                        src="/image2/holiday-calendar-04.png"
+                        src="../image2/holiday-calendar-04.png"
                         alt="Enter Holiday description"
                     >
 
@@ -198,7 +198,7 @@ function showAssignHolidayGuide() {
                     </p>
 
                     <img
-                        src="/image2/holiday-calendar-05.png"
+                        src="../image2/holiday-calendar-05.png"
                         alt="Select Recurring Holiday"
                     >
 
@@ -235,7 +235,7 @@ function showAssignHolidayGuide() {
                     </p>
 
                     <img
-                        src="/image2/holiday-calendar-06.png"
+                        src="../image2/holiday-calendar-06.png"
                         alt="Add Holiday"
                     >
 
@@ -277,7 +277,7 @@ function showAssignHolidayGuide() {
                     </p>
 
                     <img
-                        src="/image2/holiday-calendar-07.png"
+                        src="../image2/holiday-calendar-07.png"
                         alt="Holiday successfully added to calendar"
                     >
 
@@ -314,7 +314,7 @@ function showAssignHolidayGuide() {
                     </p>
 
                     <img
-                        src="/image2/holiday-calendar-08.png"
+                        src="../image2/holiday-calendar-08.png"
                         alt="View Holiday details"
                     >
 

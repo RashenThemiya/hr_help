@@ -639,7 +639,7 @@ function showEmployeeDetailTab(tabName) {
                             </strong>
 
                             <a
-                                href="/settings/settings.html?module=departments&guide=add-department"
+                                href="../Settings/settings.html?module=departments&guide=add-department"
                                 class="inline-guide-link reference-guide-link"
                             >
                                 Department Guide
@@ -672,7 +672,7 @@ function showEmployeeDetailTab(tabName) {
                             </strong>
 
                             <a
-                                href="/settings/settings.html?module=shifts"
+                                href="../Settings/settings.html?module=shifts"
                                 class="inline-guide-link reference-guide-link"
                             >
                                 Shifts Guide
@@ -801,7 +801,7 @@ function showEmployeeDetailTab(tabName) {
                             </strong>
 
                             <a
-                                href="/settings/settings.html?module=departments&guide=create-teams"
+                                href="../Settings/settings.html?module=departments&guide=create-teams"
                                 class="inline-guide-link reference-guide-link"
                             >
                                 Team Guide
@@ -937,7 +937,7 @@ function showEmployeeDetailTab(tabName) {
                             </strong>
 
                             <a
-                                href="/settings/settings.html?module=designations&guide=add-designation"
+                                href="../Settings/settings.html?module=designations&guide=add-designation"
                                 class="inline-guide-link reference-guide-link"
                             >
                                 Designation Guide
@@ -1146,7 +1146,7 @@ function showEmployeeDetailTab(tabName) {
                             </strong>
 
                            <a
-                                href="/settings/settings.html?module=leave-policies"
+                                href="../Settings/settings.html?module=leave-policies"
                                 class="inline-guide-link reference-guide-link"
                             >
                                 Leave Policy Guide
@@ -1921,7 +1921,7 @@ function showPayrollEarningsGuide() {
                         </strong>
 
                         <a
-                            href="/settings/settings.html?module=payroll&guide=earning-types"
+                            href="../Settings/settings.html?module=payroll&guide=earning-types"
                             class="inline-guide-link reference-guide-link"
                         >
                             Earning Types Guide
@@ -2201,7 +2201,7 @@ function showPayrollEarningsGuide() {
                          </strong>
 
                          <a
-                             href="/settings/settings.html?module=payroll&guide=deduction-types"
+                             href="../Settings/settings.html?module=payroll&guide=deduction-types"
                              class="inline-guide-link reference-guide-link"
                          >
                              Deduction Types Guide

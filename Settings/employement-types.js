@@ -39,7 +39,7 @@ function showAddEmploymentTypeGuide() {
                     </p>
 
                     <img
-                        src="/image2/employment-type-01.png"
+                        src="../image2/employment-type-01.png"
                         alt="Open Employment Types"
                     >
 
@@ -82,7 +82,7 @@ function showAddEmploymentTypeGuide() {
                     </p>
 
                     <img
-                        src="/image2/employment-type-02.png"
+                        src="../image2/employment-type-02.png"
                         alt="View default Employment Types"
                     >
 
@@ -119,7 +119,7 @@ function showAddEmploymentTypeGuide() {
                     </p>
 
                     <img
-                        src="/image2/employment-type-03.png"
+                        src="../image2/employment-type-03.png"
                         alt="Enter Employment Type name"
                     >
 
@@ -156,7 +156,7 @@ function showAddEmploymentTypeGuide() {
                     </p>
 
                     <img
-                        src="/image2/employment-type-04.png"
+                        src="../image2/employment-type-04.png"
                         alt="Enter Employment Type code"
                     >
 
@@ -193,7 +193,7 @@ function showAddEmploymentTypeGuide() {
                     </p>
 
                     <img
-                        src="/image2/employment-type-05.png"
+                        src="../image2/employment-type-05.png"
                         alt="Enter Employment Type description"
                     >
 
@@ -230,7 +230,7 @@ function showAddEmploymentTypeGuide() {
                     </p>
 
                     <img
-                        src="/image2/employment-type-06.png"
+                        src="../image2/employment-type-06.png"
                         alt="Keep Employment Type active"
                     >
 
@@ -267,7 +267,7 @@ function showAddEmploymentTypeGuide() {
                     </p>
 
                     <img
-                        src="/image2/employment-type-07.png"
+                        src="../image2/employment-type-07.png"
                         alt="Add new Employment Type"
                     >
 
@@ -304,7 +304,7 @@ function showAddEmploymentTypeGuide() {
                     </p>
 
                     <img
-                        src="/image2/employment-type-08.png"
+                        src="../image2/employment-type-08.png"
                         alt="New Employment Type successfully added"
                     >
 

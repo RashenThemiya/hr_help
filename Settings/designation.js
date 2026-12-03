@@ -37,7 +37,7 @@ function showAddDesignationGuide() {
                     </p>
 
                     <img
-                        src="/image2/designation-01.png"
+                        src="../image2/designation-01.png"
                         alt="VAura designation first step"
                     >
 
@@ -70,7 +70,7 @@ function showAddDesignationGuide() {
 
 
                      <img
-                        src="/image2/designation-02.png"
+                        src="../image2/designation-02.png"
                         alt="New Designation Name"
                     >
 
@@ -110,7 +110,7 @@ function showAddDesignationGuide() {
                     </p>
 
                     <img
-                        src="/image2/designation-03.png"
+                        src="../image2/designation-03.png"
                         alt="select Hierarchy Level"
                     >
 
@@ -148,7 +148,7 @@ function showAddDesignationGuide() {
                     </p>
 
                     <img
-                        src="/image2/designation-04.png"
+                        src="../image2/designation-04.png"
                         alt="Add Occupation Grade"
                     >
 
@@ -185,7 +185,7 @@ function showAddDesignationGuide() {
                     </p>
 
                     <img
-                        src="/image2/designation-05.png"
+                        src="../image2/designation-05.png"
                         alt="Click Add button"
                     >
 
@@ -224,7 +224,7 @@ function showAddDesignationGuide() {
                     </p>
 
                     <img
-                        src="/image2/designation-06.png"
+                        src="../image2/designation-06.png"
                         alt="Click Add button"
                     >
 
@@ -260,7 +260,7 @@ function showAddDesignationGuide() {
                     </p>
 
                     <img
-                        src="/image2/designation-07.png"
+                        src="../image2/designation-07.png"
                         alt="Click Add button"
                     >
 

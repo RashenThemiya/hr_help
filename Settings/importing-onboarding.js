@@ -43,7 +43,7 @@ function showOnboardingImportGuide() {
                     </p>
 
                     <img
-                        src="/image2/onboarding-import-01.png"
+                        src="../image2/onboarding-import-01.png"
                         alt="Open Onboarding Import"
                     >
 
@@ -87,7 +87,7 @@ function showOnboardingImportGuide() {
                     </p>
 
                     <img
-                        src="/image2/onboarding-import-02.png"
+                        src="../image2/onboarding-import-02.png"
                         alt="Choose onboarding workbook type"
                     >
 
@@ -135,7 +135,7 @@ function showOnboardingImportGuide() {
                     </p>
 
                     <img
-                        src="/image2/onboarding-import-03.png"
+                        src="../image2/onboarding-import-03.png"
                         alt="Select onboarding modules"
                     >
 
@@ -192,7 +192,7 @@ function showOnboardingImportGuide() {
                     </ul>
 
                     <img
-                        src="/image2/onboarding-import-04.png"
+                        src="../image2/onboarding-import-04.png"
                         alt="Choose employee scope"
                     >
 
@@ -235,7 +235,7 @@ function showOnboardingImportGuide() {
                     </p>
 
                     <img
-                        src="/image2/onboarding-import-05.png"
+                        src="../image2/onboarding-import-05.png"
                         alt="Select employees for onboarding workbook"
                     >
 
@@ -278,7 +278,7 @@ function showOnboardingImportGuide() {
                     </p>
 
                     <img
-                        src="/image2/onboarding-import-06.png"
+                        src="../image2/onboarding-import-06.png"
                         alt="Enter custom employee IDs"
                     >
 
@@ -321,7 +321,7 @@ function showOnboardingImportGuide() {
                     </p>
 
                     <img
-                        src="/image2/onboarding-import-07.png"
+                        src="../image2/onboarding-import-07.png"
                         alt="Download onboarding workbook"
                     >
 
@@ -375,7 +375,7 @@ function showOnboardingImportGuide() {
 
 
                     <img
-                        src="/image2/onboarding-import-08.png"
+                        src="../image2/onboarding-import-08.png"
                         alt="Open validate and import section"
                     >
 

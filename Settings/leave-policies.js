@@ -38,7 +38,7 @@ function showAddLeavePoliciesGuide() {
                     </p>
 
                     <img
-                        src="/image2/leave-policies-01.png"
+                        src="../image2/leave-policies-01.png"
                         alt="VAura leave policy form"
                     >
 
@@ -71,7 +71,7 @@ function showAddLeavePoliciesGuide() {
                     </p>
 
                     <img
-                        src="/image2/leave-policies-02.png"
+                        src="../image2/leave-policies-02.png"
                         alt="enter suitable name"
                     >
 
@@ -108,7 +108,7 @@ function showAddLeavePoliciesGuide() {
                     </p>
 
                     <img
-                        src="/image2/leave-policies-03.png"
+                        src="../image2/leave-policies-03.png"
                         alt="select type"
                     >
 
@@ -145,7 +145,7 @@ function showAddLeavePoliciesGuide() {
                     </p>
 
                     <img
-                        src="/image2/leave-policies-04.png"
+                        src="../image2/leave-policies-04.png"
                         alt="Dates per month"
                     >
 
@@ -182,7 +182,7 @@ function showAddLeavePoliciesGuide() {
                     </p>
 
                     <img
-                        src="/image2/leave-policies-05.png"
+                        src="../image2/leave-policies-05.png"
                         alt="Dates per year"
                     >
 
@@ -220,7 +220,7 @@ function showAddLeavePoliciesGuide() {
                     </p>
 
                     <img
-                        src="/image2/leave-policies-06.png"
+                        src="../image2/leave-policies-06.png"
                         alt="select options"
                     >
 
@@ -258,7 +258,7 @@ function showAddLeavePoliciesGuide() {
                     </p>
 
                     <img
-                        src="/image2/leave-policies-07.png"
+                        src="../image2/leave-policies-07.png"
                         alt="click add button"
                     >
 
@@ -296,7 +296,7 @@ function showAddLeavePoliciesGuide() {
                     </p>
 
                     <img
-                        src="/image2/leave-policies-08.png"
+                        src="../image2/leave-policies-08.png"
                         alt="check leave policy appears"
                     >
 
@@ -334,7 +334,7 @@ function showAddLeavePoliciesGuide() {
                     </p>
 
                     <img
-                        src="/image2/leave-policies-09.png"
+                        src="../image2/leave-policies-09.png"
                         alt="Edit policy"
                     >
 

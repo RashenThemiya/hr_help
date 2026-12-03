@@ -38,7 +38,7 @@ function showAddApprovalLevelGuide() {
                     </p>
 
                     <img
-                        src="/image2/approval-level-01.png"
+                        src="../image2/approval-level-01.png"
                         alt="Approval Level form"
                     >
 
@@ -70,7 +70,7 @@ function showAddApprovalLevelGuide() {
                     </p>
 
                     <img
-                        src="/image2/approval-level-02.png"
+                        src="../image2/approval-level-02.png"
                         alt="Enter approval level display name"
                     >
 
@@ -108,7 +108,7 @@ function showAddApprovalLevelGuide() {
                     </p>
 
                     <img
-                        src="/image2/approval-level-03.png"
+                        src="../image2/approval-level-03.png"
                         alt="Enter approval level"
                     >
 
@@ -145,7 +145,7 @@ function showAddApprovalLevelGuide() {
                     </p>
 
                     <img
-                        src="/image2/approval-level-04.png"
+                        src="../image2/approval-level-04.png"
                         alt="Select request types"
                     >
 
@@ -183,7 +183,7 @@ function showAddApprovalLevelGuide() {
                     </p>
 
                     <img
-                        src="/image2/approval-level-05.png"
+                        src="../image2/approval-level-05.png"
                         alt="Final approval option"
                     >
 
@@ -221,7 +221,7 @@ function showAddApprovalLevelGuide() {
                     </p>
 
                     <img
-                        src="/image2/approval-level-06.png"
+                        src="../image2/approval-level-06.png"
                         alt="Active approval level option"
                     >
 
@@ -258,7 +258,7 @@ function showAddApprovalLevelGuide() {
                     </p>
 
                     <img
-                        src="/image2/approval-level-07.png"
+                        src="../image2/approval-level-07.png"
                         alt="Add approval level button"
                     >
 
@@ -295,7 +295,7 @@ function showAddApprovalLevelGuide() {
                     </p>
 
                     <img
-                        src="/image2/approval-level-08.png"
+                        src="../image2/approval-level-08.png"
                         alt="New approval level in approval chain"
                     >
 
@@ -332,7 +332,7 @@ function showAddApprovalLevelGuide() {
                     </p>
 
                     <img
-                        src="/image2/approval-level-09.png"
+                        src="../image2/approval-level-09.png"
                         alt="Edit or remove approval level"
                     >
 

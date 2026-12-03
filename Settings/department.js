@@ -34,7 +34,7 @@ function showAddDepartmentGuide() {
                     </p>
 
                     <img
-                        src="/images/department-list-before-2.png"
+                        src="../images/department-list-before-2.png"
                         alt="VAura department list"
                     >
 
@@ -66,7 +66,7 @@ function showAddDepartmentGuide() {
                     </p>
 
                     <img
-                        src="/images/add-department-form-2.png"
+                        src="../images/add-department-form-2.png"
                         alt="New Department form"
                     >
 
@@ -102,7 +102,7 @@ function showAddDepartmentGuide() {
                     </p>
 
                     <img
-                        src="/images/add-department-form-3.png"
+                        src="../images/add-department-form-3.png"
                         alt="Department name field"
                     >
 
@@ -138,7 +138,7 @@ function showAddDepartmentGuide() {
                     </p>
 
                     <img
-                        src="/images/add-department-form-4.png"
+                        src="../images/add-department-form-4.png"
                         alt="Add Department button"
                     >
 
@@ -175,7 +175,7 @@ function showAddDepartmentGuide() {
                     </p>
 
                     <img
-                        src="/images/department-success.png"
+                        src="../images/department-success.png"
                         alt="Department created successfully message"
                     >
 
@@ -212,7 +212,7 @@ function showAddDepartmentGuide() {
                     </p>
 
                     <img
-                        src="/images/department-list-after-2.png"
+                        src="../images/department-list-after-2.png"
                         alt="Department list showing the new department"
                     >
 
@@ -254,7 +254,7 @@ function showAddDepartmentGuide() {
                     </ol>
 
                     <img
-                        src="/images/edit-department-form-2.png"
+                        src="../images/edit-department-form-2.png"
                         alt="Edit Department form"
                     >
 
@@ -360,7 +360,7 @@ function showCreateTeamsGuide() {
                             </p>
 
                             <img
-                                src="/images/create-team-01.png"
+                                src="../images/create-team-01.png"
                                 alt="Creating a Global Team"
                             >
 
@@ -399,7 +399,7 @@ function showCreateTeamsGuide() {
                             </p>
 
                             <img
-                                src="/images/create-team-02.png"
+                                src="../images/create-team-02.png"
                                 alt="Selecting a department"
                             >
 
@@ -424,7 +424,7 @@ function showCreateTeamsGuide() {
                             </p>
 
                             <img
-                                src="/images/create-team-03.png"
+                                src="../images/create-team-03.png"
                                 alt="Adding a Main Team"
                             >
 
@@ -475,7 +475,7 @@ function showCreateTeamsGuide() {
                         </p>
 
                         <img
-                            src="/images/create-team-04.png"
+                            src="../images/create-team-04.png"
                             alt="New Main Team"
                         >
 
@@ -500,7 +500,7 @@ function showCreateTeamsGuide() {
                         </p>
 
                         <img
-                            src="/images/create-team-05.png"
+                            src="../images/create-team-05.png"
                             alt="Plus icon for creating a Sub-Team"
                         >
 
@@ -525,7 +525,7 @@ function showCreateTeamsGuide() {
                         </p>
 
                         <img
-                            src="/images/create-team-06.png"
+                            src="../images/create-team-06.png"
                             alt="Selecting the Parent Team"
                         >
 
@@ -550,7 +550,7 @@ function showCreateTeamsGuide() {
                         </p>
 
                         <img
-                            src="/images/create-team-07.png"
+                            src="../images/create-team-07.png"
                             alt="Adding a Sub-Team"
                         >
 
@@ -575,7 +575,7 @@ function showCreateTeamsGuide() {
                         </p>
 
                         <img
-                            src="/images/create-team-08.png"
+                            src="../images/create-team-08.png"
                             alt="New Sub-Team displayed"
                         >
 
@@ -600,7 +600,7 @@ function showCreateTeamsGuide() {
                         </p>
 
                         <img
-                            src="/images/create-team-09.png"
+                            src="../images/create-team-09.png"
                             alt="Creating another Sub-Team"
                         >
 
@@ -626,7 +626,7 @@ function showCreateTeamsGuide() {
                         </p>
 
                         <img
-                            src="/images/create-team-10.png"
+                            src="../images/create-team-10.png"
                             alt="Complete team hierarchy"
                         >
 
@@ -718,7 +718,7 @@ function showCreateHierarchyLevelGuide() {
                     </p>
 
                     <img
-                        src="/images/add-hierarchy-01.png"
+                        src="../images/add-hierarchy-01.png"
                         alt="Add a hierarchy level"
                     >
 
@@ -755,7 +755,7 @@ function showCreateHierarchyLevelGuide() {
                     </p>
 
                     <img
-                        src="/images/add-hierarchy-02.png"
+                        src="../images/add-hierarchy-02.png"
                         alt="Add Level 1 hierarchy names"
                     >
 
@@ -793,7 +793,7 @@ function showCreateHierarchyLevelGuide() {
                     </p>
 
                     <img
-                        src="/images/add-hierarchy-03.png"
+                        src="../images/add-hierarchy-03.png"
                         alt="Add Level 2 hierarchy names"
                     >
 
@@ -829,7 +829,7 @@ function showCreateHierarchyLevelGuide() {
                     </p>
 
                     <img
-                        src="/images/add-hierarchy-04.png"
+                        src="../images/add-hierarchy-04.png"
                         alt="Add a new hierarchy level"
                     >
 
@@ -868,7 +868,7 @@ function showCreateHierarchyLevelGuide() {
                     </p>
 
                     <img
-                        src="/images/add-hierarchy-05.png"
+                        src="../images/add-hierarchy-05.png"
                         alt="View hierarchy team names"
                     >
 

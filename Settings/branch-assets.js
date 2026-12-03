@@ -39,7 +39,7 @@ function showAddBranchAssetGuide() {
                     </p>
 
                     <img
-                        src="/image2/branch-asset-01.png"
+                        src="../image2/branch-asset-01.png"
                         alt="Open Branch Assets"
                     >
 
@@ -72,7 +72,7 @@ function showAddBranchAssetGuide() {
                     </p>
 
                     <img
-                        src="/image2/branch-asset-02.png"
+                        src="../image2/branch-asset-02.png"
                         alt="Enter asset code and name"
                     >
 
@@ -114,7 +114,7 @@ function showAddBranchAssetGuide() {
                     </p>
 
                     <img
-                        src="/image2/branch-asset-03.png"
+                        src="../image2/branch-asset-03.png"
                         alt="Select asset category"
                     >
 
@@ -151,7 +151,7 @@ function showAddBranchAssetGuide() {
                     </p>
 
                     <img
-                        src="/image2/branch-asset-04.png"
+                        src="../image2/branch-asset-04.png"
                         alt="Enter asset brand and model"
                     >
 
@@ -187,7 +187,7 @@ function showAddBranchAssetGuide() {
                     </p>
 
                     <img
-                        src="/image2/branch-asset-05.png"
+                        src="../image2/branch-asset-05.png"
                         alt="Enter asset serial number"
                     >
 
@@ -225,7 +225,7 @@ function showAddBranchAssetGuide() {
                     </p>
 
                     <img
-                        src="/image2/branch-asset-06.png"
+                        src="../image2/branch-asset-06.png"
                         alt="Enter asset description"
                     >
 
@@ -262,7 +262,7 @@ function showAddBranchAssetGuide() {
                     </p>
 
                     <img
-                        src="/image2/branch-asset-07.png"
+                        src="../image2/branch-asset-07.png"
                         alt="Select asset condition"
                     >
 
@@ -303,7 +303,7 @@ function showAddBranchAssetGuide() {
                     </p>
 
                     <img
-                        src="/image2/branch-asset-08.png"
+                        src="../image2/branch-asset-08.png"
                         alt="Create branch asset"
                     >
 
@@ -350,7 +350,7 @@ function showAddBranchAssetGuide() {
                     </p>
 
                     <img
-                        src="/image2/branch-asset-09.png"
+                        src="../image2/branch-asset-09.png"
                         alt="New branch asset successfully added"
                     >
 
@@ -387,7 +387,7 @@ function showAddBranchAssetGuide() {
                     </p>
 
                     <img
-                        src="/image2/branch-asset-10.png"
+                        src="../image2/branch-asset-10.png"
                         alt="View assets by category"
                     >
 
@@ -424,7 +424,7 @@ function showAddBranchAssetGuide() {
                     </p>
 
                     <img
-                        src="/image2/branch-asset-11.png"
+                        src="../image2/branch-asset-11.png"
                         alt="Edit or remove branch asset"
                     >
 

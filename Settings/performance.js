@@ -38,7 +38,7 @@ function showPerformanceScoreLevelsGuide() {
                     </p>
 
                     <img
-                        src="/image2/performance-score-level-01.png"
+                        src="../image2/performance-score-level-01.png"
                         alt="Open Performance Score Levels"
                     >
 
@@ -81,7 +81,7 @@ function showPerformanceScoreLevelsGuide() {
                     </p>
 
                     <img
-                        src="/image2/performance-score-level-02.png"
+                        src="../image2/performance-score-level-02.png"
                         alt="View default performance score levels"
                     >
 
@@ -118,7 +118,7 @@ function showPerformanceScoreLevelsGuide() {
                     </p>
 
                     <img
-                        src="/image2/performance-score-level-03.png"
+                        src="../image2/performance-score-level-03.png"
                         alt="Add new performance score level"
                     >
 
@@ -191,7 +191,7 @@ function showCreatePerformanceTemplateGuide() {
                     </p>
 
                     <img
-                        src="/image2/performance-template-01.png"
+                        src="../image2/performance-template-01.png"
                         alt="Open Performance Templates"
                     >
 
@@ -224,7 +224,7 @@ function showCreatePerformanceTemplateGuide() {
                     </p>
 
                     <img
-                        src="/image2/performance-template-02.png"
+                        src="../image2/performance-template-02.png"
                         alt="Create new performance template"
                     >
 
@@ -272,7 +272,7 @@ function showCreatePerformanceTemplateGuide() {
                     </p>
 
                     <img
-                        src="/image2/performance-template-03.png"
+                        src="../image2/performance-template-03.png"
                         alt="Performance template sections"
                     >
 
@@ -326,7 +326,7 @@ function showCreatePerformanceTemplateGuide() {
                     </p>
 
                     <img
-                        src="/image2/performance-template-04.png"
+                        src="../image2/performance-template-04.png"
                         alt="Complete performance template overview details"
                     >
 
@@ -372,7 +372,7 @@ function showCreatePerformanceTemplateGuide() {
                     </p>
 
                     <img
-                        src="/image2/performance-template-05.png"
+                        src="../image2/performance-template-05.png"
                         alt="Open Criteria and Goals"
                     >
 
@@ -420,7 +420,7 @@ function showCreatePerformanceTemplateGuide() {
                     </p>
 
                     <img
-                        src="/image2/performance-template-06.png"
+                        src="../image2/performance-template-06.png"
                         alt="Create performance criterion"
                     >
 
@@ -482,7 +482,7 @@ function showCreatePerformanceTemplateGuide() {
                     </p>
 
                     <img
-                        src="/image2/performance-template-07.png"
+                        src="../image2/performance-template-07.png"
                         alt="Complete performance criterion details"
                     >
 
@@ -529,7 +529,7 @@ function showCreatePerformanceTemplateGuide() {
                     </p>
 
                     <img
-                        src="/image2/performance-template-08.png"
+                        src="../image2/performance-template-08.png"
                         alt="Set criterion weight display order and maximum score"
                     >
 
@@ -584,7 +584,7 @@ function showCreatePerformanceTemplateGuide() {
                     </p>
 
                     <img
-                        src="/image2/performance-template-09.png"
+                        src="../image2/performance-template-09.png"
                         alt="Create performance goal"
                     >
 
@@ -626,7 +626,7 @@ function showCreatePerformanceTemplateGuide() {
                     </p>
 
                     <img
-                        src="/image2/performance-template-10.png"
+                        src="../image2/performance-template-10.png"
                         alt="Upload performance goal document"
                     >
 
@@ -671,7 +671,7 @@ function showCreatePerformanceTemplateGuide() {
                     </p>
 
                     <img
-                        src="/image2/performance-template-11.png"
+                        src="../image2/performance-template-11.png"
                         alt="Open Performance Evaluators"
                     >
 
@@ -708,7 +708,7 @@ function showCreatePerformanceTemplateGuide() {
                     </p>
 
                     <img
-                        src="/image2/performance-template-12.png"
+                        src="../image2/performance-template-12.png"
                         alt="Create performance evaluator"
                     >
 
@@ -749,7 +749,7 @@ function showCreatePerformanceTemplateGuide() {
                     </p>
 
                     <img
-                        src="/image2/performance-template-13.png"
+                        src="../image2/performance-template-13.png"
                         alt="Select evaluator scope"
                     >
 
@@ -816,7 +816,7 @@ function showCreatePerformanceTemplateGuide() {
                     </p>
 
                     <img
-                        src="/image2/performance-template-14.png"
+                        src="../image2/performance-template-14.png"
                         alt="Select evaluator approval level"
                     >
 
@@ -867,7 +867,7 @@ function showCreatePerformanceTemplateGuide() {
                     </ul>
 
                     <img
-                        src="/image2/performance-template-15.png"
+                        src="../image2/performance-template-15.png"
                         alt="Select evaluator options"
                     >
 
@@ -915,7 +915,7 @@ function showCreatePerformanceTemplateGuide() {
                     </p>
 
                     <img
-                        src="/image2/performance-template-16.png"
+                        src="../image2/performance-template-16.png"
                         alt="Complete performance evaluator details"
                     >
 
@@ -953,7 +953,7 @@ function showCreatePerformanceTemplateGuide() {
                     </p>
 
                     <img
-                        src="/image2/performance-template-17.png"
+                        src="../image2/performance-template-17.png"
                         alt="Create performance template"
                     >
 
@@ -999,7 +999,7 @@ function showCreatePerformanceTemplateGuide() {
                     </p>
 
                     <img
-                        src="/image2/performance-template-18.png"
+                        src="../image2/performance-template-18.png"
                         alt="View and manage performance template"
                     >
 
@@ -1061,7 +1061,7 @@ function showPerformanceLetterTemplatesGuide() {
                     </p>
 
                     <img
-                        src="/image2/performance-letter-template-01.png"
+                        src="../image2/performance-letter-template-01.png"
                         alt="Open Performance Letter Templates"
                     >
 
@@ -1108,7 +1108,7 @@ function showPerformanceLetterTemplatesGuide() {
                     </p>
 
                     <img
-                        src="/image2/performance-letter-template-02.png"
+                        src="../image2/performance-letter-template-02.png"
                         alt="Select letter template creation method"
                     >
 
@@ -1154,7 +1154,7 @@ function showPerformanceLetterTemplatesGuide() {
                     </p>
 
                     <img
-                        src="/image2/performance-letter-template-03.png"
+                        src="../image2/performance-letter-template-03.png"
                         alt="Open new performance letter template form"
                     >
 
@@ -1192,7 +1192,7 @@ function showPerformanceLetterTemplatesGuide() {
                     </p>
 
                     <img
-                        src="/image2/performance-letter-template-04.png"
+                        src="../image2/performance-letter-template-04.png"
                         alt="Enter letter template description"
                     >
 
@@ -1246,7 +1246,7 @@ function showPerformanceLetterTemplatesGuide() {
                     </ul>
 
                     <img
-                        src="/image2/performance-letter-template-05.png"
+                        src="../image2/performance-letter-template-05.png"
                         alt="Select performance letter template layout"
                     >
 
@@ -1283,7 +1283,7 @@ function showPerformanceLetterTemplatesGuide() {
                     </p>
 
                     <img
-                        src="/image2/performance-letter-template-06.png"
+                        src="../image2/performance-letter-template-06.png"
                         alt="Keep performance letter template active"
                     >
 
@@ -1320,7 +1320,7 @@ function showPerformanceLetterTemplatesGuide() {
                     </p>
 
                     <img
-                        src="/image2/performance-letter-template-07.png"
+                        src="../image2/performance-letter-template-07.png"
                         alt="Create and open performance letter template editor"
                     >
 
@@ -1373,7 +1373,7 @@ function showPerformanceLetterTemplatesGuide() {
                     </p>
 
                     <img
-                        src="/image2/performance-letter-template-08.png"
+                        src="../image2/performance-letter-template-08.png"
                         alt="Edit and save performance letter template"
                     >
 
@@ -1411,7 +1411,7 @@ function showPerformanceLetterTemplatesGuide() {
                     </p>
 
                     <img
-                        src="/image2/performance-letter-template-09.png"
+                        src="../image2/performance-letter-template-09.png"
                         alt="Performance letter template saved successfully"
                     >
 
@@ -1460,7 +1460,7 @@ function showPerformanceLetterTemplatesGuide() {
                     </p>
 
                     <img
-                        src="/image2/performance-letter-template-10.png"
+                        src="../image2/performance-letter-template-10.png"
                         alt="View and manage performance letter template"
                     >
 

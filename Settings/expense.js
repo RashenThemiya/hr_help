@@ -39,7 +39,7 @@ function showAddExpenseCategoryGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-category-01.png"
+                        src="../image2/expense-category-01.png"
                         alt="Open Expense Categories"
                     >
 
@@ -71,7 +71,7 @@ function showAddExpenseCategoryGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-category-02.png"
+                        src="../image2/expense-category-02.png"
                         alt="Enter expense category name"
                     >
 
@@ -107,7 +107,7 @@ function showAddExpenseCategoryGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-category-03.png"
+                        src="../image2/expense-category-03.png"
                         alt="Enter expense category description"
                     >
 
@@ -144,7 +144,7 @@ function showAddExpenseCategoryGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-category-04.png"
+                        src="../image2/expense-category-04.png"
                         alt="Keep expense category active"
                     >
 
@@ -181,7 +181,7 @@ function showAddExpenseCategoryGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-category-05.png"
+                        src="../image2/expense-category-05.png"
                         alt="Add expense category"
                     >
 
@@ -218,7 +218,7 @@ function showAddExpenseCategoryGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-category-06.png"
+                        src="../image2/expense-category-06.png"
                         alt="New expense category displayed"
                     >
 
@@ -255,7 +255,7 @@ function showAddExpenseCategoryGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-category-07.png"
+                        src="../image2/expense-category-07.png"
                         alt="Edit or remove expense category"
                     >
 
@@ -292,7 +292,7 @@ function showAddExpenseCategoryGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-category-08.png"
+                        src="../image2/expense-category-08.png"
                         alt="Filter expense categories by status"
                     >
 
@@ -354,7 +354,7 @@ function showAddExpenseAssignmentCategoryGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-assignment-category-01.png"
+                        src="../image2/expense-assignment-category-01.png"
                         alt="Open Expense Assignment Categories"
                     >
 
@@ -386,7 +386,7 @@ function showAddExpenseAssignmentCategoryGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-assignment-category-02.png"
+                        src="../image2/expense-assignment-category-02.png"
                         alt="Enter expense assignment category name"
                     >
 
@@ -422,7 +422,7 @@ function showAddExpenseAssignmentCategoryGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-assignment-category-03.png"
+                        src="../image2/expense-assignment-category-03.png"
                         alt="Add expense assignment category description"
                     >
 
@@ -459,7 +459,7 @@ function showAddExpenseAssignmentCategoryGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-assignment-category-04.png"
+                        src="../image2/expense-assignment-category-04.png"
                         alt="Keep expense assignment category active"
                     >
 
@@ -496,7 +496,7 @@ function showAddExpenseAssignmentCategoryGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-assignment-category-05.png"
+                        src="../image2/expense-assignment-category-05.png"
                         alt="Add expense assignment category"
                     >
 
@@ -533,7 +533,7 @@ function showAddExpenseAssignmentCategoryGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-assignment-category-06.png"
+                        src="../image2/expense-assignment-category-06.png"
                         alt="New expense assignment category displayed"
                     >
 
@@ -570,7 +570,7 @@ function showAddExpenseAssignmentCategoryGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-assignment-category-07.png"
+                        src="../image2/expense-assignment-category-07.png"
                         alt="Edit or remove expense assignment category"
                     >
 
@@ -632,7 +632,7 @@ function showAddExpenseTypeGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-type-01.png"
+                        src="../image2/expense-type-01.png"
                         alt="Open Expense Types"
                     >
 
@@ -664,7 +664,7 @@ function showAddExpenseTypeGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-type-02.png"
+                        src="../image2/expense-type-02.png"
                         alt="Enter expense type name"
                     >
 
@@ -701,7 +701,7 @@ function showAddExpenseTypeGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-type-03.png"
+                        src="../image2/expense-type-03.png"
                         alt="Add expense type description"
                     >
 
@@ -748,7 +748,7 @@ function showAddExpenseTypeGuide() {
                     </P>
 
                     <img
-                        src="/image2/expense-type-04.png"
+                        src="../image2/expense-type-04.png"
                         alt="Select expense type scope"
                     >
 
@@ -789,7 +789,7 @@ function showAddExpenseTypeGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-type-05.png"
+                        src="../image2/expense-type-05.png"
                         alt="Select expense type nature"
                     >
 
@@ -830,7 +830,7 @@ function showAddExpenseTypeGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-type-06.png"
+                        src="../image2/expense-type-06.png"
                         alt="Select expense category"
                     >
 
@@ -878,7 +878,7 @@ function showAddExpenseTypeGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-type-07.png"
+                        src="../image2/expense-type-07.png"
                         alt="Select expense calculation type"
                     >
 
@@ -920,7 +920,7 @@ function showAddExpenseTypeGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-type-08.png"
+                        src="../image2/expense-type-08.png"
                         alt="Create expense calculation formula"
                     >
 
@@ -961,7 +961,7 @@ function showAddExpenseTypeGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-type-09.png"
+                        src="../image2/expense-type-09.png"
                         alt="Select expense type options"
                     >
 
@@ -998,7 +998,7 @@ function showAddExpenseTypeGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-type-10.png"
+                        src="../image2/expense-type-10.png"
                         alt="Add expense type"
                     >
 
@@ -1035,7 +1035,7 @@ function showAddExpenseTypeGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-type-11.png"
+                        src="../image2/expense-type-11.png"
                         alt="New expense type displayed"
                     >
 
@@ -1072,7 +1072,7 @@ function showAddExpenseTypeGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-type-12.png"
+                        src="../image2/expense-type-12.png"
                         alt="Edit or remove expense type"
                     >
 
@@ -1135,7 +1135,7 @@ function showAddExpenseCurrencyGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-currency-01.png"
+                        src="../image2/expense-currency-01.png"
                         alt="Open Expense Currencies"
                     >
 
@@ -1172,7 +1172,7 @@ function showAddExpenseCurrencyGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-currency-02.png"
+                        src="../image2/expense-currency-02.png"
                         alt="View default expense currencies"
                     >
 
@@ -1211,7 +1211,7 @@ function showAddExpenseCurrencyGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-currency-03.png"
+                        src="../image2/expense-currency-03.png"
                         alt="Edit default expense currency"
                     >
 
@@ -1246,7 +1246,7 @@ function showAddExpenseCurrencyGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-currency-04.png"
+                        src="../image2/expense-currency-04.png"
                         alt="Update expense currency"
                     >
 
@@ -1285,7 +1285,7 @@ function showAddExpenseCurrencyGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-currency-05.png"
+                        src="../image2/expense-currency-05.png"
                         alt="Activate inactive expense currency"
                     >
 
@@ -1320,7 +1320,7 @@ function showAddExpenseCurrencyGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-currency-06.png"
+                        src="../image2/expense-currency-06.png"
                         alt="Update active currency status"
                     >
 
@@ -1355,7 +1355,7 @@ function showAddExpenseCurrencyGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-currency-07.png"
+                        src="../image2/expense-currency-07.png"
                         alt="Currency successfully activated"
                     >
 
@@ -1390,7 +1390,7 @@ function showAddExpenseCurrencyGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-currency-08.png"
+                        src="../image2/expense-currency-08.png"
                         alt="Enter new expense currency code"
                     >
 
@@ -1424,7 +1424,7 @@ function showAddExpenseCurrencyGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-currency-09.png"
+                        src="../image2/expense-currency-09.png"
                         alt="Enter expense currency symbol"
                     >
 
@@ -1458,7 +1458,7 @@ function showAddExpenseCurrencyGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-currency-10.png"
+                        src="../image2/expense-currency-10.png"
                         alt="Enter expense currency name"
                     >
 
@@ -1496,7 +1496,7 @@ function showAddExpenseCurrencyGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-currency-11.png"
+                        src="../image2/expense-currency-11.png"
                         alt="Enter currency decimal places"
                     >
 
@@ -1531,7 +1531,7 @@ function showAddExpenseCurrencyGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-currency-12.png"
+                        src="../image2/expense-currency-12.png"
                         alt="Enter current rate to base"
                     >
 
@@ -1576,7 +1576,7 @@ function showAddExpenseCurrencyGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-currency-13.png"
+                        src="../image2/expense-currency-13.png"
                         alt="Select expense currency rate date"
                     >
 
@@ -1611,7 +1611,7 @@ function showAddExpenseCurrencyGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-currency-14.png"
+                        src="../image2/expense-currency-14.png"
                         alt="Select expense currency rate source"
                     >
 
@@ -1646,7 +1646,7 @@ function showAddExpenseCurrencyGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-currency-15.png"
+                        src="../image2/expense-currency-15.png"
                         alt="Keep new expense currency active"
                     >
 
@@ -1681,7 +1681,7 @@ function showAddExpenseCurrencyGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-currency-16.png"
+                        src="../image2/expense-currency-16.png"
                         alt="Add new expense currency"
                     >
 
@@ -1716,7 +1716,7 @@ function showAddExpenseCurrencyGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-currency-17.png"
+                        src="../image2/expense-currency-17.png"
                         alt="New expense currency successfully added"
                     >
 
@@ -1756,7 +1756,7 @@ function showAddExpenseCurrencyGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-currency-18.png"
+                        src="../image2/expense-currency-18.png"
                         alt="Assign expense base currency"
                     >
 
@@ -1822,7 +1822,7 @@ function showManageExpenseOverviewColumnsGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-overview-columns-01.png"
+                        src="../image2/expense-overview-columns-01.png"
                         alt="Open Expense Overview Columns"
                     >
 
@@ -1873,7 +1873,7 @@ function showManageExpenseOverviewColumnsGuide() {
                     </button>
 
                     <img
-                        src="/image2/expense-overview-columns-02.png"
+                        src="../image2/expense-overview-columns-02.png"
                         alt="Employee expense types required for overview columns"
                     >
 
@@ -1920,7 +1920,7 @@ function showManageExpenseOverviewColumnsGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-overview-columns-03.png"
+                        src="../image2/expense-overview-columns-03.png"
                         alt="Rearrange expense overview columns"
                     >
 
@@ -1958,7 +1958,7 @@ function showManageExpenseOverviewColumnsGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-overview-columns-04.png"
+                        src="../image2/expense-overview-columns-04.png"
                         alt="Save expense overview column order"
                     >
 
@@ -2019,7 +2019,7 @@ function showCreateExpenseExcelTemplateGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-excel-template-01.png"
+                        src="../image2/expense-excel-template-01.png"
                         alt="Open Expense Excel Templates"
                     >
 
@@ -2052,7 +2052,7 @@ function showCreateExpenseExcelTemplateGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-excel-template-02.png"
+                        src="../image2/expense-excel-template-02.png"
                         alt="Create new expense Excel template"
                     >
 
@@ -2098,7 +2098,7 @@ function showCreateExpenseExcelTemplateGuide() {
                     </p>
 
                     <img
-                        src="/image2/expense-excel-template-03.png"
+                        src="../image2/expense-excel-template-03.png"
                         alt="Design and save expense Excel template"
                     >
 

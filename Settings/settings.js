@@ -664,7 +664,7 @@ function showContent(moduleName, title) {
                         </p>
 
                         <img
-                            src="/image2/change-password-01.png"
+                            src="../image2/change-password-01.png"
                             alt="Change Password section"
                         >
 
