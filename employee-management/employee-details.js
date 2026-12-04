@@ -60,7 +60,7 @@ function showEmployeeDetailTab(tabName) {
                         </p>
 
                         <img
-                            src="/image3/personal-details-01.png"
+                            src="../image3/personal-details-01.png"
                             alt="Open employee Personal Details"
                         >
 
@@ -93,7 +93,7 @@ function showEmployeeDetailTab(tabName) {
                         </p>
 
                         <img
-                            src="/image3/personal-details-02.png"
+                            src="../image3/personal-details-02.png"
                             alt="Update employee contact details"
                         >
 
@@ -134,7 +134,7 @@ function showEmployeeDetailTab(tabName) {
                         </p>
 
                         <img
-                            src="/image3/personal-details-03.png"
+                            src="../image3/personal-details-03.png"
                             alt="Update employee address and coordinates"
                         >
 
@@ -180,7 +180,7 @@ function showEmployeeDetailTab(tabName) {
                         </p>
 
                         <img
-                            src="/image3/personal-details-04.png"
+                            src="../image3/personal-details-04.png"
                             alt="Add employee personal document"
                         >
 
@@ -217,7 +217,7 @@ function showEmployeeDetailTab(tabName) {
                         </p>
 
                         <img
-                            src="/image3/personal-details-05.png"
+                            src="../image3/personal-details-05.png"
                             alt="Update employee coordinates using map"
                         >
 
@@ -253,7 +253,7 @@ function showEmployeeDetailTab(tabName) {
                         </p>
 
                         <img
-                            src="/image3/personal-details-06.png"
+                            src="../image3/personal-details-06.png"
                             alt="Save employee personal detail changes"
                         >
 
@@ -319,7 +319,7 @@ function showEmployeeDetailTab(tabName) {
                         </p>
 
                         <img
-                            src="/image3/employment-details-01.png"
+                            src="../image3/employment-details-01.png"
                             alt="Open employee Employment Details"
                         >
 
@@ -353,7 +353,7 @@ function showEmployeeDetailTab(tabName) {
                         </p>
 
                         <img
-                            src="/image3/employment-details-02.png"
+                            src="../image3/employment-details-02.png"
                             alt="Update employee role and classification"
                         >
 
@@ -390,7 +390,7 @@ function showEmployeeDetailTab(tabName) {
                         </p>
 
                         <img
-                            src="/image3/employment-details-03.png"
+                            src="../image3/employment-details-03.png"
                             alt="Update employee key dates"
                         >
 
@@ -427,7 +427,7 @@ function showEmployeeDetailTab(tabName) {
                         </p>
 
                         <img
-                            src="/image3/employment-details-04.png"
+                            src="../image3/employment-details-04.png"
                             alt="Update employee work location"
                         >
 
@@ -479,7 +479,7 @@ function showEmployeeDetailTab(tabName) {
                         </p>
 
                         <img
-                            src="/image3/employment-details-05.png"
+                            src="../image3/employment-details-05.png"
                             alt="Add employee employment document"
                         >
 
@@ -521,7 +521,7 @@ function showEmployeeDetailTab(tabName) {
                         </p>
 
                         <img
-                            src="/image3/employment-details-06.png"
+                            src="../image3/employment-details-06.png"
                             alt="Save employee employment detail changes"
                         >
 
@@ -588,7 +588,7 @@ function showEmployeeDetailTab(tabName) {
                         </p>
 
                         <img
-                            src="/image3/job-assignment-01.png"
+                            src="../image3/job-assignment-01.png"
                             alt="Open employee Job Assignment"
                         >
 
@@ -698,7 +698,7 @@ function showEmployeeDetailTab(tabName) {
 
                         
                         <img
-                            src="/image3/job-assignment-02.png"
+                            src="../image3/job-assignment-02.png"
                             alt="Edit employee department and shift assignment"
                         >
 
@@ -746,7 +746,7 @@ function showEmployeeDetailTab(tabName) {
                         </p>
 
                         <img
-                            src="/image3/job-assignment-03.png"
+                            src="../image3/job-assignment-03.png"
                             alt="Review employee department assignment"
                         >
 
@@ -828,7 +828,7 @@ function showEmployeeDetailTab(tabName) {
                       
 
                         <img
-                            src="/image3/job-assignment-04.png"
+                            src="../image3/job-assignment-04.png"
                             alt="Assign a team to employee"
                         >
 
@@ -865,7 +865,7 @@ function showEmployeeDetailTab(tabName) {
                         </p>
 
                         <img
-                            src="/image3/job-assignment-05.png"
+                            src="../image3/job-assignment-05.png"
                             alt="Employee team assigned successfully"
                         >
 
@@ -963,7 +963,7 @@ function showEmployeeDetailTab(tabName) {
 
                        
                         <img
-                            src="/image3/job-assignment-06.png"
+                            src="../image3/job-assignment-06.png"
                             alt="Assign designation to employee"
                         >
 
@@ -1000,7 +1000,7 @@ function showEmployeeDetailTab(tabName) {
                         </p>
 
                         <img
-                            src="/image3/job-assignment-07.png"
+                            src="../image3/job-assignment-07.png"
                             alt="Employee designation assigned successfully"
                         >
 
@@ -1060,7 +1060,7 @@ function showEmployeeDetailTab(tabName) {
                         </p>
 
                         <img
-                            src="/image3/leave-policy-01.png"
+                            src="../image3/leave-policy-01.png"
                             alt="Open employee Leave Policies"
                         >
 
@@ -1093,7 +1093,7 @@ function showEmployeeDetailTab(tabName) {
                         </p>
 
                         <img
-                            src="/image3/leave-policy-02.png"
+                            src="../image3/leave-policy-02.png"
                             alt="Click Assign Policy button"
                         >
 
@@ -1176,7 +1176,7 @@ function showEmployeeDetailTab(tabName) {
                         </p>
 
                         <img
-                            src="/image3/leave-policy-03.png"
+                            src="../image3/leave-policy-03.png"
                             alt="Complete leave policy assignment details"
                         >
 
@@ -1213,7 +1213,7 @@ function showEmployeeDetailTab(tabName) {
                         </p>
 
                         <img
-                            src="/image3/leave-policy-04.png"
+                            src="../image3/leave-policy-04.png"
                             alt="Save employee leave policy assignment"
                         >
 
@@ -1251,7 +1251,7 @@ function showEmployeeDetailTab(tabName) {
                         </p>
 
                         <img
-                            src="/image3/leave-policy-05.png"
+                            src="../image3/leave-policy-05.png"
                             alt="Leave policy assigned successfully"
                         >
 
@@ -1316,7 +1316,7 @@ function showEmployeeDetailTab(tabName) {
                         </p>
 
                         <img
-                            src="/image3/wfh-01.png"
+                            src="../image3/wfh-01.png"
                             alt="Open employee Work From Home tab"
                         >
 
@@ -1349,7 +1349,7 @@ function showEmployeeDetailTab(tabName) {
                         </p>
 
                         <img
-                            src="/image3/wfh-02.png"
+                            src="../image3/wfh-02.png"
                             alt="Open Work From Home assignment form"
                         >
 
@@ -1406,7 +1406,7 @@ function showEmployeeDetailTab(tabName) {
                         </p>
 
                         <img
-                            src="/image3/wfh-03.png"
+                            src="../image3/wfh-03.png"
                             alt="Assign Work From Home date range"
                         >
 
@@ -1444,7 +1444,7 @@ function showEmployeeDetailTab(tabName) {
                         </p>
 
                         <img
-                            src="/image3/wfh-04.png"
+                            src="../image3/wfh-04.png"
                             alt="Work From Home days shown on calendar"
                         >
 
@@ -1495,7 +1495,7 @@ function showEmployeeDetailTab(tabName) {
                         </p>
 
                         <img
-                            src="/image3/wfh-05.png"
+                            src="../image3/wfh-05.png"
                             alt="Assign specific Work From Home dates"
                         >
 
@@ -1533,7 +1533,7 @@ function showEmployeeDetailTab(tabName) {
                         </p>
 
                         <img
-                            src="/image3/wfh-06.png"
+                            src="../image3/wfh-06.png"
                             alt="Specific Work From Home dates added successfully"
                         >
 
@@ -1866,7 +1866,7 @@ function showPayrollEarningsGuide() {
                     </p>
 
                     <img
-                        src="/image3/payroll-earnings-01.png"
+                        src="../image3/payroll-earnings-01.png"
                         alt="Open employee Payroll Earnings"
                     >
 
@@ -1953,7 +1953,7 @@ function showPayrollEarningsGuide() {
 
 
                     <img
-                        src="/image3/payroll-earnings-02.png"
+                        src="../image3/payroll-earnings-02.png"
                         alt="Select employee earning type"
                     >
 
@@ -1990,7 +1990,7 @@ function showPayrollEarningsGuide() {
                     </p>
 
                     <img
-                        src="/image3/payroll-earnings-03.png"
+                        src="../image3/payroll-earnings-03.png"
                         alt="Enter employee earning default amount"
                     >
 
@@ -2032,7 +2032,7 @@ function showPayrollEarningsGuide() {
                     </p>
 
                     <img
-                        src="/image3/payroll-earnings-04.png"
+                        src="../image3/payroll-earnings-04.png"
                         alt="Assign earning to employee"
                     >
 
@@ -2070,7 +2070,7 @@ function showPayrollEarningsGuide() {
                     </p>
 
                     <img
-                        src="/image3/payroll-earnings-05.png"
+                        src="../image3/payroll-earnings-05.png"
                         alt="Employee earning assigned successfully"
                     >
 
@@ -2146,7 +2146,7 @@ function showPayrollEarningsGuide() {
                      </p>
 
                      <img
-                         src="/image3/payroll-deductions-01.png"
+                         src="../image3/payroll-deductions-01.png"
                          alt="Open employee Payroll Deductions"
                      >
 
@@ -2230,7 +2230,7 @@ function showPayrollEarningsGuide() {
                      </p>
 
                      <img
-                         src="/image3/payroll-deductions-02.png"
+                         src="../image3/payroll-deductions-02.png"
                          alt="Select a deduction type"
                      >
 
@@ -2273,7 +2273,7 @@ function showPayrollEarningsGuide() {
                      </p>
 
                      <img
-                         src="/image3/payroll-deductions-03.png"
+                         src="../image3/payroll-deductions-03.png"
                          alt="Enter the monthly deduction amount"
                      >
 
@@ -2321,7 +2321,7 @@ function showPayrollEarningsGuide() {
                      </p>
 
                      <img
-                         src="/image3/payroll-deductions-04.png"
+                         src="../image3/payroll-deductions-04.png"
                          alt="Select deduction start and end months"
                      >
 
@@ -2364,7 +2364,7 @@ function showPayrollEarningsGuide() {
                      </p>
 
                      <img
-                         src="/image3/payroll-deductions-05.png"
+                         src="../image3/payroll-deductions-05.png"
                          alt="Activate and assign the deduction"
                      >
 
@@ -2403,7 +2403,7 @@ function showPayrollEarningsGuide() {
                      </p>
 
                      <img
-                         src="/image3/payroll-deductions-06.png"
+                         src="../image3/payroll-deductions-06.png"
                          alt="Deduction assigned successfully"
                      >
 

@@ -44,7 +44,7 @@ function showContent(moduleName) {
                 </p>
 
                 <img
-                    src="/image3/employee-status-overview.png"
+                    src="../image3/employee-status-overview.png"
                     alt="Employee status overview cards"
                 >
 
@@ -73,7 +73,7 @@ function showContent(moduleName) {
                 </p>
 
                 <img
-                    src="/image3/employee-search-filter.png"
+                    src="../image3/employee-search-filter.png"
                     alt="Search and filter employee records"
                 >
 
@@ -173,7 +173,7 @@ function showAddEmployeeGuide() {
                     </p>
 
                     <img
-                        src="/image3/add-employee-01.png"
+                        src="../image3/add-employee-01.png"
                         alt="Open Add Employee form"
                     >
 
@@ -216,7 +216,7 @@ function showAddEmployeeGuide() {
                     </p>
 
                     <img
-                        src="/image3/add-employee-02.png"
+                        src="../image3/add-employee-02.png"
                         alt="Employee creation step tabs"
                     >
 
@@ -258,7 +258,7 @@ function showAddEmployeeGuide() {
                     </p>
 
                     <img
-                        src="/image3/add-employee-03.png"
+                        src="../image3/add-employee-03.png"
                         alt="Add employee profile photo"
                     >
 
@@ -304,7 +304,7 @@ function showAddEmployeeGuide() {
                     </p>
 
                     <img
-                        src="/image3/add-employee-04.png"
+                        src="../image3/add-employee-04.png"
                         alt="Complete employee name details"
                     >
 
@@ -345,7 +345,7 @@ function showAddEmployeeGuide() {
                     </p>
 
                     <img
-                        src="/image3/add-employee-05.png"
+                        src="../image3/add-employee-05.png"
                         alt="Complete identity and background details"
                     >
 
@@ -393,7 +393,7 @@ function showAddEmployeeGuide() {
                     </p>
 
                     <img
-                        src="/image3/add-employee-06.png"
+                        src="../image3/add-employee-06.png"
                         alt="Select employee location"
                     >
 
@@ -430,7 +430,7 @@ function showAddEmployeeGuide() {
                     </p>
 
                     <img
-                        src="/image3/add-employee-07.png"
+                        src="../image3/add-employee-07.png"
                         alt="Complete employee contact details"
                     >
 
@@ -472,7 +472,7 @@ function showAddEmployeeGuide() {
                     </p>
 
                     <img
-                        src="/image3/add-employee-08.png"
+                        src="../image3/add-employee-08.png"
                         alt="Complete emergency contact details"
                     >
 
@@ -520,7 +520,7 @@ function showAddEmployeeGuide() {
                     </p>
 
                     <img
-                        src="/image3/add-employee-09.png"
+                        src="../image3/add-employee-09.png"
                         alt="Select employee role and classification"
                     >
 
@@ -566,7 +566,7 @@ function showAddEmployeeGuide() {
                     </p>
 
                     <img
-                        src="/image3/add-employee-10.png"
+                        src="../image3/add-employee-10.png"
                         alt="Complete employee employment dates"
                     >
 
@@ -612,7 +612,7 @@ function showAddEmployeeGuide() {
                     </p>
 
                     <img
-                        src="/image3/add-employee-11.png"
+                        src="../image3/add-employee-11.png"
                         alt="Complete employee document details"
                     >
 
@@ -654,7 +654,7 @@ function showAddEmployeeGuide() {
                     </p>
 
                     <img
-                        src="/image3/add-employee-12.png"
+                        src="../image3/add-employee-12.png"
                         alt="Add document remarks and upload document"
                     >
 
@@ -692,7 +692,7 @@ function showAddEmployeeGuide() {
                     </p>
 
                     <img
-                        src="/image3/add-employee-13.png"
+                        src="../image3/add-employee-13.png"
                         alt="Review employee summary"
                     >
 
@@ -740,7 +740,7 @@ function showAddEmployeeGuide() {
                     </p>
 
                     <img
-                        src="/image3/add-employee-14.png"
+                        src="../image3/add-employee-14.png"
                         alt="Check employee completion and submit"
                     >
 
@@ -783,7 +783,7 @@ function showAddEmployeeGuide() {
                     </p>
 
                     <img
-                        src="/image3/add-employee-15.png"
+                        src="../image3/add-employee-15.png"
                         alt="New employee added successfully"
                     >
 
@@ -830,7 +830,7 @@ function showAddEmployeeGuide() {
                     </p>
 
                     <img
-                        src="/image3/add-employee-16.png"
+                        src="../image3/add-employee-16.png"
                         alt="View and manage employee details"
                     >
 
