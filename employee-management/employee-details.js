@@ -1617,49 +1617,14 @@ function showEmployeeDetailTab(tabName) {
     // ------------------------------
     } else if (tabName === "bank-details") {
 
-        detailContent.innerHTML = `
-            <h2>Bank Details</h2>
-
-            <section class="module-intro">
-
-                <h3>About Bank Details</h3>
-
-                <p>
-                    This section is used to manage
-                    the employee's bank information.
-                </p>
-
-            </section>
-
-            <p class="guide-placeholder">
-                Bank Details guide steps will be added here.
-            </p>
-        `;
-
+    showBankDetailsGuide();
 
     // ------------------------------
     // Asset Assignment
     // ------------------------------
     } else if (tabName === "asset-assignment") {
 
-        detailContent.innerHTML = `
-            <h2>Asset Assignment</h2>
-
-            <section class="module-intro">
-
-                <h3>About Asset Assignment</h3>
-
-                <p>
-                    This section is used to view and manage
-                    company assets assigned to the employee.
-                </p>
-
-            </section>
-
-            <p class="guide-placeholder">
-                Asset Assignment guide steps will be added here.
-            </p>
-        `;
+    showAssetAssignmentGuide();
 
 
     // ------------------------------
@@ -1667,25 +1632,7 @@ function showEmployeeDetailTab(tabName) {
     // ------------------------------
     } else if (tabName === "social-presence") {
 
-        detailContent.innerHTML = `
-            <h2>Social Presence</h2>
-
-            <section class="module-intro">
-
-                <h3>About Social Presence</h3>
-
-                <p>
-                    This section contains available
-                    social and digital presence information
-                    for the employee.
-                </p>
-
-            </section>
-
-            <p class="guide-placeholder">
-                Social Presence guide steps will be added here.
-            </p>
-        `;
+    showSocialPresenceGuide();
 
     }
 
@@ -2425,6 +2372,754 @@ function showPayrollEarningsGuide() {
  }
 
 
+ // ==============================
+ // Payroll - Bankdetails Guide
+ // ==============================
+function showBankDetailsGuide() {
+
+    detailContent.innerHTML = `
+        <h2>Bank Details</h2>
+
+        <section class="module-intro">
+
+            <h3>About Bank Details</h3>
+
+            <p>
+                The Bank Details section allows users to assign
+                and manage an employee's bank account information,
+                paymaster description, and related documents.
+            </p>
+
+        </section>
+
+
+        <section class="guide-content">
+
+            <!-- Step 1 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">1</span>
+                    <span>Open Bank Details</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        Click an employee and select
+                        the Bank Details tab.
+                    </p>
+
+                    <p>
+                        You will see the Bank Details section.
+                        Click the Add Bank Details button
+                        in the top-right corner.
+                    </p>
+
+                    <img
+                        src="/image3/bank-details-01.png"
+                        alt="Open employee Bank Details"
+                    >
+
+                    <div class="step-navigation first-step-nav">
+
+                        <button class="step-nav-button next-step">
+                            Next →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 2 -->
+            <details
+                class="guide-step"
+                id="bank-details-step-2"
+            >
+
+                <summary>
+                    <span class="step-number">2</span>
+                    <span>Select a Bank and Branch</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        Select the required Bank and Branch
+                        from the available options.
+                    </p>
+
+                    <p>
+                        Banks and their branches must first
+                        be created in Settings before they
+                        appear here.
+                    </p>
+
+                    <p>
+                        You can also use a default bank
+                        provided by the system. However,
+                        you must create a branch under
+                        that bank before selecting it.
+                    </p>
+
+                    <p class="inline-guide-text">
+
+                        <strong>
+                            If you need help creating banks
+                            and branches, use this guide:
+                        </strong>
+
+                        <a
+                            href="/settings/settings.html?module=bank-details"
+                            class="inline-guide-link reference-guide-link"
+                        >
+                            Bank Details Guide
+
+                            <span class="external-link-icon">
+
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    aria-hidden="true"
+                                >
+                                    <path d="M14 3h7v7"></path>
+                                    <path d="M10 14L21 3"></path>
+                                    <path d="M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"></path>
+                                </svg>
+
+                            </span>
+
+                        </a>
+
+                    </p>
+
+                    <img
+                        src="/image3/bank-details-02.png"
+                        alt="Select employee bank and branch"
+                    >
+
+                    <div class="step-navigation">
+
+                        <button class="step-nav-button prev-step">
+                            ← Back
+                        </button>
+
+                        <button class="step-nav-button next-step">
+                            Next →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 3 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">3</span>
+                    <span>Enter Bank Account Details</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        Enter the employee's Account Number
+                        and Account Holder Name
+                        in the relevant fields.
+                    </p>
+
+                    <img
+                        src="/image3/bank-details-03.png"
+                        alt="Enter bank account number and account holder name"
+                    >
+
+                    <div class="step-navigation">
+
+                        <button class="step-nav-button prev-step">
+                            ← Back
+                        </button>
+
+                        <button class="step-nav-button next-step">
+                            Next →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 4 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">4</span>
+                    <span>Enter Paymaster Description</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        Enter a suitable Paymaster Description.
+                        This field is optional.
+                    </p>
+
+                    <p>
+                        Type {month} or {year} to insert
+                        the current month or year.
+                    </p>
+
+                    <p>
+                        For example, {month} {year}
+                        becomes <strong>DECEMBER 2026</strong>.
+                    </p>
+
+                    <p>
+                        Leave this field blank to use
+                        the default description:
+                        <strong>SALARY {month}</strong>.
+                    </p>
+
+                    <img
+                        src="/image3/bank-details-04.png"
+                        alt="Enter optional Paymaster Description"
+                    >
+
+                    <div class="step-navigation">
+
+                        <button class="step-nav-button prev-step">
+                            ← Back
+                        </button>
+
+                        <button class="step-nav-button next-step">
+                            Next →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 5 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">5</span>
+                    <span>Save and Confirm Bank Details</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        You can also upload supporting documents
+                        in this section. Document uploads
+                        are optional.
+                    </p>
+
+                    <p>
+                        After completing the required fields,
+                        click the Save button.
+                    </p>
+
+                    <p>
+                        Once saved successfully,
+                        the assigned bank details will appear
+                        in the employee's Bank Details section.
+                    </p>
+
+                    <img
+                        src="/image3/bank-details-05.png"
+                        alt="Save and confirm employee bank details"
+                    >
+
+                    <div class="step-navigation">
+
+                        <button class="step-nav-button prev-step">
+                            ← Back
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+        </section>
+    `;
+
+}
+
+
+ // ==============================
+ // Payroll - Asset Assignment Guide
+ // ==============================
+function showAssetAssignmentGuide() {
+
+    detailContent.innerHTML = `
+        <h2>Asset Assignment</h2>
+
+        <section class="module-intro">
+
+            <h3>About Asset Assignment</h3>
+
+            <p>
+                The Asset Assignment section allows users
+                to assign company assets to an employee
+                and view their assigned assets.
+            </p>
+
+        </section>
+
+
+        <section class="guide-content">
+
+            <!-- Step 1 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">1</span>
+                    <span>Open Asset Assignment</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        Click an employee and select
+                        the Asset Assignment tab.
+                    </p>
+
+                    <p>
+                        Click the Assign Asset button
+                        to assign an asset to the employee.
+                    </p>
+
+                    <img
+                        src="/image3/asset-assignment-01.png"
+                        alt="Open Asset Assignment and click Assign Asset"
+                    >
+
+                    <div class="step-navigation first-step-nav">
+
+                        <button class="step-nav-button next-step">
+                            Next →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 2 -->
+            <details
+                class="guide-step"
+                id="asset-assignment-step-2"
+            >
+
+                <summary>
+                    <span class="step-number">2</span>
+                    <span>Select and Assign an Asset</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        Select the required Asset Category
+                        and an Asset under that category.
+                    </p>
+
+                    <p>
+                        Asset categories are provided
+                        by the system by default.
+                    </p>
+
+                    <p>
+                        If no assets have been created
+                        under the selected category,
+                        no asset options will appear.
+                    </p>
+
+                    <p>
+                        You must first create assets
+                        in Settings before assigning them
+                        to an employee.
+                    </p>
+
+                    <p class="inline-guide-text">
+
+                        <strong>
+                            If you need help creating assets,
+                            use this guide:
+                        </strong>
+
+                        <a
+                            href="/settings/settings.html?module=branch-assets"
+                            class="inline-guide-link reference-guide-link"
+                        >
+                            Branch Assets Guide
+
+                            <span class="external-link-icon">
+
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    aria-hidden="true"
+                                >
+                                    <path d="M14 3h7v7"></path>
+                                    <path d="M10 14L21 3"></path>
+                                    <path d="M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"></path>
+                                </svg>
+
+                            </span>
+
+                        </a>
+
+                    </p>
+
+                    <p>
+                        After selecting the required asset,
+                        click the Save button
+                        in the top-right corner.
+                    </p>
+
+                    <img
+                        src="/image3/asset-assignment-02.png"
+                        alt="Select an asset category and asset"
+                    >
+
+                    <div class="step-navigation">
+
+                        <button class="step-nav-button prev-step">
+                            ← Back
+                        </button>
+
+                        <button class="step-nav-button next-step">
+                            Next →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 3 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">3</span>
+                    <span>Confirm the Asset Assignment</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        After saving successfully,
+                        the assigned asset will appear
+                        in the employee's Asset Assignment section.
+                    </p>
+
+                    <img
+                        src="/image3/asset-assignment-03.png"
+                        alt="Asset assigned successfully"
+                    >
+
+                    <div class="step-navigation">
+
+                        <button class="step-nav-button prev-step">
+                            ← Back
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+        </section>
+    `;
+
+}
+
+
+
+ // ==============================
+ // Social Presence Guide
+ // ==============================
+ function showSocialPresenceGuide() {
+
+     detailContent.innerHTML = `
+         <h2>Social Presence</h2>
+
+         <section class="module-intro">
+
+             <h3>About Social Presence</h3>
+
+             <p>
+                 The Social Presence section allows users
+                 to add and manage an employee's social
+                 media profiles and related information.
+             </p>
+
+         </section>
+
+
+         <section class="guide-content">
+
+             <!-- Step 1 -->
+             <details class="guide-step">
+
+                 <summary>
+                     <span class="step-number">1</span>
+                     <span>Open Social Presence</span>
+                 </summary>
+
+                 <div class="step-details">
+
+                     <p>
+                         Click an employee and select
+                         the Social Presence tab.
+                     </p>
+
+                     <p>
+                         Click the Add Profile button
+                         near the top-right corner
+                         to add a new social media profile.
+                     </p>
+
+                     <img
+                         src="/image3/social-presence-01.png"
+                         alt="Open Social Presence and click Add Profile"
+                     >
+
+                     <div class="step-navigation first-step-nav">
+
+                         <button class="step-nav-button next-step">
+                             Next →
+                         </button>
+
+                     </div>
+
+                 </div>
+
+             </details>
+
+
+             <!-- Step 2 -->
+             <details class="guide-step">
+
+                 <summary>
+                     <span class="step-number">2</span>
+                     <span>Select a Platform</span>
+                 </summary>
+
+                 <div class="step-details">
+
+                     <p>
+                         After clicking Add Profile,
+                         the profile form appears.
+                     </p>
+
+                     <p>
+                         Select a suitable social media platform
+                         for the employee from the available options.
+                     </p>
+
+                     <img
+                         src="/image3/social-presence-02.png"
+                         alt="Select an employee social media platform"
+                     >
+
+                     <div class="step-navigation">
+
+                         <button class="step-nav-button prev-step">
+                             ← Back
+                         </button>
+
+                         <button class="step-nav-button next-step">
+                             Next →
+                         </button>
+
+                     </div>
+
+                 </div>
+
+             </details>
+
+
+             <!-- Step 3 -->
+             <details class="guide-step">
+
+                 <summary>
+                     <span class="step-number">3</span>
+                     <span>Enter Profile Details</span>
+                 </summary>
+
+                 <div class="step-details">
+
+                     <p>
+                         Enter the employee's Profile URL
+                         in the relevant field.
+                     </p>
+
+                     <p>
+                         You can also enter the employee's
+                         Username for the selected platform.
+                         The Username field is optional.
+                     </p>
+
+                     <img
+                         src="/image3/social-presence-03.png"
+                         alt="Enter profile URL and optional username"
+                     >
+
+                     <div class="step-navigation">
+
+                         <button class="step-nav-button prev-step">
+                             ← Back
+                         </button>
+
+                         <button class="step-nav-button next-step">
+                             Next →
+                         </button>
+
+                     </div>
+
+                 </div>
+
+             </details>
+
+
+             <!-- Step 4 -->
+             <details class="guide-step">
+
+                 <summary>
+                     <span class="step-number">4</span>
+                     <span>Add Another Profile</span>
+                 </summary>
+
+                 <div class="step-details">
+
+                     <p>
+                         If you want to add another social
+                         media profile for the same employee,
+                         click the Add another profile button.
+                     </p>
+
+                     <p>
+                         Complete the platform and profile
+                         details for the additional profile.
+                     </p>
+
+                     <img
+                         src="/image3/social-presence-04.png"
+                         alt="Add another social media profile"
+                     >
+
+                     <div class="step-navigation">
+
+                         <button class="step-nav-button prev-step">
+                             ← Back
+                         </button>
+
+                         <button class="step-nav-button next-step">
+                             Next →
+                         </button>
+
+                     </div>
+
+                 </div>
+
+             </details>
+
+
+             <!-- Step 5 -->
+             <details class="guide-step">
+
+                 <summary>
+                     <span class="step-number">5</span>
+                     <span>Save the Profile</span>
+                 </summary>
+
+                 <div class="step-details">
+
+                     <p>
+                         After completing the required
+                         profile information,
+                         click the Save button
+                         to save the employee's social
+                         media profile details.
+                     </p>
+
+                     <img
+                         src="/image3/social-presence-05.png"
+                         alt="Save employee social media profiles"
+                     >
+
+                     <div class="step-navigation">
+
+                         <button class="step-nav-button prev-step">
+                             ← Back
+                         </button>
+
+                         <button class="step-nav-button next-step">
+                             Next →
+                         </button>
+
+                     </div>
+
+                 </div>
+
+             </details>
+
+
+             <!-- Step 6 -->
+             <details class="guide-step">
+
+                 <summary>
+                     <span class="step-number">6</span>
+                     <span>Confirm the Profile</span>
+                 </summary>
+
+                 <div class="step-details">
+
+                     <p>
+                         After saving successfully,
+                         the added social media profile
+                         will appear in the employee's
+                         Social Presence section.
+                     </p>
+
+                     <img
+                         src="/image3/social-presence-06.png"
+                         alt="Social media profile added successfully"
+                     >
+
+                     <div class="step-navigation">
+
+                         <button class="step-nav-button prev-step">
+                             ← Back
+                         </button>
+
+                     </div>
+
+                 </div>
+
+             </details>
+
+         </section>
+     `;
+
+ }
 
 
  // ==============================
@@ -2929,3 +3624,42 @@ if (requestedTab) {
     showEmployeeDetailTab("personal-details");
 
 }
+
+
+// ==============================
+// Return to Attendance Guide
+// ==============================
+function showAttendanceReturnButton() {
+
+    const urlParams = new URLSearchParams(
+        window.location.search
+    );
+
+    if (urlParams.get("from") !== "attendance") {
+        return;
+    }
+
+    const returnButton = document.createElement("button");
+
+    returnButton.className = "reference-back-button";
+
+    returnButton.textContent = "← Back to Attendance Guide";
+
+    document.body.appendChild(returnButton);
+
+    returnButton.addEventListener("click", function() {
+
+        document.body.classList.add("page-exit");
+
+        setTimeout(function() {
+
+            window.location.href =
+                "/attendance/attendance.html?guide=manage-employee-attendance&step=employee-attendance-step-3";
+
+        }, 250);
+
+    });
+
+}
+
+showAttendanceReturnButton();

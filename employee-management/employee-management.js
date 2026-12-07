@@ -10,17 +10,17 @@ const contentArea = document.querySelector(".employee-content");
 // ==============================
 function showContent(moduleName) {
 
-    if (moduleName === "employees") {
+    if (moduleName === "directory") {
 
         contentArea.innerHTML = `
-            <h2>Employees</h2>
+            <h2>Directory</h2>
 
             <section class="module-intro">
 
-                <h3>About the Employees Section</h3>
+                <h3>About the Directory Section</h3>
 
                 <p>
-                    The Employees section allows users to view,
+                    The Directory section allows users to view,
                     search, filter, and manage employee information in VAura.
                 </p>
 
@@ -1073,7 +1073,7 @@ if (requestedGuide === "add-employee") {
 } else {
 
     // Normal Employee Management page
-    showContent("employees");
+    showContent("directory");
 
 }
 
