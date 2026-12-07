@@ -1349,7 +1349,7 @@ function showEmployeeDetailTab(tabName) {
                         </p>
 
                         <img
-                            src="../image3/wfh-02.png"
+                            src="../image3/wfh-02.jpeg"
                             alt="Open Work From Home assignment form"
                         >
 
