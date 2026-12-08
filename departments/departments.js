@@ -51,7 +51,7 @@ function showDepartments() {
             </p>
 
             <img
-                src="/images/departments-overview-01.png"
+                src="../images/departments-overview-01.png"
                 alt="Departments overview and member information"
             >
 
@@ -131,7 +131,7 @@ function showAddDepartmentGuide() {
                     </p>
 
                     <img
-                        src="/images/departments-add-01.png"
+                        src="../images/departments-add-01.png"
                         alt="Open the Add Department form"
                     >
 
@@ -181,7 +181,7 @@ function showAddDepartmentGuide() {
                         </strong>
 
                         <a
-                            href="/settings/settings.html?module=departments&guide=add-department"
+                            href="../Settings/settings.html?module=departments&guide=add-department"
                             class="inline-guide-link reference-guide-link"
                         >
                             Department Guide
@@ -208,7 +208,7 @@ function showAddDepartmentGuide() {
                     </p>
 
                     <img
-                        src="/images/departments-add-02.png"
+                        src="../images/departments-add-02.png"
                         alt="Create a department in Settings"
                     >
 
