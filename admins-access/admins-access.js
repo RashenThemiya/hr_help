@@ -77,7 +77,7 @@ function showAdminsAccess() {
             </p>
 
             <img
-                src="/images/admins-access-overview-01.png"
+                src="../images/admins-access-overview-01.png"
                 alt="Admins and Access overview in the Branch Admin portal"
             >
 
@@ -161,7 +161,7 @@ function showAssignAdminEmailGuide() {
                     </p>
 
                     <img
-                        src="/admins-access-images/admin-email-01.png"
+                        src="../admins-access-images/admin-email-01.png"
                         alt="Assign or update a branch administrator email"
                     >
 
@@ -195,7 +195,7 @@ function showAssignAdminEmailGuide() {
                     </p>
 
                     <img
-                        src="/admins-access-images/admin-email-02.png"
+                        src="../admins-access-images/admin-email-02.png"
                         alt="Successfully assigned branch administrator email"
                     >
 

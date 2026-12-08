@@ -2417,7 +2417,7 @@ function showBankDetailsGuide() {
                     </p>
 
                     <img
-                        src="/image3/bank-details-01.png"
+                        src="../image3/bank-details-01.png"
                         alt="Open employee Bank Details"
                     >
 
@@ -2473,7 +2473,7 @@ function showBankDetailsGuide() {
                         </strong>
 
                         <a
-                            href="/settings/settings.html?module=bank-details"
+                            href="../Settings/settings.html?module=bank-details"
                             class="inline-guide-link reference-guide-link"
                         >
                             Bank Details Guide
@@ -2496,7 +2496,7 @@ function showBankDetailsGuide() {
                     </p>
 
                     <img
-                        src="/image3/bank-details-02.png"
+                        src="../image3/bank-details-02.png"
                         alt="Select employee bank and branch"
                     >
 
@@ -2534,7 +2534,7 @@ function showBankDetailsGuide() {
                     </p>
 
                     <img
-                        src="/image3/bank-details-03.png"
+                        src="../image3/bank-details-03.png"
                         alt="Enter bank account number and account holder name"
                     >
 
@@ -2587,7 +2587,7 @@ function showBankDetailsGuide() {
                     </p>
 
                     <img
-                        src="/image3/bank-details-04.png"
+                        src="../image3/bank-details-04.png"
                         alt="Enter optional Paymaster Description"
                     >
 
@@ -2636,7 +2636,7 @@ function showBankDetailsGuide() {
                     </p>
 
                     <img
-                        src="/image3/bank-details-05.png"
+                        src="../image3/bank-details-05.png"
                         alt="Save and confirm employee bank details"
                     >
 
@@ -2702,7 +2702,7 @@ function showAssetAssignmentGuide() {
                     </p>
 
                     <img
-                        src="/image3/asset-assignment-01.png"
+                        src="../image3/asset-assignment-01.png"
                         alt="Open Asset Assignment and click Assign Asset"
                     >
 
@@ -2762,7 +2762,7 @@ function showAssetAssignmentGuide() {
                         </strong>
 
                         <a
-                            href="/settings/settings.html?module=branch-assets"
+                            href="../Settings/settings.html?module=branch-assets"
                             class="inline-guide-link reference-guide-link"
                         >
                             Branch Assets Guide
@@ -2791,7 +2791,7 @@ function showAssetAssignmentGuide() {
                     </p>
 
                     <img
-                        src="/image3/asset-assignment-02.png"
+                        src="../image3/asset-assignment-02.png"
                         alt="Select an asset category and asset"
                     >
 
@@ -2829,7 +2829,7 @@ function showAssetAssignmentGuide() {
                     </p>
 
                     <img
-                        src="/image3/asset-assignment-03.png"
+                        src="../image3/asset-assignment-03.png"
                         alt="Asset assigned successfully"
                     >
 
@@ -2897,7 +2897,7 @@ function showAssetAssignmentGuide() {
                      </p>
 
                      <img
-                         src="/image3/social-presence-01.png"
+                         src="../image3/social-presence-01.png"
                          alt="Open Social Presence and click Add Profile"
                      >
 
@@ -2935,7 +2935,7 @@ function showAssetAssignmentGuide() {
                      </p>
 
                      <img
-                         src="/image3/social-presence-02.png"
+                         src="../image3/social-presence-02.png"
                          alt="Select an employee social media platform"
                      >
 
@@ -2978,7 +2978,7 @@ function showAssetAssignmentGuide() {
                      </p>
 
                      <img
-                         src="/image3/social-presence-03.png"
+                         src="../image3/social-presence-03.png"
                          alt="Enter profile URL and optional username"
                      >
 
@@ -3021,7 +3021,7 @@ function showAssetAssignmentGuide() {
                      </p>
 
                      <img
-                         src="/image3/social-presence-04.png"
+                         src="../image3/social-presence-04.png"
                          alt="Add another social media profile"
                      >
 
@@ -3061,7 +3061,7 @@ function showAssetAssignmentGuide() {
                      </p>
 
                      <img
-                         src="/image3/social-presence-05.png"
+                         src="../image3/social-presence-05.png"
                          alt="Save employee social media profiles"
                      >
 
@@ -3100,7 +3100,7 @@ function showAssetAssignmentGuide() {
                      </p>
 
                      <img
-                         src="/image3/social-presence-06.png"
+                         src="../image3/social-presence-06.png"
                          alt="Social media profile added successfully"
                      >
 
@@ -3654,7 +3654,7 @@ function showAttendanceReturnButton() {
         setTimeout(function() {
 
             window.location.href =
-                "/attendance/attendance.html?guide=manage-employee-attendance&step=employee-attendance-step-3";
+                "../attendance/attendance.html?guide=manage-employee-attendance&step=employee-attendance-step-3";
 
         }, 250);
 

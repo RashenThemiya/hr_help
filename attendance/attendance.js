@@ -77,7 +77,7 @@ function showAttendance() {
             </p>
 
             <img
-                src="/attendance-images/attendance-overview-01.png"
+                src="../attendance-images/attendance-overview-01.png"
                 alt="Attendance Dashboard overview and attendance insights"
             >
 
@@ -165,7 +165,7 @@ function showManageEmployeeAttendanceGuide() {
                     </p>
 
                     <img
-                        src="/attendance-images/employee-attendance-01.png"
+                        src="../attendance-images/employee-attendance-01.png"
                         alt="Open employee attendance"
                     >
 
@@ -225,7 +225,7 @@ function showManageEmployeeAttendanceGuide() {
                     </p>
 
                     <img
-                        src="/attendance-images/employee-attendance-02.png"
+                        src="../attendance-images/employee-attendance-02.png"
                         alt="Employee attendance summary and filters"
                     >
 
@@ -283,7 +283,7 @@ function showManageEmployeeAttendanceGuide() {
                         </strong>
 
                         <a
-                            href="/employee-management/employee-details.html?tab=job-assignment&amp;step=job-assignment-step-2&amp;from=attendance"
+                            href="../employee-management/employee-details.html?tab=job-assignment&amp;step=job-assignment-step-2&amp;from=attendance"
                             class="inline-guide-link reference-guide-link"
                         >
                             Shift Assignment
@@ -310,7 +310,7 @@ function showManageEmployeeAttendanceGuide() {
                     </p>
 
                     <img
-                        src="/attendance-images/employee-attendance-03.png"
+                        src="../attendance-images/employee-attendance-03.png"
                         alt="Assign a working shift through Job Assignment"
                     >
 
@@ -348,7 +348,7 @@ function showManageEmployeeAttendanceGuide() {
                     </p>
 
                     <img
-                        src="/attendance-images/employee-attendance-04.png"
+                        src="../attendance-images/employee-attendance-04.png"
                         alt="Open the employee attendance edit form"
                     >
 
@@ -391,7 +391,7 @@ function showManageEmployeeAttendanceGuide() {
                     </p>
 
                     <img
-                        src="/attendance-images/employee-attendance-05.png"
+                        src="../attendance-images/employee-attendance-05.png"
                         alt="Employee attendance edit form"
                     >
 
@@ -429,7 +429,7 @@ function showManageEmployeeAttendanceGuide() {
                     </p>
 
                     <img
-                        src="/attendance-images/employee-attendance-06.png"
+                        src="../attendance-images/employee-attendance-06.png"
                         alt="Update attendance status and location"
                     >
 
@@ -467,7 +467,7 @@ function showManageEmployeeAttendanceGuide() {
                     </p>
 
                     <img
-                        src="/attendance-images/employee-attendance-07.png"
+                        src="../attendance-images/employee-attendance-07.png"
                         alt="Update employee check-in and check-out times"
                     >
 
@@ -506,7 +506,7 @@ function showManageEmployeeAttendanceGuide() {
                     </p>
 
                     <img
-                        src="/attendance-images/employee-attendance-08.png"
+                        src="../attendance-images/employee-attendance-08.png"
                         alt="Update employee attendance time metrics"
                     >
 
@@ -544,7 +544,7 @@ function showManageEmployeeAttendanceGuide() {
                     </p>
 
                     <img
-                        src="/attendance-images/employee-attendance-09.png"
+                        src="../attendance-images/employee-attendance-09.png"
                         alt="Save employee attendance changes"
                     >
 
@@ -582,7 +582,7 @@ function showManageEmployeeAttendanceGuide() {
                     </p>
 
                 <img
-                        src="/attendance-images/employee-attendance-10.png"
+                        src="../attendance-images/employee-attendance-10.png"
                         alt="Successfully updated employee attendance"
                     >
 

@@ -651,7 +651,7 @@ function showCreateTeamsGuide() {
                 <video controls preload="metadata" playsinline>
 
                     <source
-                        src="../videos/department-tutorial2.mp4"
+                        src="../videos/department-tutorial-2.mp4"
                         type="video/mp4"
                     >
 
