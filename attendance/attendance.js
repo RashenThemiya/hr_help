@@ -17,7 +17,15 @@ const contentArea = document.querySelector(
 function showAttendance() {
 
     contentArea.innerHTML = `
-        <h2>Attendance</h2>
+        <div class="module-main-heading">
+
+            <h2>Attendance</h2>
+
+            <a href="/index.html#modules" class="module-home-back">
+                ← Back to Home
+            </a>
+
+        </div>
 
 
         <!-- About Attendance -->
@@ -96,7 +104,7 @@ function showAttendance() {
                         class="guide-link"
                         data-guide="manage-punch-records"
                     >
-                        How to Manage Punch Records
+                        How to View and Filter Punch Records
                     </button>
                 </li>
 
@@ -584,6 +592,220 @@ function showManageEmployeeAttendanceGuide() {
                             ← Back
                         </button>
 
+                        <button class="step-nav-button next-step">
+                            Next →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+            <!-- Step 11 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">11</span>
+                    <span>Export Employee Attendance to Excel</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        If you want to download an Excel sheet containing
+                        attendance details for all employees, click the
+                        export button in the top-right corner.
+                    </p>
+
+                    <img
+                        src="/attendance-images/employee-attendance-11.png"
+                        alt="Export employee attendance details to Excel"
+                    >
+
+                    <div class="step-navigation">
+
+                        <button class="step-nav-button prev-step">
+                            ← Back
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+        </section>
+    `;
+
+}
+
+
+// ==============================
+// View and Filter Punch Records
+// ==============================
+function showPunchRecordsGuide() {
+
+    contentArea.innerHTML = `
+        <div class="guide-header">
+
+            <div>
+
+                <h2>How to View and Filter Punch Records</h2>
+
+                <p>
+                    Follow these steps to view and filter
+                    employee punch records in VAura.
+                </p>
+
+            </div>
+
+            <button
+                class="back-button"
+                data-guide="back-to-attendance"
+            >
+                ← Back
+            </button>
+
+        </div>
+
+
+        <section class="guide-content">
+
+            <!-- Step 1 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">1</span>
+                    <span>Open Punch Records</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        On the Attendance Dashboard,
+                        click the Punch Records button
+                        on the right side.
+                    </p>
+
+                    <img
+                        src="/attendance-images/punch-records-01.png"
+                        alt="Open Punch Records"
+                    >
+
+                    <div class="step-navigation first-step-nav">
+
+                        <button class="step-nav-button next-step">
+                            Next →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 2 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">2</span>
+                    <span>Review Punch Records</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        The summary cards display the total punches,
+                        check-ins, check-outs, eligible punches,
+                        and non-eligible punches.
+                    </p>
+
+                    <p>
+                        The table displays recorded punch times,
+                        employee details, attendance sources,
+                        device IDs, terminals, and eligibility.
+                    </p>
+
+                    <p>
+                        <strong>
+                            Note: If no punch records are available
+                            for the selected period and filters,
+                            this table will remain empty.
+                            This may occur when employees have not
+                            recorded their attendance through a
+                            supported attendance method, or when
+                            punch records have not yet been
+                            synchronized with the system.
+                        </strong>
+                    </p>
+
+                    <p>
+                        Check the selected date and filters.
+                        If records are still missing, contact
+                        your system administrator.
+                    </p>
+
+                    <img
+                        src="/attendance-images/punch-records-02.png"
+                        alt="Punch Records overview and summary cards"
+                    >
+
+                    <div class="step-navigation">
+
+                        <button class="step-nav-button prev-step">
+                            ← Back
+                        </button>
+
+                        <button class="step-nav-button next-step">
+                            Next →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 3 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">3</span>
+                    <span>Search and Filter Punch Records</span>
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        Users can switch between Day, Month,
+                        and Range views to review punch records
+                        for a specific period.
+                    </p>
+
+                    <p>
+                        Use the search bar to find records by
+                        employee name, Punch ID, or Employee ID.
+                    </p>
+
+                    <p>
+                        You can also filter records by department,
+                        team, attendance source, and eligibility.
+                    </p>
+
+                    <img
+                        src="/attendance-images/punch-records-03.png"
+                        alt="Search and filter punch records"
+                    >
+
+                    <div class="step-navigation">
+
+                        <button class="step-nav-button prev-step">
+                            ← Back
+                        </button>
+
                     </div>
 
                 </div>
@@ -630,8 +852,9 @@ contentArea.addEventListener("click", function(event) {
 
         const guideName = guideButton.dataset.guide;
 
-        if (
+       if (
             guideName !== "manage-employee-attendance" &&
+            guideName !== "manage-punch-records" &&
             guideName !== "back-to-attendance"
         ) {
             return;
@@ -644,6 +867,10 @@ contentArea.addEventListener("click", function(event) {
             if (guideName === "manage-employee-attendance") {
 
                 showManageEmployeeAttendanceGuide();
+
+            } else if (guideName === "manage-punch-records") {
+
+                showPunchRecordsGuide();
 
             } else if (guideName === "back-to-attendance") {
 

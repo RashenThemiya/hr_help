@@ -1,0 +1,7 @@
+/* Reuse the existing module layout and styles */
+@import url("../employee-management/employee-management.css");
+
+/* Leave Approval Details Spacing */
+#leave-approval-details {
+    margin-top: 30px;
+}

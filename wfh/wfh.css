@@ -1,0 +1,12 @@
+/* Reuse the existing module layout and styles */
+@import url("../employee-management/employee-management.css");
+
+/* Employee WFH Requests Spacing */
+.wfh-request-details {
+    margin-top: 30px;
+}
+
+/* WFH Approval Details Spacing */
+#wfh-approval-details {
+    margin-top: 30px;
+}

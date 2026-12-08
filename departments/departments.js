@@ -17,7 +17,15 @@ const contentArea = document.querySelector(
 function showDepartments() {
 
     contentArea.innerHTML = `
-        <h2>Departments</h2>
+        <div class="module-main-heading">
+
+            <h2>Departments</h2>
+
+            <a href="/index.html#modules" class="module-home-back">
+                ← Back to Home
+            </a>
+
+        </div>
 
         <section class="module-intro">
 

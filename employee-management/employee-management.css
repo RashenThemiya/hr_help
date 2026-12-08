@@ -262,3 +262,9 @@ body {
 body.page-exit {
     opacity: 0;
 }
+
+/* Bold text inside Overview sections */
+.employee-overview-section strong {
+    color: #000000;
+    font-weight: 700;
+}

@@ -16,7 +16,15 @@ const contentArea = document.querySelector(
 function showAdminsAccess() {
 
     contentArea.innerHTML = `
-        <h2>Admins &amp; Access</h2>
+        <div class="module-main-heading">
+
+            <h2>Admins &amp; Access</h2>
+
+            <a href="/index.html#modules" class="module-home-back">
+                ← Back to Home
+            </a>
+
+        </div>
 
         <section class="module-intro">
 

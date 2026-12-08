@@ -472,3 +472,41 @@
         font-size: 19px;
     }
 }
+
+/* Module Main Heading */
+.module-main-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 24px;
+}
+
+.module-main-heading h2 {
+    margin: 0;
+}
+
+
+/* Back to Home Button */
+.module-home-back {
+    display: inline-flex;
+    align-items: center;
+    padding: 9px 15px;
+
+    border: 1px solid #2563eb;
+    border-radius: 6px;
+
+    color: #2563eb;
+    background-color: white;
+
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+
+    transition: all 0.3s ease;
+}
+
+.module-home-back:hover {
+    background-color: #2563eb;
+    color: white;
+}

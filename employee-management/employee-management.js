@@ -13,7 +13,15 @@ function showContent(moduleName) {
     if (moduleName === "directory") {
 
         contentArea.innerHTML = `
-            <h2>Directory</h2>
+           <div class="module-main-heading">
+
+                <h2>Directory</h2>
+
+                <a href="/index.html#modules" class="module-home-back">
+                    ← Back to Home
+                </a>
+
+            </div>
 
             <section class="module-intro">
 

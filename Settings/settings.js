@@ -8,7 +8,15 @@ function showContent(moduleName, title) {
     if (moduleName === "departments") {
 
         contentArea.innerHTML = `
-            <h2>Departments</h2>
+            <div class="module-main-heading">
+
+                <h2>Department</h2>
+
+                <a href="/index.html#modules" class="module-home-back">
+                    ← Back to Home
+                </a>
+
+            </div>
 
             <section class="module-intro">
                 <h3>About the Department Module</h3>
@@ -49,7 +57,15 @@ function showContent(moduleName, title) {
     } else if (moduleName === "designations") {
 
         contentArea.innerHTML = `
-            <h2>Designations</h2>
+           <div class="module-main-heading">
+
+                <h2>Designation</h2>
+
+                <a href="/index.html#modules" class="module-home-back">
+                    ← Back to Home
+                </a>
+
+            </div>
 
             <section class="module-intro">
                 <h3>About the Designation Module</h3>
@@ -77,7 +93,15 @@ function showContent(moduleName, title) {
     } else if (moduleName === "leave-policies") {
 
         contentArea.innerHTML = `
-            <h2>Leave Policies</h2>
+            <div class="module-main-heading">
+
+                <h2>Leave Policies</h2>
+
+                <a href="/index.html#modules" class="module-home-back">
+                    ← Back to Home
+                </a>
+
+            </div>
 
             <section class="module-intro">
                 <h3>About the Leave Policies Module</h3>
@@ -105,7 +129,15 @@ function showContent(moduleName, title) {
     } else if (moduleName === "approval-levels") {
 
         contentArea.innerHTML = `
-            <h2>Approval Levels</h2>
+            <div class="module-main-heading">
+
+                <h2>Approval Levels</h2>
+
+                <a href="/index.html#modules" class="module-home-back">
+                    ← Back to Home
+                </a>
+
+            </div>
 
             <section class="module-intro">
                 <h3>About the Approval Levels Module</h3>
@@ -132,7 +164,15 @@ function showContent(moduleName, title) {
     } else if (moduleName === "payroll") {
 
         contentArea.innerHTML = `
-            <h2>Payroll</h2>
+            <div class="module-main-heading">
+
+                <h2>Payroll</h2>
+
+                <a href="/index.html#modules" class="module-home-back">
+                    ← Back to Home
+                </a>
+
+            </div>
 
             <section class="module-intro">
                 <h3>About the Payroll Module</h3>
@@ -233,7 +273,15 @@ function showContent(moduleName, title) {
     } else if (moduleName === "expenses") {
 
         contentArea.innerHTML = `
-            <h2>Expenses</h2>
+            <div class="module-main-heading">
+
+                <h2>Expense</h2>
+
+                <a href="/index.html#modules" class="module-home-back">
+                    ← Back to Home
+                </a>
+
+            </div>
 
             <section class="module-intro">
 
@@ -315,7 +363,15 @@ function showContent(moduleName, title) {
     } else if (moduleName === "performance") {
 
         contentArea.innerHTML = `
-            <h2>Performance</h2>
+            <div class="module-main-heading">
+
+                <h2>Performance</h2>
+
+                <a href="/index.html#modules" class="module-home-back">
+                    ← Back to Home
+                </a>
+
+            </div>
 
             <section class="module-intro">
 
@@ -370,7 +426,15 @@ function showContent(moduleName, title) {
     }  else if (moduleName === "employment-types") {
 
             contentArea.innerHTML = `
-                <h2>Employment Types</h2>
+                <div class="module-main-heading">
+
+                    <h2>Employeement Types</h2>
+
+                    <a href="/index.html#modules" class="module-home-back">
+                        ← Back to Home
+                    </a>
+
+                </div>
 
                 <section class="module-intro">
 
@@ -408,7 +472,15 @@ function showContent(moduleName, title) {
     } else if (moduleName === "holiday-calendar") {
 
         contentArea.innerHTML = `
-            <h2>Holiday Calendar</h2>
+            <div class="module-main-heading">
+
+                <h2>Holiday Calendar</h2>
+
+                <a href="/index.html#modules" class="module-home-back">
+                    ← Back to Home
+                </a>
+
+            </div>
 
             <section class="module-intro">
 
@@ -446,7 +518,15 @@ function showContent(moduleName, title) {
     } else if (moduleName === "shifts") {
 
         contentArea.innerHTML = `
-            <h2>Shifts</h2>
+            <div class="module-main-heading">
+
+                <h2>Shifts</h2>
+
+                <a href="/index.html#modules" class="module-home-back">
+                    ← Back to Home
+                </a>
+
+            </div>
 
             <section class="module-intro">
 
@@ -483,7 +563,15 @@ function showContent(moduleName, title) {
     } else if (moduleName === "branch-assets") {
 
         contentArea.innerHTML = `
-            <h2>Branch Assets</h2>
+            <div class="module-main-heading">
+
+                <h2>Branch Assets</h2>
+
+                <a href="/index.html#modules" class="module-home-back">
+                    ← Back to Home
+                </a>
+
+            </div>
 
             <section class="module-intro">
 
@@ -520,7 +608,15 @@ function showContent(moduleName, title) {
     } else if (moduleName === "bank-details") {
 
         contentArea.innerHTML = `
-            <h2>Bank Details</h2>
+            <div class="module-main-heading">
+
+                <h2>Bank Details</h2>
+
+                <a href="/index.html#modules" class="module-home-back">
+                    ← Back to Home
+                </a>
+
+            </div>
 
             <section class="module-intro">
 
@@ -560,7 +656,15 @@ function showContent(moduleName, title) {
     } else if (moduleName === "biometric-integration") {
 
         contentArea.innerHTML = `
-            <h2>Biometric Integration</h2>
+            <div class="module-main-heading">
+
+                <h2>Biometric Integration</h2>
+
+                <a href="/index.html#modules" class="module-home-back">
+                    ← Back to Home
+                </a>
+
+            </div>
 
             <section class="module-intro">
 
@@ -593,7 +697,15 @@ function showContent(moduleName, title) {
     } else if (moduleName === "onboarding-import") {
 
         contentArea.innerHTML = `
-            <h2>Onboarding Import</h2>
+            <div class="module-main-heading">
+
+                <h2>Onboarding Import</h2>
+
+                <a href="/index.html#modules" class="module-home-back">
+                    ← Back to Home
+                </a>
+
+            </div>
 
             <section class="module-intro">
 
@@ -632,7 +744,15 @@ function showContent(moduleName, title) {
     } else if (moduleName === "change-password") {
 
         contentArea.innerHTML = `
-            <h2>Change Password</h2>
+           <div class="module-main-heading">
+
+                <h2>Change Password</h2>
+
+                <a href="/index.html#modules" class="module-home-back">
+                    ← Back to Home
+                </a>
+
+            </div>
 
             <section class="module-intro">
 
