@@ -1,0 +1,735 @@
+/* ==============================
+   1. Self Portal Basic Layout
+============================== */
+
+.self-portal-page {
+    padding-top: 86px;
+    background-color: #f3f6ff;
+}
+
+
+/* Self Portal Header */
+.self-portal-header {
+    padding: 15px 5%;
+
+    background-color: white;
+    color: var(--vaura-dark);
+
+    border-bottom: 1px solid var(--vaura-border);
+}
+
+.self-portal-header p {
+    margin-top: 8px;
+    color: #52617c;
+}
+
+
+/* Main Container */
+.self-portal-container {
+    display: grid;
+    grid-template-columns: 250px minmax(0, 1fr);
+
+    gap: 20px;
+    padding: 25px 4%;
+}
+
+
+/* ==============================
+   2. Sidebar Navigation
+============================== */
+
+.self-portal-sidebar {
+    padding: 15px;
+
+    background-color: white;
+
+    border: 1px solid var(--vaura-border);
+    border-radius: 12px;
+}
+
+
+/* Sidebar Menu */
+.self-portal-menu {
+    display: flex;
+    flex-direction: column;
+
+    gap: 8px;
+}
+
+.self-portal-menu a {
+    padding: 13px 15px;
+
+    color: var(--vaura-dark);
+    text-decoration: none;
+
+    border-radius: 8px;
+
+    transition: 0.2s ease;
+}
+
+
+/* Sidebar Hover Effect */
+.self-portal-menu a:hover {
+    background-color: var(--vaura-light);
+    color: var(--vaura-purple);
+}
+
+
+/* Active Sidebar Button */
+.self-portal-menu a.active {
+    background: var(--vaura-gradient);
+    color: white;
+}
+
+
+/* Mobile Menu Button */
+.mobile-menu-button {
+    display: none;
+}
+
+
+/* ==============================
+   3. Main Content
+============================== */
+
+.self-portal-content {
+    min-width: 0;
+    min-height: 500px;
+
+    padding: 25px;
+
+    background-color: white;
+    color: var(--vaura-dark);
+
+    border: 1px solid var(--vaura-border);
+    border-radius: 12px;
+
+}
+
+
+/* ==============================
+   4. Module Overview Section
+============================== */
+
+.self-portal-content .employee-overview-section {
+    margin-top: 25px;
+    padding: 20px;
+
+    background-color: white;
+
+    border: 1px solid var(--vaura-border);
+    border-radius: 12px;
+}
+
+.employee-overview-section h3 {
+    margin-bottom: 12px;
+
+    color: var(--vaura-dark);
+    font-size: 19px;
+}
+
+.employee-overview-section h4 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+
+    color: var(--vaura-dark);
+}
+
+.employee-overview-section p {
+    margin-bottom: 8px;
+
+    color: #52617c;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+
+/* Overview Screenshots */
+.employee-overview-section img {
+    display: block;
+
+    width: 100%;
+    max-width: 1000px;
+    height: auto;
+
+    margin: 18px auto 0;
+
+    border: 1px solid var(--vaura-border);
+    border-radius: 10px;
+}
+
+
+/* Important Overview Notes */
+.employee-overview-section strong {
+    color: #000000;
+}
+
+
+/* ==============================
+   5. Page Load Animation
+============================== */
+
+@keyframes selfPortalPageLoad {
+
+    from {
+        opacity: 0;
+        transform: translateY(6px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+
+
+/* ==============================
+   6. Self Portal Welcome Page
+============================== */
+
+.portal-welcome-main {
+    width: 100%;
+    max-width: 1400px;
+
+    margin: 0 auto;
+    padding: 25px 4% 40px;
+}
+
+
+/* Welcome Page Back Button */
+.portal-back-container {
+    display: flex;
+    justify-content: flex-end;
+}
+
+
+/* ==============================
+   7. Welcome Background Image
+============================== */
+
+.portal-welcome-hero {
+    min-height: 320px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-top: 20px;
+    padding: 30px;
+
+    background-image:
+        linear-gradient(
+            rgba(16, 35, 77, 0.55),
+            rgba(16, 35, 77, 0.55)
+        ),
+        url("../images/self-portal-background.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border-radius: 15px;
+
+    text-align: center;
+}
+
+
+/* Welcome Message */
+.portal-welcome-text {
+    color: white;
+}
+
+.portal-welcome-text h1 {
+    font-size: clamp(26px, 4vw, 40px);
+    margin-bottom: 15px;
+
+    text-shadow: 0 3px 12px rgba(0, 0, 0, 0.25);
+}
+
+.portal-welcome-text p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+
+/* ==============================
+   8. Portal About Section
+============================== */
+
+.portal-about {
+    max-width: 950px;
+
+    margin: 35px auto 0;
+    padding: 25px;
+
+    text-align: center;
+}
+
+.portal-about h3 {
+    margin-bottom: 15px;
+
+    color: var(--vaura-dark);
+    font-size: 26px;
+}
+
+.portal-about p {
+    margin-bottom: 12px;
+
+    color: #52617c;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* ==============================
+   9. Portal View Selection
+============================== */
+
+.portal-view-section {
+    margin-top: 35px;
+}
+
+.portal-view-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 25px;
+
+    max-width: 950px;
+    margin: 30px auto;
+}
+
+
+/* ==============================
+   10. View Cards
+============================== */
+
+.portal-view-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 35px 20px;
+
+    background-color: white;
+
+    border: 1px solid var(--vaura-border);
+    border-radius: 15px;
+
+    color: var(--vaura-dark);
+    text-align: center;
+
+    cursor: default;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+/* Card Hover Effect */
+.portal-view-card:hover {
+    border-color: var(--vaura-purple);
+
+    box-shadow: 0 5px 20px rgba(3, 80, 249, 0.12);
+
+    transform: translateY(-5px);
+}
+
+
+/* View Icon */
+.portal-view-icon {
+    font-size: 65px;
+    margin-bottom: 20px;
+}
+
+
+/* View Heading */
+.portal-view-card h3 {
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+
+/* View Description */
+.portal-view-card p {
+    color: #52617c;
+
+    font-size: 15px;
+    line-height: 1.7;
+
+    margin-bottom: 25px;
+}
+
+
+/* ==============================
+   11. Explore Guide Buttons
+============================== */
+
+.portal-view-button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    align-self: center;
+
+    position: relative;
+
+    width: fit-content;
+    max-width: 100%;
+
+    margin-top: auto;
+    padding: 13px 22px;
+
+    background: var(--vaura-gradient);
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    text-align: center;
+
+    cursor: pointer;
+
+    transition:
+        box-shadow 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+/* Button Hover Effect */
+.portal-view-button:hover {
+    color: white;
+
+    box-shadow: 0 5px 15px rgba(3, 80, 249, 0.25);
+
+    transform: translateY(-3px);
+}
+
+
+/* Button Click Effect */
+.portal-view-button:active {
+    transform: scale(0.97);
+}
+
+
+/* Keyboard Focus */
+.portal-view-button:focus-visible {
+    outline: 2px solid var(--vaura-blue);
+    outline-offset: 4px;
+}
+
+
+/* ==============================
+   12. Existing Module Cards
+============================== */
+
+.portal-explore-modules {
+    margin-top: 40px;
+}
+
+.portal-explore-modules .module-card {
+    background-color: white;
+}
+
+
+/* Module Search */
+.portal-module-search {
+    background-color: white;
+}
+
+.portal-module-search:focus-within {
+    border-color: var(--vaura-blue);
+}
+
+
+/* Hidden Module Cards and Sections */
+.portal-explore-modules[hidden],
+.portal-explore-modules .module-card[hidden],
+#no-module-results[hidden] {
+    display: none;
+}
+
+
+/* No Search Results */
+#no-module-results {
+    margin-top: 25px;
+
+    text-align: center;
+    color: #52617c;
+}
+
+
+/* ==============================
+   13. Tablet View
+============================== */
+
+@media (min-width: 769px) and (max-width: 1024px) {
+
+    .portal-explore-modules .module-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* ==============================
+   14. Mobile View
+============================== */
+
+@media (max-width: 768px) {
+
+    /* Main Layout */
+    .self-portal-container {
+        grid-template-columns: 1fr;
+
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .self-portal-header h1 {
+        font-size: 25px;
+    }
+
+    .self-portal-content {
+        padding: 16px;
+    }
+
+
+    /* Mobile Sidebar */
+    .mobile-menu-button {
+        display: block;
+
+        width: 100%;
+        padding: 12px;
+
+        background-color: var(--vaura-light);
+        color: var(--vaura-dark);
+
+        border: 1px solid var(--vaura-border);
+        border-radius: 8px;
+
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+    .self-portal-menu {
+        display: none;
+        margin-top: 12px;
+    }
+
+    .self-portal-menu.show {
+        display: flex;
+    }
+
+
+    /* Module About and Overview */
+    .self-portal-content .employee-overview-section {
+        padding: 15px;
+    }
+
+    .self-portal-content .module-intro {
+        padding: 15px;
+    }
+
+
+    /* Welcome Page */
+    .portal-welcome-main {
+        padding: 15px;
+    }
+
+    .portal-welcome-hero {
+        min-height: 240px;
+        padding: 20px;
+
+        border-radius: 12px;
+    }
+
+    .portal-welcome-text p {
+        font-size: 15px;
+    }
+
+
+    /* Portal About Section */
+    .portal-about {
+        padding: 15px;
+        margin-top: 20px;
+    }
+
+    .portal-about h3 {
+        font-size: 22px;
+    }
+
+    .portal-about p {
+        font-size: 15px;
+    }
+
+
+    /* View Selection Cards */
+    .portal-view-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .portal-view-card {
+        padding: 25px 15px;
+    }
+
+    .portal-view-icon {
+        font-size: 50px;
+    }
+
+    .portal-view-card h3 {
+        font-size: 22px;
+    }
+
+
+    /* Existing Module Cards */
+    .portal-explore-modules {
+        margin-top: 30px;
+    }
+
+    .portal-explore-modules .module-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .portal-explore-modules .module-card {
+        min-height: 70px;
+        padding: 14px;
+        gap: 12px;
+    }
+
+}
+
+
+/* ==============================
+   15. Reduced Motion Accessibility
+============================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .self-portal-content {
+        animation: none;
+    }
+
+    .self-portal-page,
+    .portal-view-card,
+    .portal-view-button {
+        transition: none;
+    }
+
+    .portal-view-card:hover,
+    .portal-view-button:hover,
+    .portal-view-button:active {
+        transform: none;
+    }
+
+}
+
+/* ==============================
+   Back to Welcome Page
+============================== */
+
+.self-portal-header {
+    position: relative;
+}
+
+.portal-welcome-back {
+    position: absolute;
+
+    right: 4%;
+    top: 50%;
+
+    transform: translateY(-50%);
+}
+
+
+/* Mobile View */
+@media (max-width: 768px) {
+
+    .portal-welcome-back {
+        position: static;
+
+        transform: none;
+        margin-top: 15px;
+    }
+
+}
+
+/* ==============================
+   Sidebar Heading
+============================== */
+
+.self-portal-sidebar .sidebar-heading {
+    color: var(--vaura-dark);
+
+    font-size: 18px;
+    font-weight: 600;
+
+    margin-bottom: 10px;
+    padding-left: 4px;
+}
+
+
+/* ==============================
+   Independent Desktop Scrolling
+============================== */
+
+@media (min-width: 769px) {
+
+    .self-portal-page:not(.self-portal-welcome) {
+        height: 100vh;
+        height: 100dvh;
+
+        display: flex;
+        flex-direction: column;
+
+        overflow: hidden;
+    }
+
+    .self-portal-header {
+        flex-shrink: 0;
+    }
+
+    .self-portal-container {
+        flex: 1;
+        min-height: 0;
+    }
+
+
+    /* Sidebar Scroll */
+    .self-portal-sidebar {
+        display: flex;
+        flex-direction: column;
+
+        min-height: 0;
+        overflow: hidden;
+    }
+
+    .self-portal-menu {
+        flex: 1;
+        min-height: 0;
+
+        overflow-y: auto;
+        padding-right: 6px;
+    }
+
+    .self-portal-menu a {
+        flex-shrink: 0;
+    }
+
+
+    /* Main Content Scroll */
+    .self-portal-content {
+        min-height: 0;
+        overflow-y: auto;
+    }
+
+}
