@@ -159,9 +159,9 @@
 }
 
 
-/* Important Overview Notes */
 .employee-overview-section strong {
-    color: #000000;
+    color: #10236d;
+    font-weight: 700;
 }
 
 
@@ -730,6 +730,360 @@
     .self-portal-content {
         min-height: 0;
         overflow-y: auto;
+    }
+
+}
+
+/* ==============================
+   Nested Withdrawal Guide Steps
+============================== */
+
+.withdraw-sub-steps {
+    display: flex;
+    flex-direction: column;
+
+    gap: 12px;
+    margin-top: 20px;
+}
+
+
+/* Sub-Step Header */
+.withdraw-guide .withdraw-sub-step > summary {
+    background-color: white;
+    font-size: 15px;
+}
+
+
+/* Open Sub-Step */
+.withdraw-guide .withdraw-sub-step[open] > summary {
+    background-color: #f0f4ff;
+}
+
+
+/* Sub-Step Number */
+.withdraw-sub-step .step-number {
+    min-width: 36px;
+    height: 28px;
+
+    background-color: #e1e9fc;
+    color: var(--vaura-blue);
+
+    border-radius: 6px;
+
+    font-size: 13px;
+}
+
+
+/* Sub-Step Arrow */
+.withdraw-guide .withdraw-sub-step > summary::after {
+    transform: rotate(0deg);
+}
+
+.withdraw-guide .withdraw-sub-step[open] > summary::after {
+    transform: rotate(180deg);
+}
+
+
+/* Mobile View */
+@media (max-width: 768px) {
+
+    .withdraw-guide > .guide-step > .step-details {
+        padding: 12px;
+    }
+
+    .withdraw-guide .withdraw-sub-step > summary {
+        font-size: 14px;
+        gap: 8px;
+    }
+
+    .withdraw-sub-step > .step-details {
+        padding: 12px;
+    }
+
+}
+
+
+/* ==============================
+   Shared Expandable Module Sidebar
+============================== */
+
+.portal-sidebar-group {
+    flex-shrink: 0;
+    min-width: 0;
+}
+
+
+/* Main Module Heading */
+.portal-sidebar-row {
+    display: flex;
+    align-items: center;
+
+    border-radius: 8px;
+
+    transition: 0.2s ease;
+}
+
+.portal-sidebar-row:hover {
+    background-color: var(--vaura-light);
+}
+
+
+/* Selected Module */
+.portal-sidebar-group.is-active .portal-sidebar-row {
+    background: var(--vaura-gradient);
+}
+
+
+/* Main Module Link */
+.self-portal-menu .portal-sidebar-row > a {
+    flex: 1;
+
+    min-width: 0;
+
+    background: transparent;
+}
+
+.self-portal-menu
+.portal-sidebar-group.is-active
+.portal-sidebar-row > a {
+    background: transparent;
+    color: white;
+}
+
+
+/* ==============================
+   Expand / Collapse Button
+============================== */
+
+.portal-sidebar-toggle {
+    flex-shrink: 0;
+
+    padding: 10px 14px;
+
+    background: transparent;
+    color: var(--vaura-dark);
+
+    border: none;
+
+    font-size: 18px;
+
+    cursor: pointer;
+}
+
+.portal-sidebar-group.is-active
+.portal-sidebar-toggle {
+    color: white;
+}
+
+
+/* ==============================
+   Sidebar Guide Options
+============================== */
+
+.portal-sidebar-options {
+    display: flex;
+    flex-direction: column;
+
+    gap: 5px;
+
+    margin: 10px 0 10px 12px;
+    padding-left: 10px;
+
+    border-left: 2px solid var(--vaura-border);
+}
+
+
+/* Hide Collapsed Options */
+.portal-sidebar-options[hidden] {
+    display: none;
+}
+
+
+/* Individual Guide Link */
+.self-portal-menu .portal-sidebar-guide {
+    display: block;
+
+    padding: 10px 12px;
+
+    background-color: transparent;
+    color: #263858;
+
+    border-radius: 6px;
+
+    font-size: 13px;
+    line-height: 1.5;
+
+    text-align: left;
+    text-decoration: none;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+
+/* Guide Hover Effect */
+.self-portal-menu .portal-sidebar-guide:hover {
+    background-color: var(--vaura-light);
+    color: var(--vaura-purple);
+}
+
+
+/* Selected Guide */
+.self-portal-menu .portal-sidebar-guide.selected {
+    background-color: #e5edff;
+    color: var(--vaura-blue);
+
+    font-weight: 600;
+}
+
+
+/* ==============================
+   Mobile Responsiveness
+============================== */
+
+@media (max-width: 768px) {
+
+    .self-portal-menu .portal-sidebar-guide {
+        padding: 12px;
+        font-size: 14px;
+    }
+
+}
+
+/* ==============================
+   Notification Approval Note
+============================== */
+
+.notification-note {
+    margin: 20px 0;
+    padding: 15px;
+
+    background-color: #f5f8ff;
+    color: #52617c;
+
+    border-left: 3px solid var(--vaura-purple);
+    border-radius: 6px;
+
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.employee-overview-section .notification-note strong {
+    color: var(--vaura-purple);
+}
+
+/* ==============================
+   Self Portal Header Actions
+============================== */
+
+.self-portal-header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+
+    align-items: center;
+    column-gap: 20px;
+}
+
+.self-portal-header > h1,
+.self-portal-header > p {
+    grid-column: 1;
+}
+
+
+/* Header Buttons Container */
+.portal-header-actions {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+}
+
+
+/* View Selection */
+.portal-view-switcher {
+    display: flex;
+    align-items: center;
+
+    gap: 6px;
+}
+
+
+/* View Buttons */
+.portal-switch-button {
+    display: inline-flex;
+    align-items: center;
+
+    padding: 9px 12px;
+
+    background-color: var(--vaura-light);
+    color: var(--vaura-dark);
+
+    border: 1px solid var(--vaura-border);
+    border-radius: 6px;
+
+    font-family: inherit;
+    font-size: 13px;
+
+    white-space: nowrap;
+
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+
+/* Selected View */
+.portal-switch-button.active {
+    background: var(--vaura-gradient);
+    color: white;
+
+    border-color: transparent;
+    cursor: default;
+}
+
+
+/* Unavailable View */
+.portal-switch-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+
+/* Back Button Position */
+.portal-header-actions .portal-welcome-back {
+    position: static;
+
+    transform: none;
+    margin: 0;
+}
+
+
+/* ==============================
+   Responsive Header Buttons
+============================== */
+
+@media (max-width: 900px) {
+
+    .self-portal-header {
+        grid-template-columns: 1fr;
+    }
+
+    .portal-header-actions {
+        grid-column: 1;
+        grid-row: auto;
+
+        flex-wrap: wrap;
+
+        margin-top: 12px;
+        gap: 10px;
+    }
+
+    .portal-switch-button {
+        font-size: 12px;
+        padding: 8px 10px;
     }
 
 }

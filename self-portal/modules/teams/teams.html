@@ -11,6 +11,7 @@
     <link rel="stylesheet" href="../../../style.css">
     <link rel="stylesheet" href="../../../module-guide.css">
     <link rel="stylesheet" href="../../css/self-portal.css">
+    <link rel="stylesheet" href="teams.css">
 </head>
 
 <body class="self-portal-page">
@@ -130,51 +131,334 @@
 
             </section>
 
+            <!-- My Teams Overview -->
             <section class="employee-overview-section">
 
                 <h3>Overview</h3>
 
-                <h4>My Teams</h4>
-
                 <p>
-                    Employees can view their current and past
-                    team assignments, team members, designations,
-                    assignment types, and approval order.
+                    Select your role to explore the relevant interface
+                    and its available features.
                 </p>
 
-                <h4>Teams You Lead</h4>
 
-                <p>
-                    Employees with the relevant leadership permissions
-                    can access the Team Lead Panel.
-                </p>
+                <!-- Employee Role Selection -->
+                <div class="team-role-options">
 
-                <p>
-                    The panel contains Members, Attendance,
-                    Leave Requests, WFH Requests, and Reimbursements.
-                </p>
+                    <button
+                        type="button"
+                        class="team-role-button active"
+                        data-team-role="employee"
+                        aria-pressed="true"
+                    >
+                        <span class="team-role-icon">👤</span>
 
-                <p>
-                    Team leaders can review team information
-                    and perform approval actions where permitted.
-                </p>
+                        <strong>Employee</strong>
 
-                <p>
-                    <strong>
-                        Note: The Teams You Lead section and its
-                        available actions depend on the employee's
-                        assigned permissions.
-                    </strong>
-                </p>
+                        <span>
+                            Employees without team leadership permissions.
+                        </span>
+
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="team-role-button"
+                        data-team-role="leader"
+                        aria-pressed="false"
+                    >
+                        <span class="team-role-icon">👥</span>
+
+                        <strong>Team Leader</strong>
+
+                        <span>
+                            Employees with team leadership permissions.
+                        </span>
+
+                    </button>
+
+                </div>
+
+
+                <!-- Employee Overview -->
+                <div class="team-role-content" id="team-employee">
+
+                    <h4>Employee Overview</h4>
+
+                    <p>
+                        Employees can view their current and past
+                        team assignments, team members, designations,
+                        assignment types, statuses, and approval order.
+                    </p>
+
+                    <div class="team-access-note">
+
+                        <strong>Note:</strong>
+
+                        The Teams You Lead section is not available
+                        to employees without team leadership permissions.
+
+                    </div>
+
+                    <img
+                        src="../../images/teams/teams-overview-01.png"
+                        alt="Employee My Team overview"
+                    >
+
+
+                </div>
+
+
+                <!-- Team Leader Overview -->
+                <div class="team-role-content" id="team-leader" hidden>
+
+                    <h4>Team Leader Overview</h4>
+
+                    <p>
+                        Employees with relevant leadership permissions
+                        can access the <strong>Teams You Lead</strong>
+                        section to monitor team activities and manage
+                        employee requests.
+                    </p>
+
+                    <img
+                        src="../../images/teams/teams-lead-overview-01.png"
+                        alt="Teams You Lead interface and available tabs"
+                    >
+
+
+                    <h4>Explore Available Tabs</h4>
+
+                    <p>
+                        Select a tab below to learn about its functionality.
+                    </p>
+
+
+                    <!-- Team Leader Tabs -->
+                    <div class="team-tabs">
+
+                        <button
+                            type="button"
+                            class="team-tab active"
+                            data-team-tab="members"
+                            aria-pressed="true"
+                        >
+                            Members
+                        </button>
+
+                        <button
+                            type="button"
+                            class="team-tab"
+                            data-team-tab="attendance"
+                            aria-pressed="false"
+                        >
+                            Attendance
+                        </button>
+
+                        <button
+                            type="button"
+                            class="team-tab"
+                            data-team-tab="leaves"
+                            aria-pressed="false"
+                        >
+                            Leave Requests
+                        </button>
+
+                        <button
+                            type="button"
+                            class="team-tab"
+                            data-team-tab="wfh"
+                            aria-pressed="false"
+                        >
+                            WFH Requests
+                        </button>
+
+                        <button
+                            type="button"
+                            class="team-tab"
+                            data-team-tab="reimbursements"
+                            aria-pressed="false"
+                        >
+                            Reimbursements
+                        </button>
+
+                    </div>
+
+
+                    <!-- Members Tab -->
+                    <div class="team-tab-content" id="team-tab-members">
+
+                        <h4>Members</h4>
+
+                        <p>
+                            The Members tab allows team leaders to view
+                            information about the employees assigned
+                            to their selected team.
+                        </p>
+
+                        <img
+                            src="../../images/teams/teams-lead-members.png"
+                            alt="Team Leader Members tab"
+                        >
+
+                    </div>
+
+
+                    <!-- Attendance Tab -->
+                    <div
+                        class="team-tab-content"
+                        id="team-tab-attendance"
+                        hidden
+                    >
+
+                        <h4>Attendance</h4>
+
+                        <p>
+                            The Attendance tab allows team leaders
+                            to view and monitor the attendance records
+                            of their team members.
+                        </p>
+
+                        <p>
+                            The <strong>Summary Cards</strong> provide
+                            a quick overview of team attendance information.
+                        </p>
+
+                        <img
+                            src="../../images/teams/teams-lead-attendance.png"
+                            alt="Team attendance records and summary cards"
+                        >
+
+                    </div>
+
+
+                    <!-- Leave Requests Tab -->
+                    <div
+                        class="team-tab-content"
+                        id="team-tab-leaves"
+                        hidden
+                    >
+
+                        <h4>Leave Requests</h4>
+
+                        <p>
+                            The Leave Requests tab displays leave
+                            requests submitted by team members.
+                        </p>
+
+                        <p>
+                            Team leaders can review the requests and
+                            click <strong>Approve</strong> or
+                            <strong>Reject</strong> to take the relevant
+                            action, according to their permissions.
+                        </p>
+
+                        <p>
+                            The search bar and filters help locate
+                            specific employee leave requests.
+                        </p>
+
+                        <p>
+                            The <strong>Summary Cards</strong> provide
+                            an overview of team leave requests.
+                        </p>
+
+                        <img
+                            src="../../images/teams/teams-lead-leaves.png"
+                            alt="Team leave requests and approval options"
+                        >
+
+                    </div>
+
+
+                    <!-- WFH Requests Tab -->
+                    <div
+                        class="team-tab-content"
+                        id="team-tab-wfh"
+                        hidden
+                    >
+
+                        <h4>WFH Requests</h4>
+
+                        <p>
+                            The WFH Requests tab displays Work From Home
+                            requests submitted by team members.
+                        </p>
+
+                        <p>
+                            Team leaders can review the requests and
+                            click <strong>Approve</strong> or
+                            <strong>Reject</strong> to take the relevant
+                            action, according to their permissions.
+                        </p>
+
+                        <p>
+                            The search bar and filters help locate
+                            specific employee WFH requests.
+                        </p>
+
+                        <p>
+                            The <strong>Summary Cards</strong> display
+                            an overview of team WFH requests.
+                        </p>
+
+                        <img
+                            src="../../images/teams/teams-lead-wfh.png"
+                            alt="Team WFH requests and approval options"
+                        >
+
+                    </div>
+
+
+                    <!-- Reimbursements Tab -->
+                    <div
+                        class="team-tab-content"
+                        id="team-tab-reimbursements"
+                        hidden
+                    >
+
+                        <h4>Reimbursements</h4>
+
+                        <p>
+                            The Reimbursements tab displays reimbursement
+                            requests submitted by team members.
+                        </p>
+
+                        <p>
+                            Team leaders can review the submitted claims
+                            and click <strong>Approve</strong> or
+                            <strong>Reject</strong> to take the relevant
+                            action, according to their permissions.
+                        </p>
+
+                        <p>
+                            The search bar and filters help locate
+                            specific employee reimbursement requests.
+                        </p>
+
+                        <p>
+                            The <strong>Summary Cards</strong> provide
+                            an overview of team reimbursement requests.
+                        </p>
+
+                        <img
+                            src="../../images/teams/teams-lead-reimbursements.png"
+                            alt="Team reimbursement requests and approval options"
+                        >
+
+                    </div>
+
+                </div>
 
             </section>
-
         </main>
     </div>
 
 
     <!-- JavaScript -->
     <script src="../../js/self-portal.js"></script>
+    <script src="teams.js"></script>
     <script src="../../../page-navigation.js"></script>
 
 </body>

@@ -83,13 +83,61 @@
 
             <nav class="employee-menu">
 
-                <a
-                    href="#"
-                    class="active"
-                    data-module="directory"
-                >
-                    Directory
-                </a>
+               <!-- Directory Sidebar Group -->
+                <div class="employee-directory-group">
+
+                    <div class="employee-directory-row">
+
+                        <a href="#" class="active" data-module="directory">
+                            Directory
+                        </a>
+
+                        <button
+                            type="button"
+                            class="employee-directory-toggle"
+                            aria-label="Toggle Directory guides"
+                            aria-expanded="true"
+                            aria-controls="employee-directory-options"
+                        >
+                            ⌃
+                        </button>
+
+                    </div>
+
+
+                    <!-- Directory Guide Options -->
+                    <div
+                        class="employee-directory-options"
+                        id="employee-directory-options"
+                    >
+
+                        <button
+                            type="button"
+                            class="employee-sidebar-guide selected"
+                            data-sidebar-guide="overview"
+                        >
+                            Overview
+                        </button>
+
+                        <button
+                            type="button"
+                            class="employee-sidebar-guide"
+                            data-sidebar-guide="add-employee"
+                        >
+                            How to Add a New Employee
+                        </button>
+
+                        <button
+                            type="button"
+                            class="employee-sidebar-guide"
+                            data-sidebar-guide="manage-employee"
+                        >
+                            Manage an Existing Employee
+                        </button>
+
+                    </div>
+
+                </div>
 
 
                 <a

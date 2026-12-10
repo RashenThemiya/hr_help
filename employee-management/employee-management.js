@@ -1,35 +1,65 @@
 // ==============================
-// Employee Management Elements
+// 1. Employee Management Elements
 // ==============================
-const menuLinks = document.querySelectorAll(".employee-menu a");
-const contentArea = document.querySelector(".employee-content");
+
+const menuLinks = document.querySelectorAll(
+    ".employee-menu a[data-module]"
+);
+
+const contentArea = document.querySelector(
+    ".employee-content"
+);
+
+const directoryLink = document.querySelector(
+    '.employee-menu a[data-module="directory"]'
+);
+
+const directoryToggle = document.querySelector(
+    ".employee-directory-toggle"
+);
+
+const directoryOptions = document.querySelector(
+    ".employee-directory-options"
+);
+
+const employeeSidebarGuides = document.querySelectorAll(
+    ".employee-sidebar-guide"
+);
+
+let currentEmployeeGuide = "";
+let employeeNavigationTimer;
 
 
 // ==============================
-// Show Main Content
+// 2. Show Main Content
 // ==============================
+
 function showContent(moduleName) {
 
     if (moduleName === "directory") {
 
         contentArea.innerHTML = `
-           <div class="module-main-heading">
+            <div class="module-main-heading">
 
                 <h2>Directory</h2>
 
-                <a href="/index.html#modules" class="module-home-back">
+                <a href="/index.html#modules"
+                   class="module-home-back">
                     ← Back to Home
                 </a>
 
             </div>
 
+
+            <!-- About Directory -->
             <section class="module-intro">
 
                 <h3>About the Directory Section</h3>
 
                 <p>
                     The Directory section allows users to view,
-                    search, filter, and manage employee information in VAura.
+                    search, filter, and manage employee information
+                    in VAura.
                 </p>
 
             </section>
@@ -86,29 +116,9 @@ function showContent(moduleName) {
                 >
 
             </section>
-
-
-            <!-- What Can You Do Here -->
-            <section class="module-actions">
-
-                <h3>What can you do here?</h3>
-
-                <ul>
-
-                    <li>
-                        <button
-                            class="guide-link"
-                            data-guide="add-employee"
-                        >
-                            How to Add a New Employee
-                        </button>
-                    </li>
-
-                </ul>
-
-            </section>
         `;
 
+        highlightEmployeeSidebar("overview");
 
     } else if (moduleName === "teams") {
 
@@ -127,14 +137,28 @@ function showContent(moduleName) {
             </section>
         `;
 
+        highlightEmployeeSidebar("");
+
+        menuLinks.forEach(function(link) {
+
+            link.classList.toggle(
+                "active",
+                link.dataset.module === "teams"
+            );
+
+        });
+
     }
+
+    contentArea.scrollTop = 0;
 
 }
 
 
 // ==============================
-// Add New Employee Guide
+// 3. Add New Employee Guide
 // ==============================
+
 function showAddEmployeeGuide() {
 
     contentArea.innerHTML = `
@@ -145,11 +169,11 @@ function showAddEmployeeGuide() {
                 <h2>How to Add a New Employee</h2>
 
                 <p>
-                    Follow these steps to add a new employee in VAura.
+                    Follow these steps to add a new employee
+                    in VAura.
                 </p>
 
             </div>
-
 
             <button
                 class="back-button"
@@ -163,7 +187,6 @@ function showAddEmployeeGuide() {
 
         <section class="guide-content">
 
-
             <!-- Step 1 -->
             <details class="guide-step">
 
@@ -176,8 +199,9 @@ function showAddEmployeeGuide() {
 
                     <p>
                         In Employee Management, select Employees.
-                        On the Employees page, click the Add Employee
-                        button to open the form for adding a new employee.
+                        On the Employees page, click the
+                        <strong>Add Employee</strong> button to open
+                        the form for adding a new employee.
                     </p>
 
                     <img
@@ -220,7 +244,8 @@ function showAddEmployeeGuide() {
 
                     <p>
                         If you want to leave the form,
-                        click the Back button in the top-right corner.
+                        click the <strong>Back</strong> button
+                        in the top-right corner.
                     </p>
 
                     <img
@@ -262,7 +287,8 @@ function showAddEmployeeGuide() {
 
                     <p>
                         You can upload an existing photo
-                        or take a new photo using the available buttons.
+                        or take a new photo using the
+                        available buttons.
                     </p>
 
                     <img
@@ -298,17 +324,20 @@ function showAddEmployeeGuide() {
                 <div class="step-details">
 
                     <p>
-                        Scroll down and complete the Name Details section.
+                        Scroll down and complete the
+                        <strong>Name Details</strong> section.
                     </p>
 
                     <p>
-                        Some fields are required and cannot be left blank.
-                        Required fields are marked with an asterisk (*).
+                        Some fields are required and cannot
+                        be left blank. Required fields are
+                        marked with an asterisk (*).
                     </p>
 
                     <p>
-                        This marking is used throughout the entire form,
-                        so remember to complete all required fields.
+                        This marking is used throughout the
+                        entire form, so remember to complete
+                        all required fields.
                     </p>
 
                     <img
@@ -349,7 +378,8 @@ function showAddEmployeeGuide() {
 
                     <p>
                         After entering the required information,
-                        click the Continue button to move to the next step.
+                        click the <strong>Continue</strong> button
+                        to move to the next step.
                     </p>
 
                     <img
@@ -392,12 +422,14 @@ function showAddEmployeeGuide() {
                     <p>
                         Search for a location and select it.
                         The map, latitude, and longitude fields
-                        will update automatically based on the selected location.
+                        will update automatically based on the
+                        selected location.
                     </p>
 
                     <p>
                         You can also select whether the employee
-                        is a resident at that location by choosing Yes or No.
+                        is a resident at that location by choosing
+                        Yes or No.
                     </p>
 
                     <img
@@ -474,9 +506,10 @@ function showAddEmployeeGuide() {
                     </p>
 
                     <p>
-                        Then click the Continue button to move forward.
-                        If you want to return to the previous step,
-                        click the Back button.
+                        Then click the <strong>Continue</strong>
+                        button to move forward. If you want to
+                        return to the previous step, click the
+                        <strong>Back</strong> button.
                     </p>
 
                     <img
@@ -523,8 +556,8 @@ function showAddEmployeeGuide() {
 
                     <p>
                         Each role and classification field provides
-                        different available options.
-                        Select the appropriate option for each classification.
+                        different available options. Select the
+                        appropriate option for each classification.
                     </p>
 
                     <img
@@ -565,12 +598,13 @@ function showAddEmployeeGuide() {
 
                     <p>
                         Since this is a newly added employee,
-                        keep the Resignation Date field blank.
+                        keep the <strong>Resignation Date</strong>
+                        field blank.
                     </p>
 
                     <p>
                         After completing the date information,
-                        click the Continue button.
+                        click the <strong>Continue</strong> button.
                     </p>
 
                     <img
@@ -610,8 +644,9 @@ function showAddEmployeeGuide() {
                     </p>
 
                     <p>
-                        Select a Document Type from the available options
-                        and enter the required document information.
+                        Select a <strong>Document Type</strong>
+                        from the available options and enter
+                        the required document information.
                     </p>
 
                     <p>
@@ -653,12 +688,13 @@ function showAddEmployeeGuide() {
 
                     <p>
                         Enter a suitable description
-                        in the Remarks field.
+                        in the <strong>Remarks</strong> field.
                     </p>
 
                     <p>
-                        You can upload an existing image of the document
-                        or take a new photo using the available buttons.
+                        You can upload an existing image of
+                        the document or take a new photo
+                        using the available buttons.
                     </p>
 
                     <img
@@ -694,8 +730,8 @@ function showAddEmployeeGuide() {
                 <div class="step-details">
 
                     <p>
-                        Scroll further down the form
-                        to view a short summary of the employee information
+                        Scroll further down the form to view
+                        a short summary of the employee information
                         that has been entered.
                     </p>
 
@@ -737,14 +773,14 @@ function showAddEmployeeGuide() {
                     </p>
 
                     <p>
-                        Before clicking it,
-                        check that the employee creation requirements
-                        show 100% complete.
+                        Before clicking it, check that the
+                        employee creation requirements show
+                        <strong>100% complete</strong>.
                     </p>
 
                     <p>
                         Once everything is complete,
-                        click the Submit button.
+                        click the <strong>Submit</strong> button.
                     </p>
 
                     <img
@@ -780,14 +816,15 @@ function showAddEmployeeGuide() {
                 <div class="step-details">
 
                     <p>
-                        After submission,
-                        the new employee will be added successfully
-                        to the employee list.
+                        After submission, the new employee
+                        will be added successfully to the
+                        employee list.
                     </p>
 
                     <p>
                         You can also see the updated employee
-                        summary cards at the top of the Employees page.
+                        summary cards at the top of the
+                        Employees page.
                     </p>
 
                     <img
@@ -812,116 +849,55 @@ function showAddEmployeeGuide() {
             </details>
 
 
-            <!-- Step 16 -->
-            <details class="guide-step">
-
-                <summary>
-                    <span class="step-number">16</span>
-                    <span>View and Manage the Employee</span>
-                </summary>
-
-                <div class="step-details">
-
-                    <p>
-                        Click an employee from the employee list
-                        to open the employee details page.
-                    </p>
-
-                    <p>
-                        From this page,
-                        you can view all information related to the employee.
-                    </p>
-
-                    <p>
-                        You can also use the available action buttons
-                        to Edit, Delete, or Deactivate the employee.
-                    </p>
-
-                    <img
-                        src="../image3/add-employee-16.png"
-                        alt="View and manage employee details"
-                    >
-
-                    <div class="step-navigation">
-
-                        <button class="step-nav-button prev-step">
-                            ← Back
-                        </button>
-
-                    </div>
-
-                </div>
-
-            </details>
-
-
-            <!-- After Employee Creation -->
-            <section class="after-employee-section">
-
-                <h3>After Adding an Employee</h3>
-
-                <p>
-                    The guides below explain how to manage,
-                    update, and assign additional information
-                    after an employee has been created.
-                </p>
-
-                <p>
-                    If you want to learn how to edit employee details
-                    or assign additional information,
-                    continue with this guide.
-                </p>
-
-                <a
-                    href="employee-details.html?from=add-employee"
-                    class="guide-link employee-manage-link"
-                >
-                    Manage an Existing Employee
-                </a>
-
-            </section>
-
 
         </section>
     `;
+
+    highlightEmployeeSidebar("add-employee");
+
+    contentArea.scrollTop = 0;
 
 }
 
 
 // ==============================
-// Sidebar Navigation
+// 4. Content Transition
 // ==============================
+
+function changeEmployeeContent(renderContent) {
+
+    clearTimeout(employeeNavigationTimer);
+
+    contentArea.classList.add("page-change");
+
+    employeeNavigationTimer = setTimeout(function() {
+
+        renderContent();
+
+        contentArea.classList.remove("page-change");
+
+    }, 200);
+
+}
+
+
+// ==============================
+// 5. Main Sidebar Navigation
+// ==============================
+
 menuLinks.forEach(function(link) {
 
     link.addEventListener("click", function(event) {
 
         event.preventDefault();
 
-
-        // Remove active class
-        menuLinks.forEach(function(item) {
-            item.classList.remove("active");
-        });
-
-
-        // Add active class
-        link.classList.add("active");
-
-
         const moduleName = link.dataset.module;
 
-
-        // Start animation
-        contentArea.classList.add("page-change");
-
-
-        setTimeout(function() {
+        changeEmployeeContent(function() {
 
             showContent(moduleName);
 
-            contentArea.classList.remove("page-change");
-
-        }, 200);
+        });
 
     });
 
@@ -929,182 +905,273 @@ menuLinks.forEach(function(link) {
 
 
 // ==============================
-// Guide Navigation
+// 6. Expand / Collapse Directory
 // ==============================
-contentArea.addEventListener("click", function(event) {
 
-    // --------------------------------
-    // Next Step
-    // --------------------------------
-    const nextButton = event.target.closest(".next-step");
+function setDirectoryExpanded(isOpen) {
 
-    if (nextButton) {
+    if (!directoryOptions || !directoryToggle) return;
 
-        const currentStep = nextButton.closest(".guide-step");
+    directoryOptions.hidden = !isOpen;
 
-        const allSteps = Array.from(
-            contentArea.querySelectorAll(".guide-step")
-        );
+    directoryToggle.textContent = isOpen ? "⌃" : "⌄";
 
-        const currentIndex = allSteps.indexOf(currentStep);
+    directoryToggle.setAttribute(
+        "aria-expanded",
+        String(isOpen)
+    );
 
-
-        if (currentIndex < allSteps.length - 1) {
-
-            currentStep.removeAttribute("open");
-
-            allSteps[currentIndex + 1].setAttribute("open", "");
-
-            allSteps[currentIndex + 1].scrollIntoView({
-                behavior: "smooth",
-                block: "start"
-            });
-
-        }
-
-        return;
-    }
+}
 
 
-    // --------------------------------
-    // Previous Step
-    // --------------------------------
-    const prevButton = event.target.closest(".prev-step");
+if (directoryToggle && directoryOptions) {
 
-    if (prevButton) {
+    directoryToggle.addEventListener("click", function() {
 
-        const currentStep = prevButton.closest(".guide-step");
+        setDirectoryExpanded(directoryOptions.hidden);
 
-        const allSteps = Array.from(
-            contentArea.querySelectorAll(".guide-step")
-        );
-
-        const currentIndex = allSteps.indexOf(currentStep);
-
-
-        if (currentIndex > 0) {
-
-            currentStep.removeAttribute("open");
-
-            allSteps[currentIndex - 1].setAttribute("open", "");
-
-            allSteps[currentIndex - 1].scrollIntoView({
-                behavior: "smooth",
-                block: "start"
-            });
-
-        }
-
-        return;
-    }
-
-
-    // --------------------------------
-    // Main Guide Navigation
-    // --------------------------------
-    const guideButton = event.target.closest("[data-guide]");
-
-    if (!guideButton) return;
-
-
-    const guideName = guideButton.dataset.guide;
-
-
-    contentArea.classList.add("page-change");
-
-
-    setTimeout(function() {
-
-        if (guideName === "add-employee") {
-
-            showAddEmployeeGuide();
-
-        } else if (guideName === "back-to-employees") {
-
-            showContent("employees");
-
-        }
-
-
-        contentArea.classList.remove("page-change");
-
-    }, 200);
-
-});
-
-
-// ==============================
-// Default Page / Return Navigation
-// ==============================
-const employeePageParams = new URLSearchParams(
-    window.location.search
-);
-
-const requestedGuide = employeePageParams.get(
-    "guide"
-);
-
-const returnLocation = employeePageParams.get(
-    "returnTo"
-);
-
-
-if (requestedGuide === "add-employee") {
-
-    // Open the Add Employee guide
-    showAddEmployeeGuide();
-
-
-    // Return to the After Adding an Employee section
-    if (returnLocation === "after-employee") {
-
-        requestAnimationFrame(function() {
-
-            const afterEmployeeSection =
-                contentArea.querySelector(
-                    ".after-employee-section"
-                );
-
-            if (afterEmployeeSection) {
-
-                afterEmployeeSection.scrollIntoView({
-                    behavior: "auto",
-                    block: "center"
-                });
-
-            }
-
-        });
-
-    }
-
-} else {
-
-    // Normal Employee Management page
-    showContent("directory");
+    });
 
 }
 
 
 // ==============================
-// Open Employee Details Page
+// 7. Highlight Selected Guide
 // ==============================
-document.addEventListener("click", function(event) {
 
-    const manageLink = event.target.closest(
-        ".employee-manage-link"
-    );
+function highlightEmployeeSidebar(guideName) {
 
-    if (!manageLink) return;
+    currentEmployeeGuide = guideName;
 
-    event.preventDefault();
+    employeeSidebarGuides.forEach(function(button) {
 
-    const nextPage = manageLink.href;
+        const isSelected =
+            button.dataset.sidebarGuide === guideName;
+
+        button.classList.toggle("selected", isSelected);
+
+        if (isSelected) {
+
+            button.setAttribute("aria-current", "true");
+
+        } else {
+
+            button.removeAttribute("aria-current");
+
+        }
+
+    });
+
+
+    // Highlight the Directory module
+    if (guideName !== "") {
+
+        menuLinks.forEach(function(link) {
+
+            link.classList.remove("active");
+
+        });
+
+        if (directoryLink) {
+
+            directoryLink.classList.add("active");
+
+        }
+
+        setDirectoryExpanded(true);
+
+    }
+
+}
+
+
+// ==============================
+// 8. Sidebar Guide Navigation
+// ==============================
+
+employeeSidebarGuides.forEach(function(button) {
+
+    button.addEventListener("click", function() {
+
+        const guideName = button.dataset.sidebarGuide;
+
+        if (guideName === "overview") {
+
+            changeEmployeeContent(function() {
+
+                showContent("directory");
+
+            });
+
+        } else if (guideName === "add-employee") {
+
+            changeEmployeeContent(function() {
+
+                showAddEmployeeGuide();
+
+            });
+
+        } else if (guideName === "manage-employee") {
+
+            openEmployeeDetails();
+
+        }
+
+    });
+
+});
+
+
+// ==============================
+// 9. Open Employee Details Page
+// ==============================
+
+function openEmployeeDetails() {
+
+    clearTimeout(employeeNavigationTimer);
+
+    let nextPage = "employee-details.html";
+
+    // Preserve return navigation from the Add Employee guide
+    if (currentEmployeeGuide === "add-employee") {
+
+        nextPage += "?from=add-employee";
+
+    }
 
     document.body.classList.add("page-exit");
 
     setTimeout(function() {
+
         window.location.href = nextPage;
+
     }, 250);
 
+}
+
+
+// ==============================
+// 10. Step Back / Next Navigation
+// ==============================
+
+function navigateEmployeeStep(stepButton) {
+
+    const currentStep = stepButton.closest(".guide-step");
+
+    if (!currentStep) return;
+
+    const allSteps = Array.from(
+        currentStep.parentElement.children
+    ).filter(function(step) {
+
+        return step.classList.contains("guide-step");
+
+    });
+
+    const currentIndex = allSteps.indexOf(currentStep);
+
+    let targetStep;
+
+
+    // Next Step
+    if (stepButton.classList.contains("next-step")) {
+
+        targetStep = allSteps[currentIndex + 1];
+
+    }
+
+
+    // Previous Step
+    if (stepButton.classList.contains("prev-step")) {
+
+        targetStep = allSteps[currentIndex - 1];
+
+    }
+
+
+    // Open the selected step
+    if (targetStep) {
+
+        currentStep.removeAttribute("open");
+
+        targetStep.setAttribute("open", "");
+
+        targetStep.scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+        });
+
+    }
+
+}
+
+
+// ==============================
+// 11. Main Guide Navigation
+// ==============================
+
+contentArea.addEventListener("click", function(event) {
+
+    // Step Back / Next Buttons
+    const stepButton = event.target.closest(
+        ".next-step, .prev-step"
+    );
+
+    if (stepButton) {
+
+        event.preventDefault();
+
+        navigateEmployeeStep(stepButton);
+
+        return;
+
+    }
+
+
+    // Main Guide Buttons
+    const guideButton = event.target.closest("[data-guide]");
+
+    if (!guideButton) return;
+
+    const guideName = guideButton.dataset.guide;
+
+    if (guideName === "add-employee") {
+
+        changeEmployeeContent(function() {
+
+            showAddEmployeeGuide();
+
+        });
+
+    } else if (guideName === "back-to-employees") {
+
+        changeEmployeeContent(function() {
+
+            showContent("directory");
+
+        });
+
+    }
+
 });
+
+
+// ==============================
+// 12. Default / Return Navigation
+// ==============================
+
+const employeePageParams = new URLSearchParams(
+    window.location.search
+);
+
+const requestedGuide = employeePageParams.get("guide");
+
+if (requestedGuide === "add-employee") {
+
+    showAddEmployeeGuide();
+
+} else {
+
+    showContent("directory");
+
+}

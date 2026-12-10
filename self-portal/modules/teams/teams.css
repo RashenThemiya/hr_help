@@ -1,0 +1,239 @@
+/* ==============================
+   1. Employee Role Selection
+============================== */
+
+.team-role-options {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 15px;
+    margin: 20px 0;
+}
+
+
+/* Role Selection Button */
+.team-role-button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 5px;
+    padding: 8px 6px;
+
+    background-color: var(--vaura-light);
+    color: var(--vaura-dark);
+
+    border: 1px solid var(--vaura-border);
+    border-radius: 10px;
+
+    font-family: inherit;
+    text-align: center;
+
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+
+/* Role Icon */
+.team-role-icon {
+    font-size: 18px;
+}
+
+
+/* Role Heading */
+.team-role-button strong {
+    font-size: 17px;
+    color: inherit;
+}
+
+.team-role-options .team-role-button strong {
+    color: inherit;
+}
+
+
+/* Role Description */
+.team-role-button span:last-child {
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+
+/* Role Hover Effect */
+.team-role-button:hover {
+    border-color: var(--vaura-purple);
+
+    box-shadow: 0 4px 12px rgba(3, 80, 249, 0.12);
+
+    transform: translateY(-3px);
+}
+
+
+/* Selected Role */
+.team-role-button.active {
+    background: var(--vaura-gradient);
+    color: white;
+
+    border-color: transparent;
+}
+
+
+/* ==============================
+   2. Role Overview Content
+============================== */
+
+.team-role-content {
+    margin-top: 20px;
+    padding-top: 10px;
+
+    border-top: 1px solid var(--vaura-border);
+}
+
+
+/* Access Information Note */
+.team-access-note {
+    margin-top: 20px;
+    padding: 15px;
+
+    background-color: #f5f8ff;
+    color: #52617c;
+
+    border-left: 3px solid var(--vaura-purple);
+    border-radius: 6px;
+
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* ==============================
+   3. Team Leader Tabs
+============================== */
+
+.team-tabs {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 6px;
+
+    margin-top: 15px;
+    padding: 6px;
+
+    background-color: #eaf0fa;
+
+    border-radius: 10px;
+}
+
+
+/* Individual Tab */
+.team-tab {
+    flex: 1 1 auto;
+
+    padding: 12px 10px;
+
+    background-color: transparent;
+    color: #52617c;
+
+    border: none;
+    border-radius: 7px;
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+
+/* Tab Hover Effect */
+.team-tab:hover {
+    background-color: #f5f8ff;
+    color: var(--vaura-purple);
+}
+
+
+/* Selected Tab */
+.team-tab.active {
+    background-color: white;
+    color: var(--vaura-purple);
+
+    box-shadow: 0 2px 6px rgba(16, 35, 77, 0.12);
+}
+
+
+/* ==============================
+   4. Tab Content
+============================== */
+
+.team-tab-content {
+    margin-top: 15px;
+    padding: 20px;
+
+    background-color: white;
+
+    border: 1px solid var(--vaura-border);
+    border-radius: 10px;
+}
+
+.team-tab-content h4 {
+    margin-top: 0;
+
+    font-size: 18px;
+}
+
+
+/* Hide Unselected Content */
+.team-role-content[hidden],
+.team-tab-content[hidden] {
+    display: none;
+}
+
+
+/* Keyboard Focus */
+.team-role-button:focus-visible,
+.team-tab:focus-visible {
+    outline: 2px solid var(--vaura-blue);
+    outline-offset: 2px;
+}
+
+
+/* ==============================
+   5. Mobile Responsiveness
+============================== */
+
+@media (max-width: 768px) {
+
+    .team-role-options {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .team-role-button {
+        padding: 16px;
+    }
+
+    .team-tab {
+        flex: 1 1 40%;
+        font-size: 13px;
+    }
+
+    .team-tab-content {
+        padding: 12px;
+    }
+
+}
+
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+
+    .team-role-button,
+    .team-tab {
+        transition: none;
+    }
+
+    .team-role-button:hover {
+        transform: none;
+    }
+
+}
