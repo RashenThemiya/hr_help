@@ -1,0 +1,105 @@
+/* ==============================
+   Performance Tabs
+============================== */
+
+.performance-tabs {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 6px;
+    margin-top: 15px;
+    padding: 6px;
+
+    background-color: #eaf0fa;
+
+    border-radius: 10px;
+}
+
+
+/* Individual Tab */
+.performance-tab {
+    flex: 1 1 auto;
+
+    padding: 12px 10px;
+
+    background-color: transparent;
+    color: #52617c;
+
+    border: none;
+    border-radius: 7px;
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+
+/* Tab Hover Effect */
+.performance-tab:hover {
+    background-color: #f5f8ff;
+    color: var(--vaura-purple);
+}
+
+
+/* Selected Tab */
+.performance-tab.active {
+    background-color: white;
+    color: var(--vaura-purple);
+
+    box-shadow: 0 2px 6px rgba(16, 35, 77, 0.12);
+}
+
+
+/* ==============================
+   Performance Tab Content
+============================== */
+
+.performance-tab-content {
+    margin-top: 15px;
+    padding: 20px;
+
+    background-color: white;
+
+    border: 1px solid var(--vaura-border);
+    border-radius: 10px;
+}
+
+.performance-tab-content h4 {
+    margin-top: 0;
+
+    font-size: 18px;
+}
+
+
+/* Hide Unselected Tabs */
+.performance-tab-content[hidden] {
+    display: none;
+}
+
+
+/* Keyboard Focus */
+.performance-tab:focus-visible {
+    outline: 2px solid var(--vaura-blue);
+    outline-offset: 2px;
+}
+
+
+/* ==============================
+   Mobile Responsiveness
+============================== */
+
+@media (max-width: 768px) {
+
+    .performance-tab {
+        flex: 1 1 auto;
+        font-size: 13px;
+    }
+
+    .performance-tab-content {
+        padding: 12px;
+    }
+
+}

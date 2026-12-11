@@ -255,6 +255,33 @@ function openPortalSidebarGuide(guideName) {
 
         showLeaves();
 
+    // Performance
+    if (
+        guideName === "my-performance" &&
+        typeof showMyPerformanceOverview === "function"
+    ) {
+
+        showMyPerformanceOverview();
+
+        highlightPortalSidebarGuide(guideName);
+
+        return true;
+
+    }
+
+    if (
+        guideName === "evaluations" &&
+        typeof showEvaluationsOverview === "function"
+    ) {
+
+        showEvaluationsOverview();
+
+        highlightPortalSidebarGuide(guideName);
+
+        return true;
+
+    }    
+
     } else if (
         guideName === "apply-leave" &&
         typeof showApplyLeaveGuide === "function"
@@ -434,6 +461,22 @@ document.addEventListener("DOMContentLoaded", function() {
             {
                 id: "apply-reimbursement",
                 title: "How to Apply for Reimbursement"
+            }
+        ]
+    );
+
+    // Performance
+    createPortalSidebarGroup(
+        "../performance/performance.html",
+        "my-performance",
+        [
+            {
+                id: "my-performance",
+                title: "My Performance"
+            },
+            {
+                id: "evaluations",
+                title: "Evaluations"
             }
         ]
     );
