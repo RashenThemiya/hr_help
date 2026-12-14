@@ -255,33 +255,6 @@ function openPortalSidebarGuide(guideName) {
 
         showLeaves();
 
-    // Performance
-    if (
-        guideName === "my-performance" &&
-        typeof showMyPerformanceOverview === "function"
-    ) {
-
-        showMyPerformanceOverview();
-
-        highlightPortalSidebarGuide(guideName);
-
-        return true;
-
-    }
-
-    if (
-        guideName === "evaluations" &&
-        typeof showEvaluationsOverview === "function"
-    ) {
-
-        showEvaluationsOverview();
-
-        highlightPortalSidebarGuide(guideName);
-
-        return true;
-
-    }    
-
     } else if (
         guideName === "apply-leave" &&
         typeof showApplyLeaveGuide === "function"
@@ -328,12 +301,32 @@ function openPortalSidebarGuide(guideName) {
 
         showApplyReimbursementGuide();
 
+
+    // My Performance
+    } else if (
+        guideName === "my-performance" &&
+        typeof showMyPerformanceOverview === "function"
+    ) {
+
+        showMyPerformanceOverview();
+
+
+    // Evaluations
+    } else if (
+        guideName === "evaluations" &&
+        typeof showEvaluationsOverview === "function"
+    ) {
+
+        showEvaluationsOverview();
+
     } else {
 
         return false;
 
     }
 
+
+    // Highlight the selected sidebar guide
     highlightPortalSidebarGuide(guideName);
 
     return true;
