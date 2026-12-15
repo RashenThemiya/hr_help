@@ -1,0 +1,1262 @@
+
+/* ==============================
+   1. Mobile Portal Basic Layout
+============================== */
+
+.mobile-portal-page {
+    min-height: 100vh;
+
+    padding-top: 65px;
+    padding-bottom: calc(85px + env(safe-area-inset-bottom));
+
+    background-color: #f3f6ff;
+    color: var(--vaura-dark);
+}
+
+
+/* ==============================
+   2. Mobile Navigation Bar
+============================== */
+
+.mobile-navbar {
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 65px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+    padding: 10px 16px;
+
+    background-color: rgba(255, 255, 255, 0.92);
+
+    backdrop-filter: blur(12px);
+
+    border-bottom: 1px solid var(--vaura-border);
+
+    z-index: 1000;
+}
+
+
+/* VAura Logo */
+
+.mobile-navbar .logo-area {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    color: var(--vaura-dark);
+}
+
+.mobile-navbar .logo-area img {
+    width: 90px;
+    height: auto;
+}
+
+.mobile-navbar .logo-area span {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+
+/* Hamburger Menu Button */
+
+.mobile-menu-toggle {
+    width: 42px;
+    height: 42px;
+
+    background-color: var(--vaura-light);
+    color: var(--vaura-dark);
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 24px;
+
+    cursor: pointer;
+}
+
+
+/* ==============================
+   3. Sidebar Background Overlay
+============================== */
+
+.mobile-sidebar-overlay {
+    position: fixed;
+    inset: 0;
+
+    background-color: rgba(0, 0, 0, 0.45);
+
+    z-index: 1100;
+
+    animation: mobileFadeIn 0.25s ease;
+}
+
+
+/* ==============================
+   4. Mobile Sidebar
+============================== */
+
+.mobile-sidebar {
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 82%;
+    max-width: 320px;
+
+    height: 100vh;
+    height: 100dvh;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 18px;
+
+    background-color: white;
+
+    box-shadow: 5px 0 25px rgba(16, 35, 77, 0.15);
+
+    z-index: 1200;
+
+    animation: mobileSidebarSlide 0.3s ease;
+}
+
+
+/* Sidebar Header */
+
+.mobile-sidebar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 10px;
+
+    padding-bottom: 16px;
+    margin-bottom: 15px;
+
+    border-bottom: 1px solid var(--vaura-border);
+}
+
+.mobile-sidebar-header h3 {
+    color: var(--vaura-dark);
+    font-size: 18px;
+}
+
+
+/* Sidebar Close Button */
+
+#closeSidebar {
+    flex-shrink: 0;
+
+    width: 38px;
+    height: 38px;
+
+    background-color: var(--vaura-light);
+    color: var(--vaura-dark);
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 18px;
+
+    cursor: pointer;
+}
+
+
+/* ==============================
+   5. Sidebar Module Navigation
+============================== */
+
+.mobile-sidebar-menu {
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+    min-height: 0;
+
+    gap: 8px;
+
+    overflow-y: auto;
+    overscroll-behavior: contain;
+}
+
+.mobile-sidebar-menu button {
+    flex-shrink: 0;
+
+    width: 100%;
+
+    padding: 14px;
+
+    background-color: transparent;
+    color: var(--vaura-dark);
+
+    border: none;
+    border-radius: 8px;
+
+    font-family: inherit;
+    font-size: 15px;
+
+    text-align: left;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+
+/* Sidebar Hover Effect */
+
+.mobile-sidebar-menu button:hover {
+    background-color: var(--vaura-light);
+    color: var(--vaura-purple);
+}
+
+
+/* Selected Module */
+
+.mobile-sidebar-menu button.active {
+    background: var(--vaura-gradient);
+    color: white;
+}
+
+
+/* ==============================
+   6. Self Portal Header
+============================== */
+
+.mobile-portal-header {
+    padding: 18px 16px;
+
+    background-color: white;
+
+    border-bottom: 1px solid var(--vaura-border);
+}
+
+.mobile-portal-header h1 {
+    color: var(--vaura-dark);
+
+    font-size: 25px;
+}
+
+.mobile-portal-header p {
+    margin-top: 6px;
+
+    color: #52617c;
+
+    font-size: 14px;
+}
+
+
+/* ==============================
+   7. Main Content Area
+============================== */
+
+.mobile-portal-content {
+    min-width: 0;
+
+    margin: 15px;
+    padding: 18px;
+
+    background-color: white;
+    color: var(--vaura-dark);
+
+    border: 1px solid var(--vaura-border);
+    border-radius: 12px;
+}
+
+.mobile-portal-content > h2 {
+    margin-bottom: 18px;
+
+    font-size: 23px;
+}
+
+
+/* Main Content Animation */
+
+.mobile-portal-content.content-animation {
+    animation: mobileContentLoad 0.3s ease;
+}
+
+
+/* ==============================
+   8. About Module Section
+============================== */
+
+.mobile-portal-content .module-intro {
+    margin-bottom: 20px;
+    padding: 15px;
+
+    border: 1px solid var(--vaura-border);
+    border-radius: 12px;
+}
+
+.mobile-portal-content .module-intro h3 {
+    margin-bottom: 12px;
+
+    color: var(--vaura-dark);
+
+    font-size: 18px;
+}
+
+.mobile-portal-content .module-intro p {
+    color: #52617c;
+
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+/* ==============================
+   9. Module Overview Section
+============================== */
+
+.mobile-portal-content .employee-overview-section {
+    margin-top: 20px;
+    padding: 15px;
+
+    background-color: white;
+
+    border: 1px solid var(--vaura-border);
+    border-radius: 12px;
+}
+
+.employee-overview-section h3 {
+    margin-bottom: 12px;
+
+    color: var(--vaura-dark);
+
+    font-size: 18px;
+}
+
+.employee-overview-section h4 {
+    margin-top: 18px;
+    margin-bottom: 10px;
+
+    color: var(--vaura-dark);
+
+    font-size: 16px;
+}
+
+.employee-overview-section p {
+    margin-bottom: 10px;
+
+    color: #52617c;
+
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+/* Mobile Screenshots */
+
+.employee-overview-section img {
+    display: block;
+
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+
+    margin: 18px auto;
+
+    border: 1px solid var(--vaura-border);
+    border-radius: 10px;
+}
+
+.employee-overview-section strong {
+    color: #10236d;
+}
+
+
+/* ==============================
+   10. Fixed Bottom Navigation
+============================== */
+
+.mobile-bottom-nav {
+    position: fixed;
+
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+
+    align-items: center;
+
+    gap: 4px;
+
+    padding: 10px 6px;
+    padding-bottom: calc(10px + env(safe-area-inset-bottom));
+
+    background-color: white;
+
+    border-top: 1px solid var(--vaura-border);
+
+    box-shadow: 0 -3px 15px rgba(16, 35, 77, 0.06);
+
+    z-index: 1000;
+}
+
+
+/* Bottom Navigation Buttons */
+
+.mobile-bottom-nav button {
+    min-width: 0;
+    min-height: 52px;
+
+    padding: 8px 2px;
+
+    background-color: transparent;
+    color: #52617c;
+
+    border: none;
+    border-radius: 8px;
+
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+
+/* Active Navigation Button */
+
+.mobile-bottom-nav button.active {
+    background-color: #e5edff;
+    color: var(--vaura-blue);
+}
+
+
+/* ==============================
+   11. More Navigation Button
+============================== */
+
+.mobile-bottom-nav .mobile-more-button {
+    width: 54px;
+    height: 54px;
+
+    justify-self: center;
+
+    background: var(--vaura-gradient);
+    color: white;
+
+    border-radius: 50%;
+
+    font-size: 13px;
+
+    box-shadow: 0 4px 12px rgba(3, 80, 249, 0.2);
+}
+
+.mobile-more-button:active {
+    transform: scale(0.95);
+}
+
+
+/* ==============================
+   12. More Modules Menu
+============================== */
+
+.mobile-more-menu {
+    position: fixed;
+
+    bottom: calc(85px + env(safe-area-inset-bottom));
+    left: 12px;
+    right: 12px;
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 10px;
+
+    max-height: 50vh;
+    overflow-y: auto;
+
+    padding: 15px;
+
+    background-color: white;
+
+    border: 1px solid var(--vaura-border);
+    border-radius: 15px;
+
+    box-shadow: 0 5px 25px rgba(16, 35, 77, 0.15);
+
+    z-index: 1050;
+
+    animation: mobileContentLoad 0.25s ease;
+}
+
+
+/* More Menu Buttons */
+
+.mobile-more-menu button {
+    min-height: 55px;
+
+    padding: 12px 5px;
+
+    background-color: var(--vaura-light);
+    color: var(--vaura-dark);
+
+    border: 1px solid var(--vaura-border);
+    border-radius: 8px;
+
+    font-family: inherit;
+    font-size: 12px;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+.mobile-more-menu button:hover,
+.mobile-more-menu button.active {
+    background: var(--vaura-gradient);
+    color: white;
+}
+
+
+/* ==============================
+   13. Hidden Elements
+============================== */
+
+.mobile-sidebar[hidden],
+.mobile-sidebar-overlay[hidden],
+.mobile-more-menu[hidden] {
+    display: none;
+}
+
+
+/* Prevent Background Scrolling */
+
+.mobile-portal-page.sidebar-open {
+    overflow: hidden;
+}
+
+
+/* ==============================
+   14. Animations
+============================== */
+
+@keyframes mobileSidebarSlide {
+
+    from {
+        transform: translateX(-100%);
+    }
+
+    to {
+        transform: translateX(0);
+    }
+
+}
+
+
+@keyframes mobileFadeIn {
+
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+
+}
+
+
+@keyframes mobileContentLoad {
+
+    from {
+        opacity: 0;
+        transform: translateY(6px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* ==============================
+   15. Tablet and Desktop Support
+============================== */
+
+@media (min-width: 769px) {
+
+    .mobile-portal-header {
+        padding: 20px 5%;
+    }
+
+    .mobile-portal-content {
+        max-width: 850px;
+
+        margin: 25px auto;
+        padding: 25px;
+    }
+
+    .mobile-bottom-nav {
+        padding-left: 20%;
+        padding-right: 20%;
+    }
+
+    .mobile-more-menu {
+        width: 450px;
+
+        left: 50%;
+        right: auto;
+
+        translate: -50% 0;
+    }
+
+}
+
+
+/* ==============================
+   16. Small Mobile Screens
+============================== */
+
+@media (max-width: 360px) {
+
+    .mobile-portal-content {
+        margin: 10px;
+        padding: 12px;
+    }
+
+    .mobile-navbar .logo-area img {
+        width: 75px;
+    }
+
+    .mobile-navbar .logo-area span {
+        font-size: 14px;
+    }
+
+    .mobile-bottom-nav button {
+        font-size: 10px;
+    }
+
+}
+
+
+/* ==============================
+   17. Reduced Motion Accessibility
+============================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .mobile-sidebar,
+    .mobile-sidebar-overlay,
+    .mobile-more-menu,
+    .mobile-portal-content.content-animation {
+        animation: none;
+    }
+
+    .mobile-portal-page button {
+        transition: none;
+    }
+
+}
+
+
+/* ==============================
+   18. Bottom Navigation Icons
+============================== */
+
+.mobile-bottom-nav button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 5px;
+}
+
+
+/* Navigation Icon Style */
+
+.mobile-bottom-nav button svg {
+    width: 21px;
+    height: 21px;
+
+    flex-shrink: 0;
+
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+
+/* More Button Icon */
+
+.mobile-more-button svg {
+    width: 20px;
+    height: 20px;
+}
+
+
+/* Navigation Button Text */
+
+.mobile-bottom-nav button span {
+    white-space: nowrap;
+}
+
+/* ==============================
+   19. Attendance Status Dots
+============================== */
+
+.attendance-status-list {
+    margin-top: 10px;
+}
+
+.attendance-status-item {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.attendance-dot {
+    width: 10px;
+    height: 10px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+}
+
+/* Status Colors */
+
+.present-dot {
+    background-color: #22c55e;
+}
+
+.late-dot {
+    background-color: #f59e0b;
+}
+
+.wfh-dot {
+    background-color: #3b82f6;
+}
+
+.absent-dot {
+    background-color: #ef4444;
+}
+
+.leave-dot {
+    background-color: #8b5cf6;
+}
+
+.holiday-dot {
+    background-color: #14b8a6;
+}
+
+
+/* ==============================
+   20. More Menu Icons
+============================== */
+
+.mobile-more-menu button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    min-height: 75px;
+}
+
+
+/* Icon Style */
+
+.mobile-more-menu button svg {
+    width: 24px;
+    height: 24px;
+
+    flex-shrink: 0;
+
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+
+/* Module Name */
+
+.mobile-more-menu button span {
+    font-size: 12px;
+    line-height: 1.4;
+
+    text-align: center;
+}
+
+/* ==============================
+   21. Module Information Note
+============================== */
+
+.mobile-portal-content .notification-note {
+    margin: 15px 0;
+    padding: 12px;
+
+    background-color: #f5f8ff;
+    color: #52617c;
+
+    border-left: 3px solid var(--vaura-purple);
+    border-radius: 6px;
+
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.mobile-portal-content .notification-note strong {
+    color: var(--vaura-purple);
+}
+
+/* ==============================
+   22. Common Mobile Guide Steps
+============================== */
+
+.mobile-portal-content .guide-step {
+    scroll-margin-top: 85px;
+}
+
+
+/* Back and Next Buttons */
+
+.mobile-leave-step-nav,
+.mobile-step-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 10px;
+
+    margin-top: 20px;
+    padding-top: 15px;
+
+    border-top: 1px solid var(--vaura-border);
+}
+
+
+/* First Step - Next Button Only */
+
+.mobile-portal-content .guide-step:first-child
+.mobile-leave-step-nav,
+
+.mobile-portal-content .guide-step:first-child
+.mobile-step-nav {
+    justify-content: flex-end;
+}
+
+
+/* Mobile Guide Screenshots */
+
+.mobile-portal-content .step-details img {
+    display: block;
+
+    width: 100%;
+    max-width: 350px;
+
+    height: auto;
+    max-height: none;
+
+    object-fit: contain;
+
+    margin: 15px auto;
+
+    border: 1px solid var(--vaura-border);
+    border-radius: 10px;
+}
+
+/* ==============================
+   23. Mobile Reference Guide Link
+============================== */
+
+.mobile-reference-text {
+    margin-top: 12px;
+
+    color: var(--vaura-dark);
+
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.8;
+}
+
+
+/* Clickable Reference Link */
+
+.mobile-reference-link {
+    display: inline;
+
+    padding: 0;
+
+    background: none;
+    color: var(--vaura-blue);
+
+    border: none;
+
+    font-family: inherit;
+    font-size: inherit;
+    font-weight: 600;
+
+    text-align: left;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+
+/* Reference Link Icon */
+
+.mobile-reference-link svg {
+    width: 15px;
+    height: 15px;
+
+    margin-left: 3px;
+
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+
+    stroke-linecap: round;
+    stroke-linejoin: round;
+
+    vertical-align: -2px;
+}
+
+
+/* Reference Link Hover */
+
+.mobile-reference-link:hover {
+    color: var(--vaura-purple);
+    text-decoration: underline;
+}
+
+
+/* ==============================
+   24. Guide Header Actions
+============================== */
+
+.mobile-guide-header-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 10px;
+}
+
+/* ==============================
+   25. Mobile View Switcher
+============================== */
+
+.mobile-header-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+
+    gap: 10px;
+    margin-top: 15px;
+}
+
+
+/* View Selection */
+
+.mobile-view-switcher {
+    display: flex;
+    align-items: center;
+
+    gap: 6px;
+}
+
+
+/* View Buttons */
+
+.mobile-view-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 9px 12px;
+
+    background-color: var(--vaura-light);
+    color: var(--vaura-dark);
+
+    border: 1px solid var(--vaura-border);
+    border-radius: 6px;
+
+    font-size: 13px;
+    text-decoration: none;
+
+    white-space: nowrap;
+
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+
+/* Active View */
+
+.mobile-view-button.active {
+    background: var(--vaura-gradient);
+    color: white;
+
+    border-color: transparent;
+
+    cursor: default;
+}
+
+
+/* Hover Effect */
+
+.mobile-view-button:not(.active):hover {
+    color: var(--vaura-purple);
+    border-color: var(--vaura-purple);
+}
+
+
+/* Small Mobile Screens */
+
+@media (max-width: 480px) {
+
+    .mobile-view-button {
+        padding: 8px 10px;
+        font-size: 12px;
+    }
+
+    .mobile-header-actions {
+        gap: 12px;
+    }
+
+}
+
+/* Right Corner Header Actions */
+
+.mobile-portal-header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+
+    align-items: center;
+    column-gap: 20px;
+}
+
+.mobile-portal-header h1,
+.mobile-portal-header p {
+    grid-column: 1;
+}
+
+.mobile-header-actions {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+
+    justify-content: flex-end;
+
+    margin-top: 0;
+}
+
+
+/* Mobile Screen Adjustment */
+
+@media (max-width: 768px) {
+
+    .mobile-portal-header {
+        grid-template-columns: 1fr;
+    }
+
+    .mobile-header-actions {
+        grid-column: 1;
+        grid-row: auto;
+
+        justify-content: flex-end;
+
+        margin-top: 15px;
+    }
+
+}
+
+/* ==============================
+   26. Compact Mobile Header
+============================== */
+
+@media (max-width: 768px) {
+
+    /* Compact Navbar */
+
+    .mobile-navbar {
+        height: 54px;
+
+        padding: 8px 12px;
+        gap: 10px;
+    }
+
+    .mobile-portal-page {
+        padding-top: 54px;
+    }
+
+
+    /* Smaller VAura Logo */
+
+    .mobile-navbar .logo-area img {
+        width: 62px;
+        height: auto;
+        max-height: 30px;
+
+        object-fit: contain;
+    }
+
+    .mobile-navbar .logo-area span {
+        display: inline;
+
+        font-size: 13px;
+    }
+
+
+    /* Hamburger Menu */
+
+    .mobile-menu-toggle {
+        width: 36px;
+        height: 36px;
+
+        font-size: 20px;
+    }
+
+
+    /* Compact Self Portal Header */
+
+    .mobile-portal-header {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+
+        align-items: center;
+
+        column-gap: 8px;
+        padding: 12px;
+    }
+
+    .mobile-portal-header h1 {
+        grid-column: 1;
+        grid-row: 1;
+
+        font-size: 20px;
+    }
+
+    .mobile-portal-header p {
+        grid-column: 1;
+        grid-row: 2;
+
+        margin-top: 3px;
+
+        font-size: 12px;
+    }
+
+
+    /* Right Corner Buttons */
+
+    .mobile-header-actions {
+        grid-column: 2;
+        grid-row: 1 / span 2;
+
+        flex-direction: column;
+        align-items: flex-end;
+
+        gap: 6px;
+        margin: 0;
+    }
+
+
+    /* Hide Current Mobile View Button */
+
+    .mobile-view-button.active {
+        display: none;
+    }
+
+
+    /* Desktop View Button */
+
+    .mobile-view-button {
+        padding: 7px 9px;
+
+        font-size: 11px;
+    }
+
+
+    /* Welcome Page Link */
+
+    .mobile-header-actions .module-home-back {
+        padding: 6px 0;
+        margin: 0;
+
+        background: transparent;
+
+        border: none;
+
+        font-size: 10px;
+    }
+
+}
+/* ==============================
+   27. Centered Mobile Navbar Logo
+============================== */
+
+@media (max-width: 768px) {
+
+    .mobile-navbar {
+        display: grid;
+        grid-template-columns: 36px minmax(0, 1fr) 36px;
+
+        align-items: center;
+        gap: 8px;
+    }
+
+    .mobile-navbar .logo-area {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        gap: 10px;
+    }
+
+    /* VAura Logo */
+
+    .mobile-navbar .logo-area img {
+        width: 55px;
+        height: auto;
+        object-fit: contain;
+    }
+
+    /* Help Center Text */
+
+    .mobile-navbar .logo-area span {
+        display: inline-block;
+
+        padding-left: 10px;
+
+        border-left: 1px solid var(--vaura-border);
+
+        color: var(--vaura-dark);
+        font-size: 14px;
+        font-weight: 600;
+
+        white-space: nowrap;
+    }
+
+}

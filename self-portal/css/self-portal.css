@@ -1034,6 +1034,10 @@
     transition: 0.2s ease;
 }
 
+.portal-switch-button:hover {
+    text-decoration: none;
+}
+
 
 /* Selected View */
 .portal-switch-button.active {

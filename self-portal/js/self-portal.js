@@ -72,15 +72,12 @@ if (portalHeader) {
                 <!-- View Selection Buttons -->
                 <div class="portal-view-switcher">
 
-                    <button
-                        type="button"
-                        class="portal-switch-button"
-                        title="Mobile Guide - Coming Soon"
-                        aria-label="Mobile View - Coming Soon"
-                        disabled
-                    >
+                    <a href="../../mobile/index.html"
+                     class="portal-switch-button">
+
                         📱 Mobile View
-                    </button>
+
+                    </a>
 
                     <span
                         class="portal-switch-button active"
