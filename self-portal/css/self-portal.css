@@ -1091,3 +1091,14 @@
     }
 
 }
+
+/* Remove View Switcher Link Underline */
+
+a.portal-switch-button,
+a.portal-switch-button:link,
+a.portal-switch-button:visited,
+a.portal-switch-button:hover,
+a.portal-switch-button:active,
+a.portal-switch-button:focus {
+    text-decoration: none !important;
+}

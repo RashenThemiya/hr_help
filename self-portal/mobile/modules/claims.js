@@ -215,6 +215,28 @@ function showMobileClaims() {
                 of the reimbursement claim.
             </p>
 
+            <!-- Supporting Screenshots -->
+
+            <h4>Supporting Screenshots</h4>
+
+            <p>
+                Refer to the following screenshots for a
+                visual overview of the Claims module.
+            </p>
+
+            <div class="mobile-overview-images">
+
+                <img src="images/claims/claims-overview-1.png"
+                    alt="Claims overview screenshot 1">
+
+                <img src="images/claims/claims-overview-2.png"
+                    alt="Claims overview screenshot 2">
+
+                <img src="images/claims/claims-overview-3.png"
+                    alt="Claims overview screenshot 3">
+
+            </div>
+
         </section>
 
         <section class="module-actions">

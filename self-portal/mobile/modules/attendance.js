@@ -130,22 +130,45 @@ function showMobileAttendance() {
                 </p>
 
             </div>
-            <h4>5. List View</h4>
+            
+                <h4>5. List View</h4>
 
-            <p>
-                List View displays individual attendance
-                records grouped by week.
-            </p>
+                <p>
+                    List View displays individual attendance
+                    records grouped by week.
+                </p>
 
-            <p>
-                Employees can view the date, attendance
-                status and recorded working time.
-            </p>
+                <p>
+                    Employees can view the date, attendance
+                    status and recorded working time.
+                </p>
 
-            <p>
-                The total worked hours for each week
-                are also displayed.
-            </p>
+                <p>
+                    The total worked hours for each week
+                    are also displayed.
+                </p>
+
+                <!-- Supporting Screenshots -->
+
+                <h4>Supporting Screenshots</h4>
+
+                <p>
+                    Refer to the following screenshots for a
+                    visual overview of the Attendance module.
+                </p>
+
+                <div class="mobile-overview-images">
+
+                    <img src="images/attendance/attendance-overview-1.png"
+                        alt="Attendance overview screenshot 1">
+
+                    <img src="images/attendance/attendance-overview-2.png"
+                        alt="Attendance overview screenshot 2">
+
+                    <img src="images/attendance/attendance-overview-3.png"
+                        alt="Attendance overview screenshot 3">
+
+                </div>
 
         </section>
 

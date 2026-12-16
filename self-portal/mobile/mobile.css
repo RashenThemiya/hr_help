@@ -1260,3 +1260,24 @@
     }
 
 }
+
+/* ==============================
+   28. Module Overview Screenshots
+============================== */
+
+.mobile-overview-images {
+    margin-top: 20px;
+}
+
+.mobile-overview-images img {
+    display: block;
+
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+
+    margin: 0 auto 18px;
+
+    border: 1px solid var(--vaura-border);
+    border-radius: 10px;
+}

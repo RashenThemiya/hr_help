@@ -178,6 +178,28 @@ function showMobileWFH() {
                 date and the available approval information.
             </p>
 
+            <!-- Supporting Screenshots -->
+
+            <h4>Supporting Screenshots</h4>
+
+            <p>
+                Refer to the following screenshots for a
+                visual overview of the Work From Home module.
+            </p>
+
+            <div class="mobile-overview-images">
+
+                <img src="images/wfh/wfh-overview-1.png"
+                    alt="WFH overview screenshot 1">
+
+                <img src="images/wfh/wfh-overview-2.png"
+                    alt="WFH overview screenshot 2">
+
+                <img src="images/wfh/wfh-overview-3.png"
+                    alt="WFH overview screenshot 3">
+
+            </div>
+
         </section>
 
         <section class="module-actions">

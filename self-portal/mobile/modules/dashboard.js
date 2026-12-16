@@ -12,11 +12,10 @@ function showMobileDashboard() {
             <h3>About the Dashboard</h3>
 
             <p>
-                The Dashboard is the main page of the Self Portal.
-                It provides employees with a quick overview of their
-                daily work status, leave balance, attendance,
+                The Dashboard provides a quick overview
+                of your daily attendance, leave balance,
                 pending requests and upcoming activities.
-                Employees can also access frequently used
+                You can also access frequently used
                 features through Quick Actions.
             </p>
 
@@ -27,58 +26,90 @@ function showMobileDashboard() {
 
             <h3>Dashboard Overview</h3>
 
-            <p>
-                The Dashboard contains the following sections,
-                which help employees easily access their
-                information and daily activities.
-            </p>
-
 
             <h4>1. Employee Header</h4>
 
             <p>
-                Displays the employee's name and greeting.
-                Employees can also access notifications,
-                their profile and change the system appearance.
+                Displays your name and greeting.
+                You can access notifications, your profile
+                and change the system appearance.
             </p>
 
 
             <h4>2. Pending Team Requests</h4>
 
-            <p>
-                Employees with approval responsibilities can view
-                pending leave, WFH and claims requests
-                submitted by their team members.
+            <p class="notification-note">
+                <strong>Note:</strong>
+                This section is available to Lead Employees
+                with approval responsibilities.
             </p>
 
             <p>
-                The <strong>Review All</strong> button allows
-                them to access pending team requests.
+                Displays the number of team requests
+                waiting for your approval.
+            </p>
+
+            <p>
+                <strong>Leave:</strong>
+                Pending team leave requests.
+            </p>
+
+            <p>
+                <strong>WFH:</strong>
+                Pending work from home requests.
+            </p>
+
+            <p>
+                <strong>Claims:</strong>
+                Pending reimbursement requests.
+            </p>
+
+            <p>
+                Requests are displayed under
+                <strong>Soonest first</strong>.
+                Tap <strong>Review all</strong> to
+                access pending requests.
             </p>
 
 
             <h4>3. Today's Status</h4>
 
             <p>
-                Displays the employee's current daily status
-                and assigned work shift.
+                Displays today's date, your current
+                attendance status and assigned shift.
             </p>
 
 
             <h4>4. Team Status</h4>
 
-            <p>
-                Displays team members and their current
-                attendance status for employees with
-                the relevant access.
+            <p class="notification-note">
+                <strong>Note:</strong>
+                This section is available to Lead Employees.
             </p>
 
             <p>
-                Team members are summarized under
-                <strong>In Office</strong>,
-                <strong>WFH</strong>,
-                <strong>On Leave</strong> and
-                <strong>Not In</strong>.
+                Displays team members and their
+                daily attendance status.
+            </p>
+
+            <p>
+                <strong>In Office:</strong>
+                Employees working in the office.
+            </p>
+
+            <p>
+                <strong>WFH:</strong>
+                Employees working from home.
+            </p>
+
+            <p>
+                <strong>On Leave:</strong>
+                Employees on leave.
+            </p>
+
+            <p>
+                <strong>Not In:</strong>
+                Employees shown as not in attendance.
             </p>
 
 
@@ -86,28 +117,25 @@ function showMobileDashboard() {
 
             <p>
                 <strong>Leave Balance:</strong>
-                Displays the remaining leave days.
+                Remaining leave days.
             </p>
 
             <p>
                 <strong>This Month:</strong>
-                Displays the employee's monthly
-                attendance percentage.
+                Monthly attendance percentage.
             </p>
 
             <p>
                 <strong>My Requests:</strong>
-                Displays the number of pending
-                personal requests.
+                Number of pending personal requests.
             </p>
 
 
             <h4>6. Quick Actions</h4>
 
             <p>
-                Quick Actions provide easy access to
-                frequently used features directly
-                from the Dashboard.
+                Quickly access frequently used features
+                directly from the Dashboard.
             </p>
 
             <p>
@@ -122,24 +150,44 @@ function showMobileDashboard() {
 
             <p>
                 <strong>Reimburse:</strong>
-                Submit a reimbursement request.
+                Submit a reimbursement claim.
             </p>
 
             <p>
                 <strong>Payslip:</strong>
-                Access employee payslip information.
+                Access your payslip information.
             </p>
 
 
             <h4>7. Upcoming</h4>
 
             <p>
-                Displays upcoming activities,
-                such as leave and work from home requests.
+                Displays upcoming leave and work from home
+                requests, including their dates and
+                current approval status.
             </p>
 
-        </section>
+            <div class="mobile-overview-images">
+                 
+                <h4>Supporting Screenshots</h4>
 
+                <p>
+                    Refer to the following screenshots for a
+                    visual overview of the Dashboard.
+                </p>
+
+                <img src="images/dashboard/dashboard-overview-1.png"
+                    alt="Dashboard overview screenshot 1">
+
+                <img src="images/dashboard/dashboard-overview-2.png"
+                    alt="Dashboard overview screenshot 2">
+
+                <img src="images/dashboard/dashboard-overview-3.png"
+                    alt="Dashboard overview screenshot 3">
+
+            </div>
+
+        </section>
     `);
 
 }

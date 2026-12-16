@@ -194,6 +194,37 @@ function showMobilePerformance() {
                 and Evaluations.
             </p>
 
+            <!-- Supporting Screenshots -->
+
+            <h4>Supporting Screenshots</h4>
+
+            <p>
+                Refer to the following screenshots for a
+                visual overview of the Performance module.
+            </p>
+
+            <div class="mobile-overview-images">
+
+                <img src="images/performance/performance-overview-1.png"
+                    alt="Performance overview screenshot 1">
+
+                <img src="images/performance/performance-overview-2.png"
+                    alt="Performance overview screenshot 2">
+
+                <img src="images/performance/performance-overview-3.png"
+                    alt="Performance overview screenshot 3">
+
+                <img src="images/performance/performance-overview-4.png"
+                    alt="Performance overview screenshot 4">
+
+                <img src="images/performance/performance-overview-5.png"
+                    alt="Performance overview screenshot 5">
+
+                <img src="images/performance/performance-overview-6.png"
+                    alt="Performance overview screenshot 6">
+
+            </div>
+
         </section>
 
         <section class="module-actions">

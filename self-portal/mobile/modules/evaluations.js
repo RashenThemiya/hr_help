@@ -152,18 +152,25 @@ function showMobileEvaluations() {
                 an available evaluation.
             </p>
 
-            <p>
-                Tap <strong>Show more</strong> to view
-                additional evaluation records.
-            </p>
+            <!-- Supporting Screenshots -->
 
-
-            <h4>7. Refresh</h4>
+            <h4>Supporting Screenshots</h4>
 
             <p>
-                Tap the refresh icon to reload
-                evaluation information.
+                Refer to the following screenshots for a
+                visual overview of the Evaluations module.
             </p>
+
+            <div class="mobile-overview-images">
+
+                <img src="images/evaluations/evaluations-overview-1.png"
+                    alt="Evaluations overview screenshot 1">
+
+                <img src="images/evaluations/evaluations-overview-2.png"
+                    alt="Evaluations overview screenshot 2">
+
+            </div>
+
 
         </section>
 
