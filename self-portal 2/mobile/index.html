@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VAura Self Portal - Mobile View</title>
+
+    <link rel="stylesheet" href="../css/self-portal-shared.css">
+    <link rel="stylesheet" href="../css/self-portal-guide.css">
+    <link rel="stylesheet" href="../css/self-portal-reference.css">
+    <link rel="stylesheet" href="mobile.css">
+</head>
+
+<body class="mobile-portal-page">
+
+    <!-- Navigation Bar -->
+    <header class="mobile-navbar">
+
+        <button class="mobile-menu-toggle"
+                id="mobileMenuToggle"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="mobileSidebar">
+            ☰
+        </button>
+
+        <div class="logo-area">
+            <img src="../../images/vaura-logo-clean-transparent.png"
+                 alt="VAura Logo">
+
+            <span>Help Center</span>
+        </div>
+
+    </header>
+
+
+    <!-- Sidebar Overlay -->
+    <div class="mobile-sidebar-overlay"
+         id="sidebarOverlay"
+         hidden>
+    </div>
+
+
+    <!-- Mobile Sidebar -->
+    <aside class="mobile-sidebar"
+           id="mobileSidebar"
+           hidden>
+
+        <div class="mobile-sidebar-header">
+
+            <h3>Self Portal Modules</h3>
+
+            <button id="closeSidebar"
+                    type="button"
+                    aria-label="Close navigation menu">
+                ✕
+            </button>
+
+        </div>
+
+        <nav class="mobile-sidebar-menu">
+
+                    <!-- Leave Dropdown -->
+            <div class="sidebar-module-group">
+
+                <button class="sidebar-module-toggle"
+                        id="leaveMenuToggle"
+                        type="button"
+                        aria-expanded="false"
+                        aria-controls="leaveSubmenu">
+
+                    <span>Leave</span>
+                    <span class="dropdown-arrow">⌄</span>
+
+                </button>
+
+                <div class="sidebar-submenu"
+                    id="leaveSubmenu"
+                    hidden>
+
+                    <button type="button" data-leave-view="overview">
+                        Overview
+                    </button>
+
+                    <button type="button" data-leave-view="apply">
+                        How to Apply for Leave
+                    </button>
+
+                </div>
+
+            </div>
+
+            <button data-module="payroll">Payroll</button>
+
+            <button data-module="wfh">Work From Home</button>
+
+            <button data-module="claims">Claims</button>
+
+            <button data-module="performance">Performance</button>
+
+            <button data-module="evaluations">Evaluations</button>
+
+            <button data-module="teams">My Teams</button>
+
+            <button data-module="profile">Profile</button>
+
+            <button data-module="alerts">Alerts</button>
+
+            <button data-module="settings">Settings</button>
+
+        </nav>
+
+    </aside>
+
+
+    <!-- Self Portal Header -->
+    <section class="mobile-portal-header">
+
+        <h1>Self Portal</h1>
+
+        <p>Mobile View User Guide</p>
+
+    </section>
+
+
+    <!-- Main Content Area -->
+    <main class="mobile-portal-content"
+          id="mobileContent">
+
+        <h2>Leave</h2>
+
+        <!-- Module content will load here -->
+
+    </main>
+
+
+    <!-- Module JavaScript Files -->
+    <script src="modules/leaves.js"></script>
+    <script src="modules/payroll.js"></script>
+    <script src="modules/wfh.js"></script>
+    <script src="modules/claims.js"></script>
+    <script src="modules/performance.js"></script>
+    <script src="modules/evaluations.js"></script>
+    <script src="modules/teams.js"></script>
+    <script src="modules/profile.js"></script>
+    <script src="modules/alerts.js"></script>
+    <script src="modules/settings.js"></script>
+
+    <!-- Mobile View JavaScript -->
+    <script src="mobile.js"></script>
+
+    <!-- Page Navigation JavaScript -->
+    <script src="../js/page-navigation.js"></script>
+
+</body>
+
+</html>

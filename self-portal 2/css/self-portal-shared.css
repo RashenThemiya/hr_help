@@ -1,0 +1,38 @@
+
+/* ==============================
+   VAura Brand Colors
+============================== */
+
+:root {
+    --vaura-blue: #0350F9;
+    --vaura-purple: #7618F9;
+    --vaura-dark: #10234D;
+    --vaura-light: #F3F6FF;
+    --vaura-border: #C8D4F5;
+
+    --vaura-gradient: linear-gradient(
+        135deg,
+        #0350F9,
+        #7618F9
+    );
+}
+
+
+/* ==============================
+   Basic Settings
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
