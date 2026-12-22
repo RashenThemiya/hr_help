@@ -462,18 +462,40 @@
 }
 
 
+
 /* =========================================
    13. BACK TO WELCOME BUTTON
 ========================================= */
 
 .portal-welcome-back {
-    position: absolute;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
 
-    top: 50%;
-    right: 4%;
+    padding: 8px 14px;
 
-    transform: translateY(-50%);
+    background: transparent;
+    color: var(--vaura-dark);
+
+    border: 1px solid var(--vaura-border);
+    border-radius: 6px;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    text-decoration: none !important;
+
+    cursor: pointer;
+    transition: 0.2s ease;
 }
+
+.portal-welcome-back:hover {
+    background: var(--vaura-light);
+    color: var(--vaura-blue);
+    border-color: var(--vaura-border);
+    text-decoration: none !important;
+}
+
 
 
 /* =========================================
@@ -706,45 +728,162 @@ a.portal-switch-button:focus {
 }
 
 
+
+
 /* =========================================
-   17. DESKTOP NAVBAR LOGO
+   17. SELF PORTAL NAVBARS
 ========================================= */
 
-/* Keep the logo at its original size */
-.self-portal-page .navbar {
-    padding: 10px 5%;
-    min-height: 70px;
+/* Desktop View Navbar */
+
+.self-portal-page:not(.self-portal-welcome) .navbar {
+    position: relative;
+    z-index: 1000;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    width: 100%;
+    min-height: 65px;
+    padding: 8px 5%;
+
+    background: white;
+    border-bottom: 1px solid var(--vaura-border);
+
+    flex-shrink: 0;
 }
 
-.self-portal-page .navbar .logo-area {
+.self-portal-page:not(.self-portal-welcome) .navbar .logo-area {
     display: flex;
     align-items: center;
     gap: 10px;
 }
 
-.self-portal-page .navbar .logo-area img {
+.self-portal-page:not(.self-portal-welcome) .navbar .logo-area img {
     display: block;
-
-    width: 65px;
-    height: 50px;
-
+    width: 48px;
+    height: 38px;
     object-fit: contain;
 }
 
-
-/* Welcome Page Logo Alignment */
-.self-portal-welcome .navbar {
+.self-portal-page:not(.self-portal-welcome) .navbar-links {
     display: flex;
     align-items: center;
-    justify-content: center;
+    gap: 25px;
 }
 
-.self-portal-welcome .logo-area {
+.self-portal-page:not(.self-portal-welcome) .navbar-links a {
+    color: var(--vaura-dark);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.self-portal-page:not(.self-portal-welcome) .navbar-links a:hover {
+    color: var(--vaura-blue);
+}
+
+
+/* Welcome Page Transparent Navbar */
+
+.self-portal-welcome .navbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: space-between;
+
+    padding: 10px 5%;
+    min-height: 75px;
+
+    background: rgba(9, 27, 68, 0.15);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+.self-portal-welcome .navbar .logo-area {
+    display: flex;
+    align-items: center;
     gap: 10px;
 }
+
+.self-portal-welcome .navbar .logo-area img {
+    display: block;
+    width: 65px;
+    height: 50px;
+    object-fit: contain;
+}
+
+/* Welcome Page Help Center Text */
+
+.self-portal-welcome .navbar .logo-area span {
+    color: white;
+}
+
+/* Welcome Page Navigation Links */
+
+.self-portal-welcome .navbar-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.self-portal-welcome .navbar-links a {
+    color: white;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.self-portal-welcome .navbar-links a:hover {
+    color: #dce5ff;
+}
+
+
+/* Responsive Navbar */
+
+@media (max-width: 768px) {
+
+    .self-portal-page:not(.self-portal-welcome) .navbar {
+        padding: 8px 4%;
+    }
+
+    .self-portal-page:not(.self-portal-welcome) .navbar .logo-area img {
+        width: 42px;
+        height: 34px;
+    }
+
+    .self-portal-page:not(.self-portal-welcome) .navbar-links {
+        gap: 12px;
+    }
+
+    .self-portal-page:not(.self-portal-welcome) .navbar-links a {
+        font-size: 12px;
+    }
+
+    .self-portal-welcome .navbar {
+        padding: 10px 4%;
+        min-height: 65px;
+    }
+
+    .self-portal-welcome .navbar .logo-area img {
+        width: 50px;
+        height: 42px;
+    }
+
+    .self-portal-welcome .navbar-links {
+        gap: 12px;
+    }
+
+    .self-portal-welcome .navbar-links a {
+        font-size: 12px;
+    }
+}
+
+
 
 /* =========================================
    18. TABLET VIEW
@@ -1071,39 +1210,42 @@ a.portal-switch-button:focus {
 }
 
 
-/* =========================================
-   23. CLEAN SELF PORTAL WELCOME PAGE
-========================================= */
 
-/* Welcome Page Layout */
+/* =========================================
+   23. SELF PORTAL WELCOME PAGE
+========================================= */
 
 .self-portal-welcome {
     min-height: 100vh;
     background: #f3f6ff;
 }
 
-.portal-welcome-main {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 25px 5% 60px;
-}
+/* Welcome Page Layout */
 
+.portal-welcome-main {
+    width: 100%;
+    max-width: none;
+    margin: 0 auto;
+    padding: 0 0 60px;
+}
 
 /* Welcome Hero */
 
 .portal-welcome-hero {
-    min-height: 300px;
-    margin-top: 15px;
-    padding: 40px 25px;
+    min-height: 360px;
+    margin-top: 0;
+    padding: 110px 5% 50px;
 
     display: flex;
     justify-content: center;
     align-items: center;
 
+    position: relative;
+
     background-image:
         linear-gradient(
-            rgba(16, 35, 77, 0.58),
-            rgba(16, 35, 77, 0.58)
+            rgba(10, 30, 75, 0.30),
+            rgba(10, 30, 75, 0.30)
         ),
         url("../images/self-portal-background.png");
 
@@ -1111,21 +1253,25 @@ a.portal-switch-button:focus {
     background-position: center;
     background-repeat: no-repeat;
 
-    border-radius: 16px;
+    border-radius: 0;
     text-align: center;
+}
+
+.portal-welcome-text {
+    color: white;
 }
 
 .portal-welcome-text h1 {
     margin-bottom: 14px;
-    font-size: clamp(26px, 3.5vw, 38px);
+    font-size: clamp(28px, 4vw, 42px);
     line-height: 1.3;
+    text-shadow: 0 3px 12px rgba(0, 0, 0, 0.25);
 }
 
 .portal-welcome-text p {
-    font-size: 16px;
+    font-size: 17px;
     line-height: 1.7;
 }
-
 
 /* About Section */
 
@@ -1148,33 +1294,38 @@ a.portal-switch-button:focus {
     color: #52617c;
 }
 
-
 /* Choose Your View */
 
 .portal-view-section {
-    max-width: 950px;
+    max-width: 1100px;
     margin: 40px auto 0;
+    padding: 0 25px;
 }
 
 .portal-view-section .main-heading {
     margin-bottom: 20px;
+    text-align: center;
+}
+
+.portal-view-section .main-heading .blue-line {
+    margin: 0 auto 12px;
 }
 
 .portal-view-section .main-heading h2 {
     color: var(--vaura-dark);
-    font-size: 24px;
+    font-size: 28px;
 }
 
 .portal-view-section .main-heading p {
+    margin-top: 8px;
     color: #52617c;
-    font-size: 14px;
+    font-size: 16px;
 }
-
 
 /* View Cards */
 
 .portal-view-grid {
-    max-width: 850px;
+    max-width: 950px;
     margin: 25px auto 0;
 
     display: grid;
@@ -1231,20 +1382,31 @@ a.portal-switch-button:focus {
     font-size: 14px;
 }
 
-
 /* Welcome Page Responsive Layout */
 
 @media (max-width: 768px) {
 
-    .portal-welcome-main {
-        padding: 15px 18px 35px;
+    .self-portal-welcome .navbar {
+        padding: 10px 4%;
+        min-height: 65px;
+    }
+
+    .self-portal-welcome .navbar .logo-area img {
+        width: 50px;
+        height: 42px;
+    }
+
+    .self-portal-welcome .navbar-links {
+        gap: 12px;
+    }
+
+    .self-portal-welcome .navbar-links a {
+        font-size: 12px;
     }
 
     .portal-welcome-hero {
-        min-height: 230px;
-        padding: 25px 18px;
-        margin-top: 10px;
-        border-radius: 12px;
+        min-height: 280px;
+        padding: 100px 18px 35px;
     }
 
     .portal-welcome-text h1 {
@@ -1257,7 +1419,7 @@ a.portal-switch-button:focus {
 
     .portal-about {
         margin-top: 25px;
-        padding: 10px 5px;
+        padding: 10px 18px;
     }
 
     .portal-about h3 {
@@ -1271,10 +1433,15 @@ a.portal-switch-button:focus {
 
     .portal-view-section {
         margin-top: 30px;
+        padding: 0 18px;
     }
 
     .portal-view-section .main-heading h2 {
-        font-size: 21px;
+        font-size: 23px;
+    }
+
+    .portal-view-section .main-heading p {
+        font-size: 14px;
     }
 
     .portal-view-grid {
@@ -1287,5 +1454,5 @@ a.portal-switch-button:focus {
         min-height: 230px;
         padding: 25px 18px;
     }
-
 }
+

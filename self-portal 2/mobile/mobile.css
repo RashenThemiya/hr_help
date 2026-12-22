@@ -1367,3 +1367,21 @@
 .sidebar-module-toggle[aria-expanded="true"] .dropdown-arrow {
     transform: rotate(180deg);
 }
+
+/* ==============================
+   Active Guide Sidebar Item
+============================== */
+
+.mobile-sidebar-menu [data-guide].active {
+
+    background: linear-gradient(
+        135deg,
+        #0350F9,
+        #7618F9
+    );
+
+    color: #FFFFFF;
+
+    border-radius: 10px;
+
+}

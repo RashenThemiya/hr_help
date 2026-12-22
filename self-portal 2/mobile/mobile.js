@@ -10,12 +10,12 @@ const closeSidebarButton = document.getElementById("closeSidebar");
 
 const mobileContent = document.getElementById("mobileContent");
 
-const leaveMenuToggle = document.getElementById("leaveMenuToggle");
-const leaveSubmenu = document.getElementById("leaveSubmenu");
-const leaveViewButtons = document.querySelectorAll("[data-leave-view]");
+const dropdownToggles = document.querySelectorAll(
+    ".mobile-sidebar-menu .sidebar-module-toggle"
+);
 
-const moduleButtons = document.querySelectorAll(
-    ".mobile-sidebar-menu [data-module]"
+const overviewButtons = document.querySelectorAll(
+    ".mobile-sidebar-menu [data-overview]"
 );
 
 let sidebarClosing = false;
@@ -121,14 +121,26 @@ sidebarOverlay.addEventListener("click", closeMobileSidebar);
 
 
 /* ==============================
-   5. Highlight Selected Module
+   5. Highlight Selected Overview
 ============================== */
 
 function highlightMobileModule(moduleName) {
 
-    moduleButtons.forEach(function(button) {
+    // Clear active state from all guide items
+    document.querySelectorAll(
+        ".mobile-sidebar-menu [data-guide]"
+    ).forEach(function(button) {
 
-        const isActive = button.dataset.module === moduleName;
+        button.classList.remove("active");
+
+    });
+
+
+    // Highlight the selected Overview item
+    overviewButtons.forEach(function(button) {
+
+        const isActive =
+            button.dataset.overview === moduleName;
 
         button.classList.toggle("active", isActive);
 
@@ -184,16 +196,43 @@ function animateMobileContent() {
 
 function showMobileModule(moduleName) {
 
-    const moduleButton = document.querySelector(
-        `.mobile-sidebar-menu [data-module="${moduleName}"]`
-    );
+    let moduleTitle = "";
 
-    // Leave has a dropdown instead of a normal module button
-    if (!moduleButton && moduleName !== "leaves") return;
+    if (moduleName === "leaves") {
 
-    const moduleTitle = moduleButton
-        ? moduleButton.textContent.trim()
-        : "Leave";
+        moduleTitle = "Leave";
+
+    } else if (moduleName === "wfh") {
+
+        moduleTitle = "Work From Home";
+
+    } else if (moduleName === "payroll") {
+
+        moduleTitle = "Payroll";
+
+    } else if (moduleName === "claims") {
+
+        moduleTitle = "Claims (Reimbursement)";
+
+    } else if (moduleName === "performance") {
+
+        moduleTitle = "Performance";
+
+    } else if (moduleName === "evaluations") {
+
+        moduleTitle = "Evaluations";
+
+    } else if (moduleName === "teams") {
+
+        moduleTitle = "My Teams";
+
+    } else if (moduleName === "settings") {
+
+        moduleTitle = "Settings";
+
+    }
+
+    if (moduleTitle === "") return;
 
     mobileContent.innerHTML = "";
 
@@ -204,7 +243,7 @@ function showMobileModule(moduleName) {
     mobileContent.appendChild(heading);
 
 
-    // Display Selected Module Content
+    // Display selected module content
 
     if (moduleName === "leaves") {
 
@@ -234,20 +273,11 @@ function showMobileModule(moduleName) {
 
         showMobileTeams();
 
-    } else if (moduleName === "profile") {
-
-        showMobileProfile();
-
-    } else if (moduleName === "alerts") {
-
-        showMobileAlerts();
-
     } else if (moduleName === "settings") {
 
         showMobileSettings();
 
     }
-
 
     document.title =
         moduleTitle + " | VAura Self Portal Mobile Guide";
@@ -265,37 +295,68 @@ function showMobileModule(moduleName) {
 
 
 /* ==============================
-   8. Module Navigation
+   8. Module Dropdown Navigation
 ============================== */
 
-// Leave dropdown
-leaveMenuToggle.addEventListener("click", function() {
+// Open and close module dropdowns
 
-    const isExpanded =
-        leaveMenuToggle.getAttribute("aria-expanded") === "true";
+dropdownToggles.forEach(function(button) {
 
-    leaveSubmenu.hidden = isExpanded;
+    button.addEventListener("click", function() {
 
-    leaveMenuToggle.setAttribute(
-        "aria-expanded",
-        String(!isExpanded)
-    );
+        const submenuId = button.getAttribute("aria-controls");
+
+        const submenu = document.getElementById(submenuId);
+
+        const isExpanded =
+            button.getAttribute("aria-expanded") === "true";
+
+
+        // Close all other dropdowns
+
+        dropdownToggles.forEach(function(otherButton) {
+
+            const otherSubmenuId =
+                otherButton.getAttribute("aria-controls");
+
+            const otherSubmenu =
+                document.getElementById(otherSubmenuId);
+
+            otherButton.setAttribute("aria-expanded", "false");
+
+            otherSubmenu.hidden = true;
+
+        });
+
+
+        // Open the selected dropdown
+
+        if (!isExpanded) {
+
+            submenu.hidden = false;
+
+            button.setAttribute("aria-expanded", "true");
+
+        }
+
+    });
 
 });
 
 
 // Leave submenu navigation
-leaveViewButtons.forEach(function(button) {
+
+document.querySelectorAll(
+    '#leaveSubmenu [data-overview], #leaveSubmenu [data-guide]'
+).forEach(function(button) {
 
     button.addEventListener("click", function() {
 
-        const selectedView = button.dataset.leaveView;
-
-        if (selectedView === "overview") {
+        if (button.dataset.overview === "leaves") {
 
             showMobileModule("leaves");
 
-        } else if (selectedView === "apply") {
+        } else if (button.dataset.guide === "apply-leave") {
 
             showMobileApplyLeaveGuide();
 
@@ -307,21 +368,241 @@ leaveViewButtons.forEach(function(button) {
 
 });
 
+/* ==============================
+   WFH Submenu Navigation
+============================== */
 
-// Other module navigation
-moduleButtons.forEach(function(button) {
+document.querySelectorAll(
+    '#wfhSubmenu [data-overview], #wfhSubmenu [data-guide]'
+).forEach(function(button) {
 
     button.addEventListener("click", function() {
 
-        const moduleName = button.dataset.module;
+        if (button.dataset.overview === "wfh") {
 
-        showMobileModule(moduleName);
+            showMobileModule("wfh");
+
+        } else if (button.dataset.guide === "apply-wfh") {
+
+            showMobileApplyWFHGuide();
+
+        }
 
         closeMobileSidebar();
 
     });
 
 });
+
+/* ==============================
+   Payroll Submenu Navigation
+============================== */
+
+document.querySelectorAll(
+    '#payrollSubmenu [data-overview], #payrollSubmenu [data-guide]'
+).forEach(function(button) {
+
+    button.addEventListener("click", function() {
+
+        if (button.dataset.overview === "payroll") {
+
+            showMobileModule("payroll");
+
+        } else if (button.dataset.guide === "download-payslip") {
+
+            showMobileDownloadPayslipGuide();
+
+        }
+
+        closeMobileSidebar();
+
+    });
+
+});
+
+/* ==============================
+   Claims Submenu Navigation
+============================== */
+
+document.querySelectorAll(
+    '#claimsSubmenu [data-overview], #claimsSubmenu [data-guide]'
+).forEach(function(button) {
+
+    button.addEventListener("click", function() {
+
+        if (button.dataset.overview === "claims") {
+
+            showMobileModule("claims");
+
+        } else if (button.dataset.guide === "apply-reimbursement") {
+
+            showMobileApplyClaimGuide();
+
+        }
+
+        closeMobileSidebar();
+
+    });
+
+});
+
+
+/* ==============================
+   Performance Submenu Navigation
+============================== */
+
+document.querySelectorAll(
+    '#performanceSubmenu [data-overview], #performanceSubmenu [data-guide]'
+).forEach(function(button) {
+
+    button.addEventListener("click", function() {
+
+        if (button.dataset.overview === "performance") {
+
+            showMobileModule("performance");
+
+        } else if (button.dataset.guide === "evaluate-goal") {
+
+            showMobileSelfEvaluationGuide();
+
+        } else if (button.dataset.guide === "review-submit-goal") {
+
+            showMobileReviewSubmitGoalGuide();
+
+        }else if (button.dataset.guide === "edit-evaluation") {
+
+            showMobileEditEvaluationGuide();
+
+        }
+
+        closeMobileSidebar();
+
+    });
+
+});
+
+
+/* ==============================
+   Evaluations Submenu Navigation
+============================== */
+
+document.querySelectorAll(
+    '#evaluationsSubmenu [data-overview], #evaluationsSubmenu [data-guide]'
+).forEach(function(button) {
+
+    button.addEventListener("click", function() {
+
+        if (button.dataset.overview === "evaluations") {
+
+            showMobileModule("evaluations");
+
+        } else if (button.dataset.guide === "evaluate-goal") {
+
+            showMobileSelfEvaluationGuide(true);
+
+        } else if (button.dataset.guide === "review-submit-goal") {
+
+            showMobileReviewSubmitGoalGuide(true);
+
+        }
+
+        closeMobileSidebar();
+
+    });
+
+});
+
+/* ==============================
+   My Teams Navigation
+============================== */
+
+document.querySelectorAll(
+    '#teamsSubmenu [data-overview], #teamsSubmenu [data-guide]'
+).forEach(function(button) {
+
+    button.addEventListener("click", function() {
+
+        if (button.dataset.overview === "teams") {
+
+            showMobileModule("teams");
+
+        } else if (button.dataset.guide === "approve-leave") {
+
+            showMobileLeaveApprovalGuide();
+
+        } else if (button.dataset.guide === "approve-wfh") {
+
+            showMobileWFHApprovalGuide();
+
+        } else if (button.dataset.guide === "approve-claim") {
+
+            showMobileClaimApprovalGuide();
+
+        } else if (button.dataset.guide === "setup-goals") {
+
+             showMobileGoalSetupGuide();
+        }     
+
+        closeMobileSidebar();
+
+    });
+
+});
+
+
+
+/* ==============================
+   Settings Submenu Navigation
+============================== */
+
+document.querySelectorAll(
+    '#settingsSubmenu [data-overview]'
+).forEach(function(button) {
+
+    button.addEventListener("click", function() {
+
+        if (button.dataset.overview === "settings") {
+
+            showMobileModule("settings");
+
+        }
+
+        closeMobileSidebar();
+
+    });
+
+});
+
+/* ==============================
+   Guide Item Active Highlight
+============================== */
+
+document.querySelectorAll(
+    ".mobile-sidebar-menu [data-guide]"
+).forEach(function(button) {
+
+    button.addEventListener("click", function() {
+
+        // Remove active state from all sidebar items
+        document.querySelectorAll(
+            ".mobile-sidebar-menu [data-overview], " +
+            ".mobile-sidebar-menu [data-guide]"
+        ).forEach(function(item) {
+
+            item.classList.remove("active");
+            item.removeAttribute("aria-current");
+
+        });
+
+
+        // Highlight the selected guide
+        button.classList.add("active");
+        button.setAttribute("aria-current", "page");
+
+    });
+
+});
+
 
 
 /* ==============================
@@ -359,3 +640,12 @@ function scrollToMobileGuideTop() {
     }
 
 }
+
+
+/* ==============================
+   11. Load Default Overview
+============================== */
+
+// Load Leave Overview when the page opens
+
+showMobileModule("leaves");

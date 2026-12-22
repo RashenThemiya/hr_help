@@ -558,3 +558,566 @@ function goToMobileSelfEvaluationStep(stepNumber) {
     });
 
 }
+
+
+/* ==============================
+   How to Review and Submit a Goal
+============================== */
+
+function showMobileReviewSubmitGoalGuide(fromEvaluations = false) {
+
+    mobileContent.innerHTML = `
+
+        <div class="guide-header">
+
+                <div>
+
+                    <h2>How to Review and Submit a Goal</h2>
+
+                    <p>
+                        Follow these steps to review your goals
+                        and submit your evaluation in VAura.
+                    </p>
+
+                </div>
+
+                <div class="mobile-guide-header-actions">
+
+                    ${fromEvaluations ? `
+
+                        <button class="back-button"
+                                type="button"
+                                onclick="showMobileModule('evaluations')">
+
+                            ← Back to Evaluations
+
+                        </button>
+
+                    ` : ""}
+
+                    <button class="back-button"
+                            type="button"
+                            onclick="showMobileModule('performance')">
+
+                        ← Back to Performance
+
+                    </button>
+
+                </div>
+
+         </div>
+
+
+        <div class="guide-content mobile-review-submit-goal-guide">
+
+            <!-- Step 1 -->
+            <details class="guide-step" open>
+
+                <summary>
+                    <span class="step-number">1</span>
+                    Open Review and Submit
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        In the self-evaluation form, tap
+                        the <strong>Edit Evaluation</strong>
+                        button.
+                    </p>
+
+                    <p>
+                        Then tap
+                        <strong>Review and Submit</strong>
+                        to continue.
+                    </p>
+
+                    <img src="images/performance/review-submit-goal-1.png"
+                         alt="Open the Review and Submit button">
+
+                    <div class="mobile-step-nav">
+
+                        <button class="step-nav-button"
+                                type="button"
+                                onclick="goToMobileReviewSubmitGoalStep(2)">
+
+                            Next →
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 2 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">2</span>
+                    Review Your Goals
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        After tapping the button, the
+                        review form will appear.
+                    </p>
+
+                    <p>
+                        This form displays your goal
+                        information. Use
+                        <strong>Search Goal</strong>
+                        to find an individual goal.
+                    </p>
+
+                    <p>
+                        Review the information for
+                        each of your goals.
+                    </p>
+
+                    <img src="images/performance/review-submit-goal-2.png"
+                         alt="Review goals and search for individual goals">
+
+                    <div class="mobile-step-nav">
+
+                        <button class="step-nav-button"
+                                type="button"
+                                onclick="goToMobileReviewSubmitGoalStep(1)">
+
+                            ← Back
+
+                        </button>
+
+                        <button class="step-nav-button"
+                                type="button"
+                                onclick="goToMobileReviewSubmitGoalStep(3)">
+
+                            Next →
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 3 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">3</span>
+                    Save or Submit Your Evaluation
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        Scroll down to the bottom of
+                        the review form.
+                    </p>
+
+                    <p>
+                        You can save your progress
+                        or tap <strong>Submit Evaluation</strong>
+                        to submit your evaluation.
+                    </p>
+
+                    <img src="images/performance/review-submit-goal-3.png"
+                         alt="Save progress or submit evaluation">
+
+                    <div class="mobile-step-nav">
+
+                        <button class="step-nav-button"
+                                type="button"
+                                onclick="goToMobileReviewSubmitGoalStep(2)">
+
+                            ← Back
+
+                        </button>
+
+                        <button class="step-nav-button"
+                                type="button"
+                                onclick="goToMobileReviewSubmitGoalStep(4)">
+
+                            Next →
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 4 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">4</span>
+                    Confirm Successful Submission
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        After submitting, a confirmation
+                        message will appear to indicate
+                        that your evaluation was
+                        successfully submitted.
+                    </p>
+
+                    <p class="notification-note">
+                        <strong>Important:</strong>
+                        Make sure to submit your evaluation
+                        before the performance cycle ends.
+                    </p>
+
+                    <img src="images/performance/review-submit-goal-4.png"
+                         alt="Successfully submitted evaluation confirmation">
+
+                    <div class="mobile-step-nav">
+
+                        <button class="step-nav-button"
+                                type="button"
+                                onclick="goToMobileReviewSubmitGoalStep(3)">
+
+                            ← Back
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Back to Top Button -->
+            <div class="mobile-guide-back-to-top">
+
+                <button class="step-nav-button"
+                        type="button"
+                        onclick="scrollToMobileGuideTop()">
+
+                    ↑ Back to Top
+
+                </button>
+
+            </div>
+
+        </div>
+
+    `;
+
+    document.title =
+        "How to Review and Submit a Goal | VAura Self Portal Mobile Guide";
+
+    highlightMobileModule("performance");
+
+    window.scrollTo({
+        top: 0,
+        behavior: "instant"
+    });
+
+}
+
+
+/* ==============================
+   Review and Submit Goal Step Navigation
+============================== */
+
+function goToMobileReviewSubmitGoalStep(stepNumber) {
+
+    const steps = document.querySelectorAll(
+        ".mobile-review-submit-goal-guide .guide-step"
+    );
+
+    if (!steps[stepNumber - 1]) return;
+
+    steps.forEach(function(step, index) {
+
+        step.open = index === stepNumber - 1;
+
+    });
+
+    steps[stepNumber - 1].scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+    });
+
+}
+
+
+/* ==============================
+   How to Edit an Evaluation
+============================== */
+
+function showMobileEditEvaluationGuide() {
+
+    mobileContent.innerHTML = `
+
+        <div class="guide-header">
+
+            <div>
+
+                <h2>How to Edit an Evaluation</h2>
+
+                <p>
+                    Follow these steps to edit your evaluation
+                    and update your goal information in VAura.
+                </p>
+
+            </div>
+
+            <div class="mobile-guide-header-actions">
+
+                <button class="back-button"
+                        type="button"
+                        onclick="showMobileModule('performance')">
+
+                    ← Back to Performance
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <div class="guide-content mobile-edit-evaluation-guide">
+
+            <!-- Step 1 -->
+            <details class="guide-step" open>
+
+                <summary>
+                    <span class="step-number">1</span>
+                    Open Edit Evaluation
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        Tap the <strong>Edit Evaluation</strong>
+                        button to open your evaluation for editing.
+                    </p>
+
+                    <img src="images/performance/edit-evaluation-1.png"
+                         alt="Edit evaluation button">
+
+                    <div class="mobile-step-nav">
+
+                        <button class="step-nav-button"
+                                type="button"
+                                onclick="goToMobileEditEvaluationStep(2)">
+
+                            Next →
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 2 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">2</span>
+                    Edit Your Goals
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        After tapping the button, your
+                        goals form will appear.
+                    </p>
+
+                    <p>
+                        Use <strong>Search Goal</strong>
+                        to find individual goals and
+                        make the required changes.
+                    </p>
+
+                    <img src="images/performance/edit-evaluation-2.png"
+                         alt="Search and edit goals in the evaluation form">
+
+                    <div class="mobile-step-nav">
+
+                        <button class="step-nav-button"
+                                type="button"
+                                onclick="goToMobileEditEvaluationStep(1)">
+
+                            ← Back
+
+                        </button>
+
+                        <button class="step-nav-button"
+                                type="button"
+                                onclick="goToMobileEditEvaluationStep(3)">
+
+                            Next →
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 3 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">3</span>
+                    Save or Submit Your Changes
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        After making your changes,
+                        scroll down to the bottom
+                        of the form.
+                    </p>
+
+                    <p>
+                        Tap <strong>Submit Evaluation</strong>
+                        to submit your updated evaluation.
+                    </p>
+
+                    <p>
+                        You can also save your progress
+                        before submitting.
+                    </p>
+
+                    <img src="images/performance/edit-evaluation-3.png"
+                         alt="Save progress or submit updated evaluation">
+
+                    <div class="mobile-step-nav">
+
+                        <button class="step-nav-button"
+                                type="button"
+                                onclick="goToMobileEditEvaluationStep(2)">
+
+                            ← Back
+
+                        </button>
+
+                        <button class="step-nav-button"
+                                type="button"
+                                onclick="goToMobileEditEvaluationStep(4)">
+
+                            Next →
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 4 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">4</span>
+                    View Your Updated Evaluation
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        After submitting your changes,
+                        you can view your evaluation
+                        with the updated information.
+                    </p>
+
+                    <img src="images/performance/edit-evaluation-4.png"
+                         alt="Successfully updated evaluation">
+
+                    <div class="mobile-step-nav">
+
+                        <button class="step-nav-button"
+                                type="button"
+                                onclick="goToMobileEditEvaluationStep(3)">
+
+                            ← Back
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Back to Top Button -->
+            <div class="mobile-guide-back-to-top">
+
+                <button class="step-nav-button"
+                        type="button"
+                        onclick="scrollToMobileGuideTop()">
+
+                    ↑ Back to Top
+
+                </button>
+
+            </div>
+
+        </div>
+
+    `;
+
+    document.title =
+        "How to Edit an Evaluation | VAura Self Portal Mobile Guide";
+
+    highlightMobileModule("performance");
+
+    window.scrollTo({
+        top: 0,
+        behavior: "instant"
+    });
+
+}
+
+
+/* ==============================
+   Edit Evaluation Step Navigation
+============================== */
+
+function goToMobileEditEvaluationStep(stepNumber) {
+
+    const steps = document.querySelectorAll(
+        ".mobile-edit-evaluation-guide .guide-step"
+    );
+
+    if (!steps[stepNumber - 1]) return;
+
+    steps.forEach(function(step, index) {
+
+        step.open = index === stepNumber - 1;
+
+    });
+
+    steps[stepNumber - 1].scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+    });
+
+}

@@ -204,3 +204,288 @@ function showMobilePayroll() {
     `);
 
 }
+
+
+/* ==============================
+   How to Download Payslip
+============================== */
+
+function showMobileDownloadPayslipGuide() {
+
+    mobileContent.innerHTML = `
+
+        <div class="guide-header">
+
+            <div>
+
+                <h2>How to Download Payslip</h2>
+
+                <p>
+                    Follow these steps to download,
+                    save or share your payslip in VAura.
+                </p>
+
+            </div>
+
+            <div class="mobile-guide-header-actions">
+
+                <button class="back-button"
+                        type="button"
+                        onclick="showMobileModule('payroll')">
+
+                    ← Back to Payroll
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <div class="guide-content mobile-payslip-guide">
+
+            <!-- Step 1 -->
+            <details class="guide-step" open>
+
+                <summary>
+                    <span class="step-number">1</span>
+                    Download or View Your Payslip
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        Tap the <strong>Download</strong>
+                        button to download your payslip.
+                    </p>
+
+                    <p>
+                        If you want to view your payslip
+                        before downloading, tap
+                        <strong>View Slip</strong>.
+                    </p>
+
+                    <img src="images/payroll/download-payslip-1.png"
+                         alt="Download or view payslip">
+
+                    <div class="mobile-step-nav">
+
+                        <button class="step-nav-button"
+                                type="button"
+                                onclick="goToMobilePayslipStep(2)">
+
+                            Next →
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 2 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">2</span>
+                    Choose a Download Option
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        After tapping the
+                        <strong>Download</strong> button,
+                        a short pop-up form will appear.
+                    </p>
+
+                    <p>
+                        You can download your payslip
+                        as a PDF or save and share it
+                        using an available sharing app.
+                    </p>
+
+                    <p>
+                        Save a copy to your files
+                        or a sharing app for future reference.
+                    </p>
+
+                    <img src="images/payroll/download-payslip-2.png"
+                         alt="Payslip download options">
+
+                    <div class="mobile-step-nav">
+
+                        <button class="step-nav-button"
+                                type="button"
+                                onclick="goToMobilePayslipStep(1)">
+
+                            ← Back
+
+                        </button>
+
+                        <button class="step-nav-button"
+                                type="button"
+                                onclick="goToMobilePayslipStep(3)">
+
+                            Next →
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 3 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">3</span>
+                    Open the Payslip Preview
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        After tapping the download button,
+                        the payslip preview will appear.
+                    </p>
+
+                    <p>
+                        Tap the <strong>Share</strong>
+                        icon at the bottom of the preview
+                        to save or share your payslip.
+                    </p>
+
+                    <img src="images/payroll/download-payslip-3.png"
+                         alt="Payslip preview and share icon">
+
+                    <div class="mobile-step-nav">
+
+                        <button class="step-nav-button"
+                                type="button"
+                                onclick="goToMobilePayslipStep(2)">
+
+                            ← Back
+
+                        </button>
+
+                        <button class="step-nav-button"
+                                type="button"
+                                onclick="goToMobilePayslipStep(4)">
+
+                            Next →
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Step 4 -->
+            <details class="guide-step">
+
+                <summary>
+                    <span class="step-number">4</span>
+                    Save Your Payslip to Files
+                </summary>
+
+                <div class="step-details">
+
+                    <p>
+                        After tapping the Share icon,
+                        select <strong>Save to Files</strong>
+                        from the available options.
+                    </p>
+
+                    <p>
+                        Choose your preferred folder
+                        and save the payslip.
+                    </p>
+
+                    <p>
+                        You can find your saved payslip
+                        in your Files app whenever you need it.
+                    </p>
+
+                    <img src="images/payroll/download-payslip-4.png"
+                         alt="Save payslip to Files">
+
+                    <div class="mobile-step-nav">
+
+                        <button class="step-nav-button"
+                                type="button"
+                                onclick="goToMobilePayslipStep(3)">
+
+                            ← Back
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </details>
+
+
+            <!-- Back to Top Button -->
+            <div class="mobile-guide-back-to-top">
+
+                <button class="step-nav-button"
+                        type="button"
+                        onclick="scrollToMobileGuideTop()">
+
+                    ↑ Back to Top
+
+                </button>
+
+            </div>
+
+        </div>
+
+    `;
+
+    document.title =
+        "How to Download Payslip | VAura Self Portal Mobile Guide";
+
+    highlightMobileModule("payroll");
+
+    window.scrollTo({
+        top: 0,
+        behavior: "instant"
+    });
+
+}
+
+
+/* ==============================
+   Payslip Step Navigation
+============================== */
+
+function goToMobilePayslipStep(stepNumber) {
+
+    const steps = document.querySelectorAll(
+        ".mobile-payslip-guide .guide-step"
+    );
+
+    if (!steps[stepNumber - 1]) return;
+
+    steps.forEach(function(step, index) {
+
+        step.open = index === stepNumber - 1;
+
+    });
+
+    steps[stepNumber - 1].scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+    });
+
+}

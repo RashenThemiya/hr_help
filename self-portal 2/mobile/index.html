@@ -62,57 +62,125 @@
 
         </div>
 
+        
         <nav class="mobile-sidebar-menu">
 
-                    <!-- Leave Dropdown -->
+            <!-- Leave -->
             <div class="sidebar-module-group">
-
-                <button class="sidebar-module-toggle"
-                        id="leaveMenuToggle"
-                        type="button"
-                        aria-expanded="false"
-                        aria-controls="leaveSubmenu">
-
+                <button class="sidebar-module-toggle" type="button"
+                        aria-expanded="false" aria-controls="leaveSubmenu">
                     <span>Leave</span>
                     <span class="dropdown-arrow">⌄</span>
-
                 </button>
-
-                <div class="sidebar-submenu"
-                    id="leaveSubmenu"
-                    hidden>
-
-                    <button type="button" data-leave-view="overview">
-                        Overview
-                    </button>
-
-                    <button type="button" data-leave-view="apply">
-                        How to Apply for Leave
-                    </button>
-
+                <div class="sidebar-submenu" id="leaveSubmenu" hidden>
+                    <button type="button" data-overview="leaves">Overview</button>
+                    <button type="button" data-guide="apply-leave">How to Apply for Leave</button>
                 </div>
-
             </div>
 
-            <button data-module="payroll">Payroll</button>
+            <!-- Work From Home -->
+            <div class="sidebar-module-group">
+                <button class="sidebar-module-toggle" type="button"
+                        aria-expanded="false" aria-controls="wfhSubmenu">
+                    <span>Work From Home</span>
+                    <span class="dropdown-arrow">⌄</span>
+                </button>
+                <div class="sidebar-submenu" id="wfhSubmenu" hidden>
+                    <button type="button" data-overview="wfh">Overview</button>
+                    <button type="button" data-guide="apply-wfh">How to Apply for WFH</button>
+                </div>
+            </div>
 
-            <button data-module="wfh">Work From Home</button>
+            <!-- Payroll -->
+            <div class="sidebar-module-group">
+                <button class="sidebar-module-toggle" type="button"
+                        aria-expanded="false" aria-controls="payrollSubmenu">
+                    <span>Payroll</span>
+                    <span class="dropdown-arrow">⌄</span>
+                </button>
+                <div class="sidebar-submenu" id="payrollSubmenu" hidden>
+                    <button type="button" data-overview="payroll">Overview</button>
+                    <button type="button" data-guide="download-payslip">How to Download Payslip</button>
+                </div>
+            </div>
 
-            <button data-module="claims">Claims</button>
+            <!-- Claims -->
+            <div class="sidebar-module-group">
+                <button class="sidebar-module-toggle" type="button"
+                        aria-expanded="false" aria-controls="claimsSubmenu">
+                    <span>Claims (Reimbursement)</span>
+                    <span class="dropdown-arrow">⌄</span>
+                </button>
+                <div class="sidebar-submenu" id="claimsSubmenu" hidden>
+                    <button type="button" data-overview="claims">Overview</button>
+                    <button type="button" data-guide="apply-reimbursement">How to Apply for a Reimbursement</button>
+                </div>
+            </div>
 
-            <button data-module="performance">Performance</button>
+            <!-- Performance -->
+            <div class="sidebar-module-group">
+                <button class="sidebar-module-toggle" type="button"
+                        aria-expanded="false" aria-controls="performanceSubmenu">
+                    <span>Performance</span>
+                    <span class="dropdown-arrow">⌄</span>
+                </button>
+                <div class="sidebar-submenu" id="performanceSubmenu" hidden>
+                    <button type="button" data-overview="performance">Overview</button>
+                    <button type="button" data-guide="evaluate-goal">How to Evaluate a Goal</button>
+                    <button type="button" data-guide="review-submit-goal">How to Review and Submit a Goal</button>
+                    <button type="button" data-guide="edit-evaluation">How to Edit an Evaluation</button>
+                </div>
+            </div>
 
-            <button data-module="evaluations">Evaluations</button>
+            <!-- Evaluations -->
+            <div class="sidebar-module-group">
+                <button class="sidebar-module-toggle" type="button"
+                        aria-expanded="false" aria-controls="evaluationsSubmenu">
+                    <span>Evaluations</span>
+                    <span class="dropdown-arrow">⌄</span>
+                </button>
+                <div class="sidebar-submenu" id="evaluationsSubmenu" hidden>
+                    <button type="button" data-overview="evaluations">Overview</button>
+                    <button type="button" data-guide="evaluate-goal">How to Evaluate a Goal</button>
+                    <button type="button" data-guide="review-submit-goal">How to Review and Submit a Goal</button>
+                </div>
+            </div>
 
-            <button data-module="teams">My Teams</button>
+            <!-- My Teams -->
+            <div class="sidebar-module-group">
+                <button class="sidebar-module-toggle" type="button"
+                        aria-expanded="false" aria-controls="teamsSubmenu">
+                    <span>My Teams</span>
+                    <span class="dropdown-arrow">⌄</span>
+                </button>
+                <div class="sidebar-submenu" id="teamsSubmenu" hidden>
+                    <button type="button" data-overview="teams">Overview</button>
+                    <button type="button" data-guide="approve-leave">How to Approve or Reject a Leave Request</button>
+                    <button type="button" data-guide="approve-wfh">How to Approve or Reject a WFH Request</button>
+                    <button type="button" data-guide="approve-claim">How to Approve or Reject a Reimbursement Request (Claims)</button>
+                    <button type="button" data-guide="setup-goals">How to Set Up Goals</button>
+                </div>
+            </div>
 
-            <button data-module="profile">Profile</button>
-
-            <button data-module="alerts">Alerts</button>
-
-            <button data-module="settings">Settings</button>
+            <!-- Settings -->
+            <div class="sidebar-module-group">
+                <button class="sidebar-module-toggle" type="button"
+                        aria-expanded="false" aria-controls="settingsSubmenu">
+                    <span>Settings</span>
+                    <span class="dropdown-arrow">⌄</span>
+                </button>
+                <div class="sidebar-submenu" id="settingsSubmenu" hidden>
+                    <button type="button" data-overview="settings">Overview</button>
+                    <button type="button" data-guide="change-password">How to Change Password</button>
+                    <button type="button" data-guide="company-videos">How to View Company Videos and Show Them on Home</button>
+                    <button type="button" data-guide="phone-notifications">How to Push Notifications to Your Phone</button>
+                    <button type="button" data-guide="live-updates">How to Configure Live Updates and Sound</button>
+                    <button type="button" data-guide="manage-notifications">How to Manage Your Notifications</button>
+                </div>
+            </div>
 
         </nav>
+
 
     </aside>
 
