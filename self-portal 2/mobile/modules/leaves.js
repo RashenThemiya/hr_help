@@ -174,27 +174,27 @@ function showMobileLeaves() {
 function showMobileApplyLeaveGuide() {
 
     mobileContent.innerHTML = `
-
+        
         <div class="guide-header">
 
             <div>
-
                 <h2>How to Apply for Leave</h2>
 
                 <p>
                     Follow these steps to submit
                     a leave request in VAura.
                 </p>
-
             </div>
 
-            <button class="back-button"
-                    type="button"
-                    onclick="showMobileModule('leaves')">
+            <div class="mobile-guide-header-actions">
 
-                ← Back to Leave
+                <button class="back-button"
+                        type="button"
+                        onclick="showMobileModule('leaves')">
+                    ← Back to Leave
+                </button>
 
-            </button>
+            </div>
 
         </div>
 
@@ -469,7 +469,7 @@ function goToMobileLeaveStep(stepNumber) {
 
     if (!steps[stepNumber - 1]) return;
 
-    steps.forEach(function(step, index) {
+    steps.forEach(function(step, index) { 
 
         step.open = index === stepNumber - 1;
 

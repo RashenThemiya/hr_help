@@ -79,12 +79,12 @@ if (portalHeader) {
 
                     </a>
 
-                    <span
+                    <!-- <span
                         class="portal-switch-button active"
                         aria-current="true"
                     >
                         🖥️ Desktop View
-                    </span>
+                    </span> -->
 
                 </div>
 

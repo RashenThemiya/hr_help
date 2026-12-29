@@ -202,7 +202,7 @@ function showMobileWFH() {
 
         </section>
 
-        <section class="module-actions">
+        <!-- <section class="module-actions">
 
             <h3>What can you do here?</h3>
 
@@ -218,7 +218,7 @@ function showMobileWFH() {
                 </li>
             </ul>
 
-        </section>
+        </section> -->
 
     `);
 
@@ -231,29 +231,30 @@ function showMobileWFH() {
 function showMobileApplyWFHGuide() {
 
     mobileContent.innerHTML = `
-
+       
         <div class="guide-header">
 
             <div>
-
                 <h2>How to Apply for WFH</h2>
 
                 <p>
                     Follow these steps to submit
                     a work from home request in VAura.
                 </p>
+            </div>
+
+            <div class="mobile-guide-header-actions">
+
+                <button class="back-button"
+                        type="button"
+                        onclick="showMobileModule('wfh')">
+                    ← Back to WFH
+                </button>
 
             </div>
 
-            <button class="back-button"
-                    type="button"
-                    onclick="showMobileModule('wfh')">
-
-                ← Back to WFH
-
-            </button>
-
         </div>
+
 
         <div class="guide-content mobile-wfh-guide">
 

@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VAura User Manual</title>
+
+    <link rel="stylesheet" href="shared-css/main-home.css">
+</head>
+
+<body>
+
+    <!-- Welcome Hero Section -->
+    <section class="welcome-section">
+
+        <!-- Navigation Bar -->
+        <header class="navbar">
+
+            <div class="logo-area">
+
+                <img
+                    src="images/vaura-logo-clean-transparent.png"
+                    alt="VAura Logo"
+                >
+
+                <span>Help Center</span>
+
+            </div>
+
+            <nav>
+                <a href="#">Home</a>
+                <a href="#portals">Portals</a>
+                <a href="#about">About VAura</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+        </header>
+
+
+        <!-- Welcome Message -->
+        <div class="welcome-content">
+
+            <h1>Welcome To The VAura Help Center</h1>
+
+            <p>
+                Learn, explore and get the most out of VAura.
+            </p>
+
+        </div>
+
+
+        <!-- Scroll Down Arrow -->
+        <a
+            href="#main-content"
+            class="scroll-down"
+            aria-label="Scroll down"
+        >
+            ›
+        </a>
+
+    </section>
+
+
+
+    <!-- Main Content Section -->
+    <main id="main-content" class="main-section">
+
+
+        <!-- Introduction -->
+        <section class="main-heading" id="about">
+
+            <div class="blue-line"></div>
+
+            <h2>Welcome to the VAura User Manual</h2>
+
+            <p>
+                VAura is an integrated HR management system designed
+                to simplify and improve your organization's HR operations.
+                This Help Center provides step-by-step guidance to help
+                you understand and use the different VAura portals.
+            </p>
+
+        </section>
+
+
+
+        <!-- Portal Cards Section -->
+        <section class="portals-section" id="portals">
+
+            <div class="portal-grid">
+
+
+                <!-- Super Admin Portal -->
+                <a
+                    href="javascript:void(0)"
+                    class="portal-card"
+                    onclick="showComingSoon('Super Admin')"
+                >
+
+                    <span class="portal-icon">♛</span>
+
+                    <h3>Super Admin Portal</h3>
+
+                    <p class="portal-description">
+                        Manage the overall VAura system, companies,
+                        administrators and system-wide configurations.
+                    </p>
+
+                    <span class="portal-arrow">›</span>
+
+                </a>
+
+
+
+                <!-- Company Admin Portal -->
+                <a
+                    href="javascript:void(0)"
+                    class="portal-card"
+                    onclick="showComingSoon('Company Admin')"
+                >
+
+                    <span class="portal-icon">▦</span>
+
+                    <h3>Company Admin Portal</h3>
+
+                    <p class="portal-description">
+                        Manage company-level HR operations, branches,
+                        employees, policies and organizational settings.
+                    </p>
+
+                    <span class="portal-arrow">›</span>
+
+                </a>
+
+
+
+                <!-- Branch Admin Portal -->
+                <a
+                    href="branch-admin/index.html"
+                    class="portal-card"
+                >
+
+                    <span class="portal-icon">🏢</span>
+
+                    <h3>Branch Admin Portal</h3>
+
+                    <p class="portal-description">
+                        Manage branch employees, attendance, leave,
+                        payroll and other branch-level HR activities.
+                    </p>
+
+                    <span class="portal-arrow">›</span>
+
+                </a>
+
+
+
+                <!-- Self Portal -->
+                <a
+                    href="self-portal 2/index.html"
+                    class="portal-card"
+                >
+
+                    <span class="portal-icon">👥</span>
+
+                    <h3>Self Portal</h3>
+
+                    <p class="portal-description">
+                        Access personal HR information, manage requests,
+                        view payslips and complete employee activities.
+                    </p>
+
+                    <span class="portal-arrow">›</span>
+
+                </a>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- Footer -->
+    <!--<footer class="main-footer" id="contact">
+
+        <p>
+            © 2026 VAura User Manual. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+
+    <!-- Coming Soon Message -->
+    <script>
+
+        function showComingSoon(portalName) {
+
+            alert(
+                portalName +
+                " Help Center is currently under development."
+            );
+
+        }
+
+
+        // Navbar Scroll Effect
+        window.addEventListener("scroll", function () {
+
+            const navbar = document.querySelector(".navbar");
+            const welcomeSection = document.querySelector(".welcome-section");
+
+            const heroBottom = welcomeSection.offsetHeight;
+
+            if (window.scrollY >= heroBottom - navbar.offsetHeight) {
+
+                navbar.classList.add("scrolled");
+
+            } else {
+
+                navbar.classList.remove("scrolled");
+
+            }
+
+        });
+
+    </script>
+
+</body>
+
+</html>

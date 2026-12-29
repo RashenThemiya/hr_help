@@ -233,6 +233,8 @@
 ============================== */
 
 .mobile-portal-header {
+
+    text-align: center;
     padding: 18px 16px;
 
     background-color: white;
@@ -1385,3 +1387,101 @@
     border-radius: 10px;
 
 }
+
+
+/* ==========================================
+   Standard Mobile Guide Header Design
+========================================== */
+
+.mobile-portal-content .guide-header {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+    width: 100%;
+    margin-bottom: 18px;
+    text-align: center;
+}
+
+/* Guide Title and Description */
+
+.mobile-portal-content .guide-header > div:first-child {
+    width: 100%;
+    text-align: center;
+}
+
+.mobile-portal-content .guide-header h2 {
+    text-align: center;
+    margin-bottom: 10px;
+    line-height: 1.3;
+}
+
+.mobile-portal-content .guide-header p {
+    text-align: center;
+    line-height: 1.5;
+    margin-bottom: 0;
+}
+
+/* Back Button Alignment */
+
+.mobile-portal-content .mobile-guide-header-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    width: 100%;
+    margin-top: 4px;
+}
+
+/* Keep the existing Back Button design */
+
+.mobile-portal-content .mobile-guide-header-actions .back-button {
+    white-space: nowrap;
+}
+
+/* ==========================================
+   VAura Mobile Guide - Standard Header
+========================================== */
+
+.mobile-portal-content .guide-header {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    gap: 12px;
+    margin-bottom: 18px;
+    text-align: center;
+}
+
+/* Guide Title and Description */
+
+.mobile-portal-content .guide-header > div:first-child {
+    width: 100%;
+    text-align: center;
+}
+
+.mobile-portal-content .guide-header h2 {
+    text-align: center;
+    line-height: 1.3;
+    margin-bottom: 10px;
+}
+
+.mobile-portal-content .guide-header p {
+    text-align: center;
+    line-height: 1.5;
+    margin-bottom: 0;
+}
+
+/* Back Button - Right Alignment */
+
+.mobile-portal-content .mobile-guide-header-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    width: 100%;
+    margin-top: 4px;
+}
+
+.mobile-portal-content .mobile-guide-header-actions .back-button {
+    white-space: nowrap;
+}
+

@@ -227,7 +227,7 @@ function showMobilePerformance() {
 
         </section>
 
-        <section class="module-actions">
+        <!-- <section class="module-actions">
 
             <h3>What can you do here?</h3>
 
@@ -243,7 +243,7 @@ function showMobilePerformance() {
                 </li>
             </ul>
 
-        </section>
+        </section> -->
 
     `);
 

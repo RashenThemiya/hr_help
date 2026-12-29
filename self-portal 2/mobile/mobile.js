@@ -551,12 +551,13 @@ document.querySelectorAll(
 
 
 
+
 /* ==============================
    Settings Submenu Navigation
 ============================== */
 
 document.querySelectorAll(
-    '#settingsSubmenu [data-overview]'
+    '#settingsSubmenu [data-overview], #settingsSubmenu [data-guide]'
 ).forEach(function(button) {
 
     button.addEventListener("click", function() {
@@ -565,6 +566,34 @@ document.querySelectorAll(
 
             showMobileModule("settings");
 
+        } else if (button.dataset.guide === "change-password") {
+
+            showMobileChangePasswordGuide();
+
+        } else if (button.dataset.guide === "company-videos") {
+
+            showMobileCompanyVideosGuide();
+
+        } else if (button.dataset.guide === "phone-notifications") {
+
+            showMobilePhoneNotificationsGuide();
+
+        } else if (button.dataset.guide === "live-updates") {
+
+            showMobileLiveUpdatesGuide();
+
+        } else if (button.dataset.guide === "manage-notifications") {
+
+            showMobileManageNotificationsGuide();
+
+        }else if (button.dataset.guide === "company-videos") {
+
+            showMobileCompanyVideosGuide();
+
+        }else if (button.dataset.guide === "phone-notifications") {
+
+            showMobilePhoneNotificationsGuide();
+            
         }
 
         closeMobileSidebar();
@@ -572,6 +601,7 @@ document.querySelectorAll(
     });
 
 });
+
 
 /* ==============================
    Guide Item Active Highlight

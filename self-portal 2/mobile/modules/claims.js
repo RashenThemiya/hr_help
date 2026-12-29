@@ -239,7 +239,7 @@ function showMobileClaims() {
 
         </section>
 
-        <section class="module-actions">
+        <!-- <section class="module-actions">
 
             <h3>What can you do here?</h3>
 
@@ -255,7 +255,7 @@ function showMobileClaims() {
                 </li>
             </ul>
 
-        </section>
+        </section> -->
 
     `);
 
@@ -269,30 +269,29 @@ function showMobileClaims() {
 function showMobileApplyClaimGuide() {
 
     mobileContent.innerHTML = `
-
+        
         <div class="guide-header">
 
             <div>
-
                 <h2>How to Submit a Claim</h2>
 
                 <p>
                     Follow these steps to submit
                     a reimbursement claim in VAura.
                 </p>
+            </div>
+
+            <div class="mobile-guide-header-actions">
+
+                <button class="back-button"
+                        type="button"
+                        onclick="showMobileModule('claims')">
+                    ← Back to Claims
+                </button>
 
             </div>
 
-            <button class="back-button"
-                    type="button"
-                    onclick="showMobileModule('claims')">
-
-                ← Back to Claims
-
-            </button>
-
         </div>
-
 
         <div class="guide-content mobile-claims-guide">
 

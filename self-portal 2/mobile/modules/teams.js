@@ -1408,6 +1408,8 @@ function goToMobileClaimApprovalStep(stepNumber) {
 }
 
 
+
+
 /* ==============================
    How to Set Up Goals Guide
 ============================== */
@@ -1418,203 +1420,363 @@ function showMobileGoalSetupGuide() {
 
         <section class="mobile-guide-page mobile-goal-setup-guide">
 
-            <h3>How to Set Up Goals</h3>
+            <!-- Guide Header -->
+            <div class="guide-header">
 
-            <p>
-                Follow these steps to set up goals for the employees
-                and teams you lead.
-            </p>
+                <div>
+                    <h2>How to Set Up Goals</h2>
 
+                    <p>
+                        Follow these steps to set up goals for the
+                        employees and teams you lead.
+                    </p>
+                </div>
 
-            <div class="guide-steps">
+                <div class="mobile-guide-header-actions">
 
-                <!-- Step 1 -->
-                <details class="guide-step" open>
-                    <summary>
-                        <span class="step-number">1</span>
-                        Select Employees or Teams
-                    </summary>
+                    <button class="back-button"
+                            type="button"
+                            onclick="showMobileModule('teams')">
+                        ← Back to Teams
+                    </button>
 
-                    <div class="step-details">
-
-                        <p>
-                            Before HR activates the performance cycle,
-                            you can select individual employees or use
-                            the Select button to set up goals for multiple
-                            employees together. You can set up the teams
-                            you lead and their sub-teams. HR will set up
-                            your own team.
-                        </p>
-
-                        <img src="images/teams/goal-setup-1.png"
-                             alt="Select employees or teams">
-
-                    </div>
-                </details>
-
-
-                <!-- Step 2 -->
-                <details class="guide-step">
-                    <summary>
-                        <span class="step-number">2</span>
-                        Open the Goal Setup Interface
-                    </summary>
-
-                    <div class="step-details">
-
-                        <p>
-                            After selecting the employees or teams,
-                            you can access the goal setup interface.
-                            Here, you can set up criteria and goals
-                            using an existing template or create them
-                            manually.
-                        </p>
-
-                        <img src="images/teams/goal-setup-2.png"
-                             alt="Goal setup interface">
-
-                    </div>
-                </details>
-
-
-                <!-- Step 3 -->
-                <details class="guide-step">
-                    <summary>
-                        <span class="step-number">3</span>
-                        Choose a Template
-                    </summary>
-
-                    <div class="step-details">
-
-                        <p>
-                            If you want to use an existing template,
-                            click the Choose a Template button.
-                        </p>
-
-                        <img src="images/teams/goal-setup-3.png"
-                             alt="Choose a template">
-
-                    </div>
-                </details>
-
-
-                <!-- Step 4 -->
-                <details class="guide-step">
-                    <summary>
-                        <span class="step-number">4</span>
-                        Preview an Existing Template
-                    </summary>
-
-                    <div class="step-details">
-
-                        <p>
-                            Select one of the available templates
-                            to preview its details before applying it.
-                        </p>
-
-                        <img src="images/teams/goal-setup-4.png"
-                             alt="Preview an existing template">
-
-                    </div>
-                </details>
-
-
-                <!-- Step 5 -->
-                <details class="guide-step">
-                    <summary>
-                        <span class="step-number">5</span>
-                        Customize and Apply the Template
-                    </summary>
-
-                    <div class="step-details">
-
-                        <p>
-                            Make any necessary changes to the selected
-                            template. Once you are satisfied, click
-                            Apply Template.
-                        </p>
-
-                        <img src="images/teams/goal-setup-5.png"
-                             alt="Customize and apply the template">
-
-                    </div>
-                </details>
-
-
-                <!-- Step 6 -->
-                <details class="guide-step">
-                    <summary>
-                        <span class="step-number">6</span>
-                        Continue to Evaluators
-                    </summary>
-
-                    <div class="step-details">
-
-                        <p>
-                            After applying the template, click
-                            Continue to Evaluators to proceed
-                            to the evaluator settings.
-                        </p>
-
-                        <img src="images/teams/goal-setup-6.png"
-                             alt="Continue to evaluators">
-
-                    </div>
-                </details>
-
-
-                <!-- Step 7 -->
-                <details class="guide-step">
-                    <summary>
-                        <span class="step-number">7</span>
-                        Save Evaluator Rules
-                    </summary>
-
-                    <div class="step-details">
-
-                        <p>
-                            Make the necessary changes to the evaluator
-                            settings. Once completed, click
-                            Save Evaluator Rules.
-                        </p>
-
-                        <img src="images/teams/goal-setup-7.png"
-                             alt="Save evaluator rules">
-
-                    </div>
-                </details>
-
-
-                <!-- Step 8 -->
-                <details class="guide-step">
-                    <summary>
-                        <span class="step-number">8</span>
-                        Check Employee Status
-                    </summary>
-
-                    <div class="step-details">
-
-                        <p>
-                            After saving the evaluator rules, you can
-                            view the employees' status. Successfully
-                            configured employees will appear with
-                            the Ready status.
-                        </p>
-
-                        <img src="images/teams/goal-setup-8.png"
-                             alt="Employees with Ready status">
-
-                    </div>
-                </details>
+                </div>
 
             </div>
 
+
+            <!-- Guide Steps -->
+            <div class="guide-content">
+
+                <div class="guide-steps">
+
+                    <!-- Step 1 -->
+                    <details class="guide-step" open>
+
+                        <summary>
+                            <span class="step-number">1</span>
+                            Select Employees or Teams
+                        </summary>
+
+                        <div class="step-details">
+
+                            <p>
+                                Before HR activates the performance cycle,
+                                you can select individual employees or use
+                                the Select button to set up goals for multiple
+                                employees together. You can set up the teams
+                                you lead and their sub-teams. HR will set up
+                                your own team.
+                            </p>
+
+                            <img src="images/teams/goal-setup-1.png"
+                                 alt="Select employees or teams">
+
+                            <div class="mobile-step-nav first-step-nav">
+
+                                <button class="step-nav-button next-step"
+                                        type="button"
+                                        onclick="goToMobileGoalSetupStep(2)">
+                                    Next →
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </details>
+
+
+                    <!-- Step 2 -->
+                    <details class="guide-step">
+
+                        <summary>
+                            <span class="step-number">2</span>
+                            Open the Goal Setup Interface
+                        </summary>
+
+                        <div class="step-details">
+
+                            <p>
+                                After selecting the employees or teams,
+                                you can access the goal setup interface.
+                                Here, you can set up criteria and goals
+                                using an existing template or create them
+                                manually.
+                            </p>
+
+                            <img src="images/teams/goal-setup-2.png"
+                                 alt="Goal setup interface">
+
+                            <div class="mobile-step-nav">
+
+                                <button class="step-nav-button"
+                                        type="button"
+                                        onclick="goToMobileGoalSetupStep(1)">
+                                    ← Back
+                                </button>
+
+                                <button class="step-nav-button next-step"
+                                        type="button"
+                                        onclick="goToMobileGoalSetupStep(3)">
+                                    Next →
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </details>
+
+
+                    <!-- Step 3 -->
+                    <details class="guide-step">
+
+                        <summary>
+                            <span class="step-number">3</span>
+                            Choose a Template
+                        </summary>
+
+                        <div class="step-details">
+
+                            <p>
+                                If you want to use an existing template,
+                                click the Choose a Template button.
+                            </p>
+
+                            <img src="images/teams/goal-setup-3.png"
+                                 alt="Choose a template">
+
+                            <div class="mobile-step-nav">
+
+                                <button class="step-nav-button"
+                                        type="button"
+                                        onclick="goToMobileGoalSetupStep(2)">
+                                    ← Back
+                                </button>
+
+                                <button class="step-nav-button next-step"
+                                        type="button"
+                                        onclick="goToMobileGoalSetupStep(4)">
+                                    Next →
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </details>
+
+
+                    <!-- Step 4 -->
+                    <details class="guide-step">
+
+                        <summary>
+                            <span class="step-number">4</span>
+                            Preview an Existing Template
+                        </summary>
+
+                        <div class="step-details">
+
+                            <p>
+                                Select one of the available templates
+                                to preview its details before applying it.
+                            </p>
+
+                            <img src="images/teams/goal-setup-4.png"
+                                 alt="Preview an existing template">
+
+                            <div class="mobile-step-nav">
+
+                                <button class="step-nav-button"
+                                        type="button"
+                                        onclick="goToMobileGoalSetupStep(3)">
+                                    ← Back
+                                </button>
+
+                                <button class="step-nav-button next-step"
+                                        type="button"
+                                        onclick="goToMobileGoalSetupStep(5)">
+                                    Next →
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </details>
+
+
+                    <!-- Step 5 -->
+                    <details class="guide-step">
+
+                        <summary>
+                            <span class="step-number">5</span>
+                            Customize and Apply the Template
+                        </summary>
+
+                        <div class="step-details">
+
+                            <p>
+                                Make any necessary changes to the selected
+                                template. Once you are satisfied, click
+                                Apply Template.
+                            </p>
+
+                            <img src="images/teams/goal-setup-5.png"
+                                 alt="Customize and apply the template">
+
+                            <div class="mobile-step-nav">
+
+                                <button class="step-nav-button"
+                                        type="button"
+                                        onclick="goToMobileGoalSetupStep(4)">
+                                    ← Back
+                                </button>
+
+                                <button class="step-nav-button next-step"
+                                        type="button"
+                                        onclick="goToMobileGoalSetupStep(6)">
+                                    Next →
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </details>
+
+
+                    <!-- Step 6 -->
+                    <details class="guide-step">
+
+                        <summary>
+                            <span class="step-number">6</span>
+                            Continue to Evaluators
+                        </summary>
+
+                        <div class="step-details">
+
+                            <p>
+                                After applying the template, click
+                                Continue to Evaluators to proceed
+                                to the evaluator settings.
+                            </p>
+
+                            <img src="images/teams/goal-setup-6.png"
+                                 alt="Continue to evaluators">
+
+                            <div class="mobile-step-nav">
+
+                                <button class="step-nav-button"
+                                        type="button"
+                                        onclick="goToMobileGoalSetupStep(5)">
+                                    ← Back
+                                </button>
+
+                                <button class="step-nav-button next-step"
+                                        type="button"
+                                        onclick="goToMobileGoalSetupStep(7)">
+                                    Next →
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </details>
+
+
+                    <!-- Step 7 -->
+                    <details class="guide-step">
+
+                        <summary>
+                            <span class="step-number">7</span>
+                            Save Evaluator Rules
+                        </summary>
+
+                        <div class="step-details">
+
+                            <p>
+                                Make the necessary changes to the evaluator
+                                settings. Once completed, click
+                                Save Evaluator Rules.
+                            </p>
+
+                            <img src="images/teams/goal-setup-7.png"
+                                 alt="Save evaluator rules">
+
+                            <div class="mobile-step-nav">
+
+                                <button class="step-nav-button"
+                                        type="button"
+                                        onclick="goToMobileGoalSetupStep(6)">
+                                    ← Back
+                                </button>
+
+                                <button class="step-nav-button next-step"
+                                        type="button"
+                                        onclick="goToMobileGoalSetupStep(8)">
+                                    Next →
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </details>
+
+
+                    <!-- Step 8 -->
+                    <details class="guide-step">
+
+                        <summary>
+                            <span class="step-number">8</span>
+                            Check Employee Status
+                        </summary>
+
+                        <div class="step-details">
+
+                            <p>
+                                After saving the evaluator rules, you can
+                                view the employees' status. Successfully
+                                configured employees will appear with
+                                the Ready status.
+                            </p>
+
+                            <img src="images/teams/goal-setup-8.png"
+                                 alt="Employees with Ready status">
+
+                            <div class="mobile-step-nav">
+
+                                <button class="step-nav-button"
+                                        type="button"
+                                        onclick="goToMobileGoalSetupStep(7)">
+                                    ← Back
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </details>
+
+                </div>
+
+            </div>
+
+
+            <div class="mobile-guide-back-to-top"
+                 onclick="scrollToMobileGuideTop()">
+                ↑
+            </div>
 
             <div class="mobile-guide-bottom-space"></div>
 
         </section>
 
     `;
+
 
     document.title =
         "How to Set Up Goals | VAura Self Portal Mobile Guide";
@@ -1623,7 +1785,7 @@ function showMobileGoalSetupGuide() {
 
     window.scrollTo({
         top: 0,
-        behavior: "smooth"
+        behavior: "instant"
     });
 
 }
@@ -1639,23 +1801,21 @@ function goToMobileGoalSetupStep(stepNumber) {
         ".mobile-goal-setup-guide .guide-step"
     );
 
+    if (stepNumber < 1 || stepNumber > steps.length) {
+        return;
+    }
+
     steps.forEach(function(step, index) {
 
-        if (index === stepNumber - 1) {
+        step.open = index === stepNumber - 1;
 
-            step.open = true;
+    });
 
-            step.scrollIntoView({
-                behavior: "smooth",
-                block: "start"
-            });
+    const targetStep = steps[stepNumber - 1];
 
-        } else {
-
-            step.open = false;
-
-        }
-
+    targetStep.scrollIntoView({
+        behavior: "smooth",
+        block: "start"
     });
 
 }
