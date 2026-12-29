@@ -47,7 +47,7 @@ function showApplyWFHGuide() {
                 class="back-button"
                 data-guide="back-to-wfh"
             >
-                ← Back
+                ← Back to WFH
             </button>
 
         </div>

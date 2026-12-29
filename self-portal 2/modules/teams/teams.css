@@ -70,12 +70,10 @@
 
 /* Selected Role */
 .team-role-button.active {
-    background: var(--vaura-gradient);
-    color: white;
-
-    border-color: transparent;
+    background: #EAF0FF;
+    color: var(--vaura-blue);
+    border-color: var(--vaura-blue);
 }
-
 
 /* ==============================
    2. Role Overview Content

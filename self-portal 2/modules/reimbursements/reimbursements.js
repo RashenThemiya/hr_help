@@ -49,7 +49,7 @@ function showApplyReimbursementGuide() {
                 class="back-button"
                 data-guide="back-to-reimbursements"
             >
-                ← Back
+                ← Back to Reimbersment
             </button>
 
         </div>

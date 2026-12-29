@@ -1,14 +1,18 @@
-/* ==============================
-   Mobile Menu Navigation
-============================== */
 
-const mobileMenuButton = document.querySelector(
-    ".mobile-menu-button"
-);
+/* =====================================================
+   VAURA SELF PORTAL - DESKTOP VIEW
+   This file controls the Desktop Self Portal pages.
+   Mobile View uses separate JavaScript files.
+===================================================== */
 
-const selfPortalMenu = document.querySelector(
-    ".self-portal-menu"
-);
+
+/* =====================================================
+   1. DESKTOP VIEW - MODULE MENU NAVIGATION
+   Controls the module menu button and sidebar visibility.
+===================================================== */
+
+const mobileMenuButton = document.querySelector(".mobile-menu-button");
+const selfPortalMenu = document.querySelector(".self-portal-menu");
 
 if (mobileMenuButton && selfPortalMenu) {
 
@@ -22,95 +26,42 @@ if (mobileMenuButton && selfPortalMenu) {
 
 }
 
-/* ==============================
-   Active Module Navigation
-============================== */
 
-const selfPortalLinks = document.querySelectorAll(
-    ".self-portal-menu a"
-);
+/* =====================================================
+   2. DESKTOP VIEW - HEADER BUTTONS
+   Adds Mobile View and Back to Welcome Page buttons.
+===================================================== */
 
-selfPortalLinks.forEach(function(link) {
+const portalHeader = document.querySelector(".self-portal-header");
 
-    const isActive =
-        link.pathname === window.location.pathname;
+if (portalHeader && !portalHeader.querySelector(".portal-header-actions")) {
 
-    link.classList.toggle("active", isActive);
+    portalHeader.insertAdjacentHTML("beforeend", `
+        <div class="portal-header-actions">
 
-    if (isActive) {
-
-        link.setAttribute("aria-current", "page");
-
-        document.title =
-            link.textContent.trim() +
-            " | VAura Self Portal Help Center";
-
-    } else {
-
-        link.removeAttribute("aria-current");
-
-    }
-
-});
-
-
-/* ==============================
-   Self Portal Header Buttons
-============================== */
-
-const portalHeader = document.querySelector(
-    ".self-portal-header"
-);
-
-if (portalHeader) {
-
-    portalHeader.insertAdjacentHTML(
-        "beforeend",
-        `
-            <div class="portal-header-actions">
-
-                <!-- View Selection Buttons -->
-                <div class="portal-view-switcher">
-
-                    <a href="../../mobile/index.html"
-                     class="portal-switch-button">
-
-                        📱 Mobile View
-
-                    </a>
-
-                    <!-- <span
-                        class="portal-switch-button active"
-                        aria-current="true"
-                    >
-                        🖥️ Desktop View
-                    </span> -->
-
-                </div>
-
-
-                <!-- Back to Welcome Page -->
-                <a
-                    href="../../index.html"
-                    class="module-home-back portal-welcome-back"
-                >
-                    ← Back to Welcome Page
+            <div class="portal-view-switcher">
+                <a href="../../mobile/index.html" class="portal-switch-button">
+                    📱 Mobile View
                 </a>
-
             </div>
-        `
-    );
+
+            <a href="../../index.html"
+               class="module-home-back portal-welcome-back">
+                ← Back to Welcome Page
+            </a>
+
+        </div>
+    `);
 
 }
 
 
-/* ==============================
-   Self Portal Sidebar Heading
-============================== */
+/* =====================================================
+   3. DESKTOP VIEW - SIDEBAR HEADING
+   Adds the Self Portal Modules heading.
+===================================================== */
 
-const selfPortalSidebar = document.querySelector(
-    ".self-portal-sidebar"
-);
+const selfPortalSidebar = document.querySelector(".self-portal-sidebar");
 
 if (
     selfPortalSidebar &&
@@ -124,15 +75,13 @@ if (
 
 }
 
-/* ==============================
-   Shared Expandable Sidebar
-============================== */
 
-function createPortalSidebarGroup(
-    modulePath,
-    overviewGuide,
-    guides
-) {
+/* =====================================================
+   4. DESKTOP VIEW - SHARED EXPANDABLE SIDEBAR
+   Creates expandable module groups and submenu links.
+===================================================== */
+
+function createPortalSidebarGroup(modulePath, moduleTitle, overviewGuide, guides) {
 
     const moduleLink = document.querySelector(
         `.self-portal-menu a[href="${modulePath}"]`
@@ -140,11 +89,10 @@ function createPortalSidebarGroup(
 
     if (!moduleLink) return;
 
-    const isActive =
-        moduleLink.pathname === window.location.pathname;
+    moduleLink.textContent = moduleTitle;
 
+    const isActive = moduleLink.pathname === window.location.pathname;
 
-    // Create Module Group
     const group = document.createElement("div");
 
     group.className = "portal-sidebar-group";
@@ -155,8 +103,6 @@ function createPortalSidebarGroup(
 
     moduleLink.before(group);
 
-
-    // Create Module Heading Row
     const row = document.createElement("div");
 
     row.className = "portal-sidebar-row";
@@ -167,36 +113,24 @@ function createPortalSidebarGroup(
 
     moduleLink.dataset.portalGuide = overviewGuide;
 
-
-    // Create Expand / Collapse Button
     const toggle = document.createElement("button");
 
     toggle.type = "button";
     toggle.className = "portal-sidebar-toggle";
-
     toggle.textContent = isActive ? "⌃" : "⌄";
 
-    toggle.setAttribute(
-        "aria-label",
-        "Toggle " + moduleLink.textContent.trim() + " guides"
-    );
-
+    toggle.setAttribute("aria-label", "Toggle " + moduleTitle + " guides");
     toggle.setAttribute("aria-expanded", isActive);
 
     row.appendChild(toggle);
 
-
-    // Create Guide Options
     const options = document.createElement("div");
 
     options.className = "portal-sidebar-options";
-
     options.hidden = !isActive;
 
     group.appendChild(options);
 
-
-    // Add Overview and Guide Links
     guides.forEach(function(guide) {
 
         const guideLink = document.createElement("a");
@@ -204,25 +138,18 @@ function createPortalSidebarGroup(
         const guideUrl = new URL(moduleLink.href);
 
         if (guide.id !== overviewGuide) {
-
             guideUrl.searchParams.set("guide", guide.id);
-
         }
 
         guideLink.href = guideUrl.href;
-
         guideLink.className = "portal-sidebar-guide";
-
         guideLink.dataset.portalGuide = guide.id;
-
         guideLink.textContent = guide.title;
 
         options.appendChild(guideLink);
 
     });
 
-
-    // Expand or Collapse
     toggle.addEventListener("click", function() {
 
         const isOpen = !options.hidden;
@@ -238,13 +165,16 @@ function createPortalSidebarGroup(
 }
 
 
-/* ==============================
-   Open Selected Sidebar Guide
-============================== */
+/* =====================================================
+   5. DESKTOP VIEW - OPEN SELECTED SIDEBAR GUIDE
+   Opens existing guide functions in the current module.
+===================================================== */
+
 
 function openPortalSidebarGuide(guideName) {
 
-    // My Leaves
+    // LEAVES
+
     if (
         guideName === "back-to-leaves" &&
         typeof showLeaves === "function"
@@ -267,7 +197,8 @@ function openPortalSidebarGuide(guideName) {
         showWithdrawLeaveGuide();
 
 
-    // My WFH Requests
+    // WORK FROM HOME
+
     } else if (
         guideName === "back-to-wfh" &&
         typeof showWFH === "function"
@@ -283,7 +214,8 @@ function openPortalSidebarGuide(guideName) {
         showApplyWFHGuide();
 
 
-    // My Reimbursements
+    // CLAIMS / REIMBURSEMENTS
+
     } else if (
         guideName === "back-to-reimbursements" &&
         typeof showReimbursements === "function"
@@ -299,7 +231,25 @@ function openPortalSidebarGuide(guideName) {
         showApplyReimbursementGuide();
 
 
-    // My Performance
+    // PAYROLL
+
+    } else if (
+    guideName === "payroll-overview" &&
+    typeof showPayrollOverview === "function"
+    ) {
+
+        showPayrollOverview();
+
+    } else if (
+        guideName === "download-payslip" &&
+        typeof showDownloadPayslipGuide === "function"
+    ) {
+
+        showDownloadPayslipGuide();   
+
+
+    // PERFORMANCE
+
     } else if (
         guideName === "my-performance" &&
         typeof showMyPerformanceOverview === "function"
@@ -307,8 +257,6 @@ function openPortalSidebarGuide(guideName) {
 
         showMyPerformanceOverview();
 
-
-    // Evaluations
     } else if (
         guideName === "evaluations" &&
         typeof showEvaluationsOverview === "function"
@@ -322,8 +270,6 @@ function openPortalSidebarGuide(guideName) {
 
     }
 
-
-    // Highlight the selected sidebar guide
     highlightPortalSidebarGuide(guideName);
 
     return true;
@@ -331,9 +277,11 @@ function openPortalSidebarGuide(guideName) {
 }
 
 
-/* ==============================
-   Highlight Selected Guide
-============================== */
+
+/* =====================================================
+   6. DESKTOP VIEW - HIGHLIGHT SELECTED GUIDE
+   Highlights the selected sidebar submenu item.
+===================================================== */
 
 function highlightPortalSidebarGuide(guideName) {
 
@@ -353,17 +301,11 @@ function highlightPortalSidebarGuide(guideName) {
 
             link.setAttribute("aria-current", "true");
 
-            const group = link.closest(
-                ".portal-sidebar-group"
-            );
+            const group = link.closest(".portal-sidebar-group");
 
-            const options = group.querySelector(
-                ".portal-sidebar-options"
-            );
+            const options = group.querySelector(".portal-sidebar-options");
 
-            const toggle = group.querySelector(
-                ".portal-sidebar-toggle"
-            );
+            const toggle = group.querySelector(".portal-sidebar-toggle");
 
             options.hidden = false;
 
@@ -371,11 +313,7 @@ function highlightPortalSidebarGuide(guideName) {
 
             toggle.setAttribute("aria-expanded", "true");
 
-            window.history.replaceState(
-                null,
-                "",
-                link.href
-            );
+            window.history.replaceState(null, "", link.href);
 
         } else {
 
@@ -388,22 +326,25 @@ function highlightPortalSidebarGuide(guideName) {
 }
 
 
-/* ==============================
-   Initialize Sidebar Guides
-============================== */
+/* =====================================================
+   7. DESKTOP VIEW - INITIALIZE SIDEBAR MODULES
+   Adds Overview and How To submenu items to each module.
+===================================================== */
 
 document.addEventListener("DOMContentLoaded", function() {
 
-    const portalGuideMenu = document.querySelector(
-        ".self-portal-menu"
-    );
+    const portalGuideMenu = document.querySelector(".self-portal-menu");
 
     if (!portalGuideMenu) return;
 
 
-    // My Leaves
+    /* ---------------------------------
+       MODULE 1 - LEAVES
+    --------------------------------- */
+
     createPortalSidebarGroup(
         "../leaves/leaves.html",
+        "Leaves",
         "back-to-leaves",
         [
             {
@@ -422,9 +363,13 @@ document.addEventListener("DOMContentLoaded", function() {
     );
 
 
-    // My WFH Requests
+    /* ---------------------------------
+       MODULE 2 - WORK FROM HOME
+    --------------------------------- */
+
     createPortalSidebarGroup(
         "../wfh/wfh.html",
+        "Work From Home",
         "back-to-wfh",
         [
             {
@@ -439,9 +384,34 @@ document.addEventListener("DOMContentLoaded", function() {
     );
 
 
-    // My Reimbursements
+    /* ---------------------------------
+       MODULE 3 - PAYROLL
+    --------------------------------- */
+
+    createPortalSidebarGroup(
+        "../payroll/payroll.html",
+        "Payroll",
+        "payroll-overview",
+        [
+            {
+                id: "payroll-overview",
+                title: "Overview"
+            },
+            {
+                id: "download-payslip",
+                title: "How to Download Payslip"
+            }
+        ]
+    );
+
+
+    /* ---------------------------------
+       MODULE 4 - CLAIMS
+    --------------------------------- */
+
     createPortalSidebarGroup(
         "../reimbursements/reimbursements.html",
+        "Claims (Reimbursement)",
         "back-to-reimbursements",
         [
             {
@@ -450,14 +420,19 @@ document.addEventListener("DOMContentLoaded", function() {
             },
             {
                 id: "apply-reimbursement",
-                title: "How to Apply for Reimbursement"
+                title: "How to Apply for a Reimbursement"
             }
         ]
     );
 
-    // Performance
+
+    /* ---------------------------------
+       MODULE 5 - PERFORMANCE
+    --------------------------------- */
+
     createPortalSidebarGroup(
         "../performance/performance.html",
+        "Performance",
         "my-performance",
         [
             {
@@ -472,12 +447,76 @@ document.addEventListener("DOMContentLoaded", function() {
     );
 
 
-    // Sidebar Guide Navigation
+    /* ---------------------------------
+       MODULE 6 - MY TEAMS
+    --------------------------------- */
+
+    createPortalSidebarGroup(
+        "../teams/teams.html",
+        "My Teams",
+        "teams-overview",
+        [
+            {
+                id: "teams-overview",
+                title: "Overview"
+            },
+            {
+                id: "approve-leave",
+                title: "How to Approve or Reject a Leave Request"
+            },
+            {
+                id: "approve-wfh",
+                title: "How to Approve or Reject a WFH Request"
+            },
+            {
+                id: "approve-claim",
+                title: "How to Approve or Reject a Reimbursement Request (Claims)"
+            },
+            {
+                id: "setup-goals",
+                title: "How to Set Up Goals"
+            }
+        ]
+    );
+
+
+    /* ---------------------------------
+       MODULE 7 - SETTINGS
+    --------------------------------- */
+
+    createPortalSidebarGroup(
+        "../settings/settings.html",
+        "Settings",
+        "settings-overview",
+        [
+            {
+                id: "settings-overview",
+                title: "Overview"
+            },
+            {
+                id: "change-password",
+                title: "How to Change Password"
+            },
+            {
+                id: "company-videos",
+                title: "How to View Company Videos and Show Them on Home"
+            },
+            {
+                id: "phone-notifications",
+                title: "How to Push Notifications to Your Phone"
+            }
+        ]
+    );
+
+
+    /* =====================================================
+       8. DESKTOP VIEW - SIDEBAR GUIDE NAVIGATION
+       Handles clicks on sidebar submenu links.
+    ===================================================== */
+
     portalGuideMenu.addEventListener("click", function(event) {
 
-        const guideLink = event.target.closest(
-            "a[data-portal-guide]"
-        );
+        const guideLink = event.target.closest("a[data-portal-guide]");
 
         if (!guideLink) return;
 
@@ -490,10 +529,7 @@ document.addEventListener("DOMContentLoaded", function() {
             return;
         }
 
-        // Open guides without reloading the current module
-        if (
-            guideLink.pathname === window.location.pathname
-        ) {
+        if (guideLink.pathname === window.location.pathname) {
 
             const opened = openPortalSidebarGuide(
                 guideLink.dataset.portalGuide
@@ -508,35 +544,54 @@ document.addEventListener("DOMContentLoaded", function() {
     });
 
 
-    // Restore Guide When Opening from Another Module
-    const portalUrlParams = new URLSearchParams(
-        window.location.search
-    );
+    /* =====================================================
+       9. DESKTOP VIEW - RESTORE GUIDE FROM URL
+       Opens a requested guide when navigating between modules.
+    ===================================================== */
+
+    const portalUrlParams = new URLSearchParams(window.location.search);
 
     const requestedGuide = portalUrlParams.get("guide");
 
     if (requestedGuide) {
 
-        openPortalSidebarGuide(requestedGuide);
+        const opened = openPortalSidebarGuide(requestedGuide);
+
+        if (!opened) {
+            highlightPortalSidebarGuide(requestedGuide);
+        }
 
     } else {
 
-        const overviewLink = portalGuideMenu.querySelector(
-            ".portal-sidebar-group.is-active .portal-sidebar-guide"
+        const activeGroup = portalGuideMenu.querySelector(
+            ".portal-sidebar-group.is-active"
         );
 
-        if (overviewLink) {
+        if (activeGroup) {
 
-            highlightPortalSidebarGuide(
-                overviewLink.dataset.portalGuide
+            const overviewLink = activeGroup.querySelector(
+                ".portal-sidebar-guide"
             );
+
+            if (overviewLink) {
+
+                highlightPortalSidebarGuide(
+                    overviewLink.dataset.portalGuide
+                );
+
+            }
 
         }
 
     }
 
 
-    // Synchronize Main Content Guide Buttons
+    /* =====================================================
+       10. DESKTOP VIEW - SYNCHRONIZE MAIN CONTENT BUTTONS
+       Updates sidebar selection when a guide is opened
+       from the main content area.
+    ===================================================== */
+
     document.addEventListener("click", function(event) {
 
         const guideButton = event.target.closest(
@@ -553,20 +608,18 @@ document.addEventListener("DOMContentLoaded", function() {
 
 });
 
-/* ==============================
-   Preserve Sidebar Scroll Position
-============================== */
+
+/* =====================================================
+   11. DESKTOP VIEW - PRESERVE SIDEBAR SCROLL POSITION
+   Remembers the sidebar scroll position between pages.
+===================================================== */
 
 document.addEventListener("DOMContentLoaded", function() {
 
-    const sidebarMenu = document.querySelector(
-        ".self-portal-menu"
-    );
+    const sidebarMenu = document.querySelector(".self-portal-menu");
 
     if (!sidebarMenu) return;
 
-
-    // Restore previous scroll position
     const savedPosition = sessionStorage.getItem(
         "selfPortalSidebarScroll"
     );
@@ -577,8 +630,6 @@ document.addEventListener("DOMContentLoaded", function() {
 
     }
 
-
-    // Keep the selected module visible
     const activeModule = sidebarMenu.querySelector(
         ".portal-sidebar-guide.selected, a.active"
     );
@@ -586,24 +637,21 @@ document.addEventListener("DOMContentLoaded", function() {
     if (activeModule && sidebarMenu.clientHeight > 0) {
 
         const menuRect = sidebarMenu.getBoundingClientRect();
+
         const activeRect = activeModule.getBoundingClientRect();
 
         if (activeRect.top < menuRect.top) {
 
-            sidebarMenu.scrollTop -=
-                menuRect.top - activeRect.top;
+            sidebarMenu.scrollTop -= menuRect.top - activeRect.top;
 
         } else if (activeRect.bottom > menuRect.bottom) {
 
-            sidebarMenu.scrollTop +=
-                activeRect.bottom - menuRect.bottom;
+            sidebarMenu.scrollTop += activeRect.bottom - menuRect.bottom;
 
         }
 
     }
 
-
-    // Save scroll position before leaving the page
     window.addEventListener("pagehide", function() {
 
         sessionStorage.setItem(

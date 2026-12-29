@@ -46,7 +46,7 @@ function showApplyLeaveGuide() {
                 class="back-button"
                 data-guide="back-to-leaves"
             >
-                ← Back
+                ← Back to Leaves
             </button>
 
         </div>
@@ -326,7 +326,7 @@ function showWithdrawLeaveGuide() {
                 class="back-button"
                 data-guide="back-to-leaves"
             >
-                ← Back
+                ← Back to Leaves
             </button>
 
         </div>
