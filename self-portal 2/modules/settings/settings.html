@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -12,6 +13,7 @@
     <link rel="stylesheet" href="../../css/self-portal.css">
     <link rel="stylesheet" href="../../css/self-portal-guide.css">
     <link rel="stylesheet" href="../../css/self-portal-reference.css">
+
 </head>
 
 <body class="self-portal-page">
@@ -21,7 +23,8 @@
 
         <div class="logo-area">
 
-            <img src="../../images/vaura-logo-clean-transparent.png" alt="VAura Logo">
+            <img src="../../images/vaura-logo-clean-transparent.png"
+                alt="VAura Logo">
 
             <span>Help Center</span>
 
@@ -56,8 +59,6 @@
 
             <nav class="self-portal-menu" id="self-portal-menu">
 
-                
-
                 <a href="../leaves/leaves.html">
                     My Leaves
                 </a>
@@ -82,8 +83,6 @@
                     My Teams
                 </a>
 
-                
-
                 <a href="../settings/settings.html">
                     Settings
                 </a>
@@ -96,51 +95,538 @@
         <!-- Main Content -->
         <main class="self-portal-content">
 
-            <h2>Settings</h2>
 
-            <section class="module-intro">
+            <!-- SETTINGS OVERVIEW -->
+            <div id="settings-overview">
 
-                <h3>About Settings</h3>
+                <h2>Settings</h2>
 
-                <p>
-                    The Settings module allows employees to
-                    manage their Self Portal account password.
-                </p>
+                <!-- About Settings -->
+                <section class="module-intro">
+
+                    <h3>About Settings</h3>
+
+                    <p>
+                        The Settings module allows employees to
+                        manage their Self Portal account password.
+                        You can also view the company videos.
+                    </p>
+
+                </section>
+
+
+                <!-- Overview -->
+                <section class="employee-overview-section">
+
+                    <h3>Overview</h3>
+
+                    <p>
+                        The Change Password section allows employees
+                        to update their existing account password.
+                    </p>
+
+                    <p>
+                        In the Company Videos section, you can watch
+                        videos uploaded by the company.
+                    </p>
+
+                    <img
+                        src="../../images/settings/settings-overview-01.png"
+                        alt="Settings overview"
+                    >
+
+                </section>
+
+            </div>
+
+
+            <!-- CHANGE PASSWORD GUIDE -->
+            <section id="change-password-guide" hidden>
+
+                <!-- Guide Header -->
+                <div class="guide-header">
+
+                    <div>
+
+                        <h2>How to Change Your Password</h2>
+
+                        <p>
+                            Follow these steps to update your
+                            Self Portal account password.
+                        </p>
+
+                    </div>
+
+                    <button
+                        class="step-nav-button"
+                        data-guide="back-to-settings"
+                    >
+                       ← Back to Settings
+                    </button>
+
+                </div>
+
+
+                <!-- Guide Steps -->
+                <div class="guide-content">
+
+
+                    <!-- Step 1 -->
+                    <details class="guide-step" open>
+
+                        <summary>
+
+                            <span class="step-number">1</span>
+
+                            <span>Open the Change Password Section</span>
+
+                        </summary>
+
+                        <div class="step-details">
+
+                            <p>
+                                In Settings, select the
+                                <strong>Change Password</strong> section.
+                                Here, you can view the password update form.
+                            </p>
+
+                            <img
+                                src="../../images/settings/change-password-01.png"
+                                alt="Change Password section"
+                            >
+
+                            <div class="step-navigation first-step-nav">
+
+                                <button class="step-nav-button next-step">
+                                    Next →
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </details>
+
+
+                    <!-- Step 2 -->
+                    <details class="guide-step">
+
+                        <summary>
+
+                            <span class="step-number">2</span>
+
+                            <span>Enter Your Current Password</span>
+
+                        </summary>
+
+                        <div class="step-details">
+
+                            <p>
+                                Enter your current password in the
+                                <strong>Current Password</strong> field.
+                            </p>
+
+                            <img
+                                src="../../images/settings/change-password-02.png"
+                                alt="Enter current password"
+                            >
+
+                            <div class="step-navigation">
+
+                                <button class="step-nav-button prev-step">
+                                   ← Back
+                                </button>
+
+                                <button class="step-nav-button next-step">
+                                    Next →
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </details>
+
+
+                    <!-- Step 3 -->
+                    <details class="guide-step">
+
+                        <summary>
+
+                            <span class="step-number">3</span>
+
+                            <span>Enter Your New Password</span>
+
+                        </summary>
+
+                        <div class="step-details">
+
+                            <p>
+                                Enter your new password in the
+                                <strong>New Password</strong> field.
+                                Then, re-enter the same password in the
+                                confirmation field.
+                            </p>
+
+                            <img
+                                src="../../images/settings/change-password-03.png"
+                                alt="Enter and confirm new password"
+                            >
+
+                            <div class="step-navigation">
+
+                                <button class="step-nav-button prev-step">
+                                   ← Back
+                                </button>
+
+                                <button class="step-nav-button next-step">
+                                    Next →
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </details>
+
+
+                    <!-- Step 4 -->
+                    <details class="guide-step">
+
+                        <summary>
+
+                            <span class="step-number">4</span>
+
+                            <span>Update Your Password</span>
+
+                        </summary>
+
+                        <div class="step-details">
+
+                            <p>
+                                After entering all the required details,
+                                click the <strong>Update Password</strong>
+                                button to update your password.
+                            </p>
+
+                            <img
+                                src="../../images/settings/change-password-04.png"
+                                alt="Update Password button"
+                            >
+
+                            <div class="step-navigation">
+
+                                <button class="step-nav-button prev-step">
+                                   ← Back
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </details>
+
+
+                </div>
 
             </section>
 
-            <section class="employee-overview-section">
 
-                <h3>Overview</h3>
+            <!-- COMPANY VIDEOS GUIDE -->
+            <section id="company-videos-guide" hidden>
 
-                <p>
-                    The Change Password section allows employees
-                    to update their existing account password.
-                </p>
+                <!-- Guide Header -->
+                <div class="guide-header">
 
-                <p>
-                    The form contains Current Password,
-                    New Password, and Confirm New Password fields.
-                </p>
+                    <div>
 
-                <p>
-                    Employees must follow the password requirements
-                    displayed by the system.
-                </p>
+                        <h2>How to View Company Videos and Show Them on Home</h2>
 
-                <img
-                    src="../../images/settings/settings-overview-01.png"
-                    alt="Change Password form in the Self Portal Settings"
-                >
+                        <p>
+                            Follow these steps to view company videos and display
+                            them on your Dashboard.
+                        </p>
+
+                    </div>
+
+                    <button
+                        class="step-nav-button"
+                        data-guide="back-to-settings"
+                    >
+                       ← Back to Settings
+                    </button>
+
+                </div>
+
+
+                <!-- Guide Steps -->
+                <div class="guide-content">
+
+
+                    <!-- Step 1 -->
+                    <details class="guide-step" open>
+
+                        <summary>
+                            <span class="step-number">1</span>
+                            <span>Open the Company Videos Section</span>
+                        </summary>
+
+                        <div class="step-details">
+
+                            <p>
+                                In Settings, select the
+                                <strong>Company Videos</strong> section.
+                            </p>
+
+                            <img
+                                src="../../images/settings/company-videos-01.png"
+                                alt="Company Videos section"
+                            >
+
+                            <div class="step-navigation first-step-nav">
+
+                                <button class="step-nav-button next-step">
+                                    Next →
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </details>
+
+
+                    <!-- Step 2 -->
+                    <details class="guide-step">
+
+                        <summary>
+                            <span class="step-number">2</span>
+                            <span>Show Company Videos on the Dashboard</span>
+                        </summary>
+
+                        <div class="step-details">
+
+                            <p>
+                                If you want company videos to appear on your
+                                Dashboard, keep the checkbox ticked.
+                            </p>
+
+                            <img
+                                src="../../images/settings/company-videos-02.png"
+                                alt="Show company videos on Dashboard checkbox"
+                            >
+
+                            <div class="step-navigation">
+
+                                <button class="step-nav-button prev-step">
+                                   ← Back
+                                </button>
+
+                                <button class="step-nav-button next-step">
+                                    Next →
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </details>
+
+
+                    <!-- Step 3 -->
+                    <details class="guide-step">
+
+                        <summary>
+                            <span class="step-number">3</span>
+                            <span>Watch Company Videos</span>
+                        </summary>
+
+                        <div class="step-details">
+
+                            <p>
+                                You can watch the available company videos
+                                in the Company Videos section.
+                            </p>
+
+                            <img
+                                src="../../images/settings/company-videos-03.png"
+                                alt="Watch company videos"
+                            >
+
+                            <div class="step-navigation">
+
+                                <button class="step-nav-button prev-step">
+                                   ← Back
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </details>
+
+
+                </div>
 
             </section>
 
         </main>
+
     </div>
 
 
-    <!-- JavaScript -->
+    <!-- SETTINGS GUIDE FUNCTIONS -->
+    <script>
+
+        /* ==============================
+           Settings Overview
+        ============================== */
+
+        // Display the Settings Overview
+        function showSettingsOverview() {
+
+            document.getElementById("settings-overview").hidden = false;
+
+            document.getElementById("change-password-guide").hidden = true;
+
+            document.getElementById("company-videos-guide").hidden = true;
+
+            document.querySelector(".self-portal-content").scrollTop = 0;
+
+        }
+
+
+        /* ==============================
+           Change Password Guide
+        ============================== */
+
+        function showChangePasswordGuide() {
+
+            document.getElementById("settings-overview").hidden = true;
+
+            document.getElementById("change-password-guide").hidden = false;
+
+            // Open the first guide step
+            const allSteps = document.querySelectorAll(
+                "#change-password-guide .guide-step"
+            );
+
+            allSteps.forEach(function(step, index) {
+
+                step.open = index === 0;
+
+            });
+
+            document.querySelector(".self-portal-content").scrollTop = 0;
+
+        }
+
+        /* ==============================
+            Company Videos Guide
+            ============================== */
+
+            function showCompanyVideosGuide() {
+
+                document.getElementById("settings-overview").hidden = true;
+
+                document.getElementById("change-password-guide").hidden = true;
+
+                document.getElementById("company-videos-guide").hidden = false;
+
+                // Open the first guide step
+                const allSteps = document.querySelectorAll(
+                    "#company-videos-guide .guide-step"
+                );
+
+                allSteps.forEach(function(step, index) {
+
+                    step.open = index === 0;
+
+                });
+
+                document.querySelector(".self-portal-content").scrollTop = 0;
+
+            }
+
+
+        /* ==============================
+           Back and Next Navigation
+        ============================== */
+
+        document.addEventListener("click", function(event) {
+
+            // Back to Settings button
+            const backToSettings = event.target.closest(
+                '[data-guide="back-to-settings"]'
+            );
+
+            if (backToSettings) {
+
+                showSettingsOverview();
+
+                return;
+
+            }
+
+
+            // Next and Back step buttons
+            const navigationButton = event.target.closest(
+                ".next-step, .prev-step"
+            );
+
+            if (!navigationButton) return;
+
+            const currentStep = navigationButton.closest(
+                ".guide-step"
+            );
+
+            if (!currentStep) return;
+
+            const allSteps = Array.from(
+                currentStep.parentElement.children
+            ).filter(function(step) {
+
+                return step.classList.contains("guide-step");
+
+            });
+
+            const currentIndex = allSteps.indexOf(currentStep);
+
+            let targetIndex;
+
+            if (navigationButton.classList.contains("next-step")) {
+
+                targetIndex = currentIndex + 1;
+
+            } else {
+
+                targetIndex = currentIndex - 1;
+
+            }
+
+            if (targetIndex >= 0 && targetIndex < allSteps.length) {
+
+                currentStep.open = false;
+
+                allSteps[targetIndex].open = true;
+
+                allSteps[targetIndex].scrollIntoView({
+
+                    behavior: "smooth",
+                    block: "start"
+
+                });
+
+            }
+
+        });
+
+    </script>
+
+
+    <!-- Shared JavaScript -->
     <script src="../../js/self-portal.js"></script>
+
     <script src="../../js/page-navigation.js"></script>
 
 

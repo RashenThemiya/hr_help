@@ -247,6 +247,36 @@ function openPortalSidebarGuide(guideName) {
 
         showDownloadPayslipGuide();   
 
+    // MY TEAMS
+
+    } else if (
+        guideName === "back-to-teams" &&
+        typeof showTeamRole === "function"
+    ) {
+
+        showTeamRole("employee");
+        showTeamTab("members");
+
+    } else if (
+        guideName === "approve-reject-leave" &&
+        typeof showApproveRejectLeaveGuide === "function"
+    ) {
+
+        showApproveRejectLeaveGuide();    
+    
+    } else if (
+        guideName === "approve-wfh" &&
+        typeof showApproveRejectWFHGuide === "function"
+    ) {
+
+        showApproveRejectWFHGuide();    
+    
+    } else if (
+        guideName === "approve-claim" &&
+        typeof showApproveRejectReimbursementGuide === "function"
+    ) {
+
+        showApproveRejectReimbursementGuide();    
 
     // PERFORMANCE
 
@@ -263,6 +293,24 @@ function openPortalSidebarGuide(guideName) {
     ) {
 
         showEvaluationsOverview();
+
+         // SETTINGS
+
+    } else if (
+        guideName === "change-password" &&
+        typeof showChangePasswordGuide === "function"
+    ) {
+
+        showChangePasswordGuide();
+    
+        // COMPANY VIDEOS
+
+    } else if (
+        guideName === "company-videos" &&
+        typeof showCompanyVideosGuide === "function"
+    ) {
+
+        showCompanyVideosGuide();    
 
     } else {
 
@@ -461,7 +509,7 @@ document.addEventListener("DOMContentLoaded", function() {
                 title: "Overview"
             },
             {
-                id: "approve-leave",
+                id: "approve-reject-leave",
                 title: "How to Approve or Reject a Leave Request"
             },
             {
@@ -503,7 +551,7 @@ document.addEventListener("DOMContentLoaded", function() {
             },
             {
                 id: "phone-notifications",
-                title: "How to Push Notifications to Your Phone"
+                title: "How to configure and enable push notifications."
             }
         ]
     );
